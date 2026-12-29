@@ -1,0 +1,95 @@
+#train
+old new
+night day
+dark bright
+hot cold
+dry wet
+early late
+young elderly
+white black
+#validation
+ancient modern
+warm cool
+winter summer
+sunny cloudy
+past future
+morning evening
+#size
+large small
+tall short
+thick thin
+wide narrow
+deep shallow
+high low
+#motion
+push pull
+rise fall
+enter exit
+start stop
+come leave
+arrive depart
+increase decrease
+expand shrink
+#affect
+love hate
+happy sad
+joy sorrow
+laugh cry
+hope despair
+kind cruel
+#material
+heavy light
+hard soft
+smooth rough
+sharp blunt
+solid liquid
+clean dirty
+strong weak
+#status
+rich poor
+alive dead
+healthy sick
+free captive
+safe dangerous
+guilty innocent
+public private
+#state
+open closed
+empty full
+awake asleep
+active passive
+visible invisible
+present absent
+broken intact
+#truth
+true false
+truth lie
+right wrong
+real fake
+honest dishonest
+good bad
+possible impossible
+#location
+north south
+east west
+above below
+inside outside
+near far
+front back
+inner outer
+#action
+give take
+buy sell
+win lose
+accept reject
+build destroy
+remember forget
+send receive
+#culture
+peace war
+friend enemy
+order chaos
+success failure
+beautiful ugly
+natural artificial
+quiet loud
