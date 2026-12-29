@@ -1,0 +1,7 @@
+# Borrow a turn · experiment 02
+
+Freeze before rendering. Does the old → new turn at block 8 make an ancient structure look more modern while keeping the object? The earlier transfer was a vocabulary lookup. Here we re-estimate the turn in the slot states read by FLUX.
+
+Use slots golden / ancient / coastal / {lighthouse, bridge, house}. Seeds 11, 37 and 83. For each of nine backgrounds compare the unchanged ancient slot, the explicit modern slot, old → new, new → old, cold → warm and dark → bright. No knob. Use the same Klein pipeline as experiment 01. Subtract the “thing” slot as an origin. Rotate in the donor plane by the shortest angle taking the first normalized displacement onto the second. Preserve the length of the ancient displacement and leave its orthogonal complement fixed. Add the origin back. No strength search.
+
+Primary measure is SigLIP cosine with “a photograph of modern” minus “a photograph of ancient”. Report paired mean and wins against each control. Call this promising only if the forward turn beats unchanged and reverse on at least 7/9 each, beats both unrelated turns on mean, and direct modern beats unchanged on at least 7/9. As a content check require the intended object to win among lighthouse, house, bridge on at least 7/9 forward frames. Include every frame. This small panel reuses two prior seeds and is exploratory. The donor turns need not move ancient equally far. Record their sizes and all object scores.
