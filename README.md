@@ -10,6 +10,13 @@ Open [index.html](index.html) locally with the files beside it. The sliders repl
 
 The observation came from Antti Luode's golden, ancient, coastal lighthouse in [PaintBySlidingConcepts2](https://github.com/anttiluode/PaintBySlidingConcepts2). The old blend clamps at the endpoints. Its separate word knob accepts negatives. We kept both routes visible, including a new, genuinely unclamped blend.
 
+## What happened on screen
+
+- The original knob kept SigLIP on the ancient side in **12 of 12** mild-negative frames (−0.6 through −0.1). The changes relative to the zero knob varied. At −2, the positive margins belong to an indoor chandelier and an illustrated globe. The lighthouse has disappeared. Explicitly modern free prompts scored on the modern side in all six cases.
+- With true slot extrapolation at −0.1, −0.35 and −0.6, both minus ancient and minus modern gave a small shift toward ancient relative to the thing baseline on both seeds. The fixed-radius arc for ancient also missed a consistent modern reading. These are small, context-dependent differences.
+- The six modifiers looked much more alike at −2 than at +2. Mean pairwise SigLIP similarities were 0.986 vs 0.916 and 0.990 vs 0.920. RGB distances were 17.4 vs 84.8 and 19.8 vs 88.5. Shared noise and a shared scene make similarity likely. The same-seed comparison across signs is the interesting part. This does not show convergence to one universal image.
+- These two seeds do not settle what happened at the original session's exact settings. The most useful follow-up would be a blinded architectural-age comparison restricted to frames where the lighthouse survives.
+
 ## The interesting part of the text result
 
 The nearest token to minus ancient is **rep** (cosine 0.0639). Modern ranks **23,767th** there, but **23rd** in the positive direction. Ancient and modern make an angle of 77.99°, a long way from 180°. Across 27 hand-selected English contrasts, the median partner rank is 14 in the positive direction. The median for all 702 mismatched pairs is 2,939. These are exploratory examples selected with knowledge of some results. They cannot estimate the prevalence of this pattern across language.
@@ -61,3 +68,4 @@ python build.py
 The two renderers skip existing JPEGs. Use an empty shots and frames directory in a fresh copy for a full rerender. The report checks all 222 files including shared zero controls. build.py writes data.js and a portable HTML copy one level above the repository.
 
 Text rankings use the original BF16 tied token row multiplied by the final normalization gain, centered on the first 2,000 eligible vocabulary entries and normalized. Candidates are 23,789 leading-space lowercase ASCII tokens of 3–12 letters, including fragments. The source itself counts in the rank. Lighthouse and stormy use normalized averages of normalized token vectors. This is a geometric readout without a language-model forward pass. The visual branch uses the quantized encoder and last-token slot states. These are separate measurements.
+

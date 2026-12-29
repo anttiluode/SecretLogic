@@ -51,7 +51,7 @@ check()
 out = [
     "# Paired measurements",
     "",
-    "All entries below are cosine differences multiplied by 1,000 for readability, except the final similarity table. Each image is paired with its own seed. Two seeds give an exploratory check only.",
+    "All entries below are cosine differences multiplied by 1,000 for readability, except the last two tables. Each image is paired with its own seed. Two seeds give an exploratory check only.",
     "",
 ]
 
@@ -186,3 +186,4 @@ for v, i in zip(levels, ids):
     )
 with Path("RESULTS.md").open("a", encoding="utf8") as f:
     f.write("\n".join(T) + "\n")
+
