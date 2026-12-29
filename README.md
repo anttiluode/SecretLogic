@@ -10,20 +10,42 @@ Open [index.html](index.html) locally with the files beside it. The sliders repl
 
 The observation came from Antti Luode's golden, ancient, coastal lighthouse in [PaintBySlidingConcepts2](https://github.com/anttiluode/PaintBySlidingConcepts2). The old blend clamps at the endpoints. Its separate word knob accepts negatives. We kept both routes visible, including a new, genuinely unclamped blend.
 
-## What happened on screen
+## Experiment 02 · Can you borrow a turn?
+
+[Open the split-screen viewer](turn.html) · [Frozen test](TURN_PLAN.md) · [All results](TURN_RESULTS.md) · [Exploratory controls](FOLLOWUP.md)
+
+In the block-8 slot, rotate the centered state of ancient using a turn constructed only from old and new. Then let the remaining Qwen blocks and FLUX process the result. The intervention has no access to the modern state. This is a within-model operation, distinct from a learned alignment across models.
+
+| Ancient | Borrow old → new | Reverse | Explicit modern |
+|---|---|---|---|
+| ![Stone arch](turns/bridge_11_ancient.jpg) | ![Suspension bridge](turns/bridge_11_old-new.jpg) | ![Reverse control](turns/bridge_11_new-old.jpg) | ![Modern comparator](turns/bridge_11_modern.jpg) |
+
+The bridge at seed 11 is a selected illustration. Across all three structures and all three seeds, the forward intervention improved the modern-minus-ancient margin over unchanged and reverse in **9/9 cases**. The intended object won the three-label comparison in 8/9 cases. House 37 scored higher for lighthouse. Explicit modern won against unchanged in all nine. Each of the four original lighthouse references at seeds 11 and 37 reproduced byte-for-byte.
+
+All three houses and all three bridges finished on the modern side. The three lighthouses stayed on the ancient side. The mean gain of 21.58 thousandths combines an increase of 7.80 in the modern score with a decrease of 13.79 in ancient, subject to rounding. Modern itself rose in 7/9 cases. The centered angle to modern actually grew from 45.63° to 49.43°. A higher image score can coexist with greater angular distance in this representation.
+
+**The simpler controls did better.** At the same 33.914° displacement, heading toward new alone raised the margin by 30.41 thousandths, and following new minus old raised it by 27.13. Each beat the rotation in eight of nine scenes. The endpoint gained mostly through reducing ancient. These post-hoc controls weaken the claim that a special rotation is needed.
+
+These measurements concern one donor relation, three nouns, three seeds and a particular readout. They do not establish that a rotation is necessary or that the relation transfers generally.
+
+## Experiment 01 · What happened on screen
 
 - The original knob kept SigLIP on the ancient side in **12 of 12** mild-negative frames (−0.6 through −0.1). The changes relative to the zero knob varied. At −2, the positive margins belong to an indoor chandelier and an illustrated globe. The lighthouse has disappeared. Explicitly modern free prompts scored on the modern side in all six cases.
 - With true slot extrapolation at −0.1, −0.35 and −0.6, both minus ancient and minus modern gave a small shift toward ancient relative to the thing baseline on both seeds. The fixed-radius arc for ancient also missed a consistent modern reading. These are small, context-dependent differences.
 - The six modifiers looked much more alike at −2 than at +2. Mean pairwise SigLIP similarities were 0.986 vs 0.916 and 0.990 vs 0.920. RGB distances were 17.4 vs 84.8 and 19.8 vs 88.5. Shared noise and a shared scene make similarity likely. The same-seed comparison across signs is the interesting part. This does not show convergence to one universal image.
 - These two seeds do not settle what happened at the original session's exact settings. The most useful follow-up would be a blinded architectural-age comparison restricted to frames where the lighthouse survives.
 
-## The interesting part of the text result
+## Vocabulary sanity check
+
+Antonyms often occur in similar contexts. Their proximity is a known feature of distributional representations, documented even before word2vec. See [Computing Word-Pair Antonymy (2008)](https://aclanthology.org/D08-1103/) and [Unraveling Antonym’s Word Vectors through a Siamese-like Network (2019)](https://aclanthology.org/P19-1319/). The comparison with mismatched words tests relatedness. It does not distinguish an antonym from a synonym or another related word.
 
 The nearest token to minus ancient is **rep** (cosine 0.0639). Modern ranks **23,767th** there, but **23rd** in the positive direction. Ancient and modern make an angle of 77.99°, a long way from 180°. Across 27 hand-selected English contrasts, the median partner rank is 14 in the positive direction. The median for all 702 mismatched pairs is 2,939. These are exploratory examples selected with knowledge of some results. They cannot estimate the prevalence of this pattern across language.
 
 The **Word map** gives each pair its own coordinate system. Take two unit vectors a and b. Their sum and difference are orthogonal. Keep the sum component and reverse the difference to reflect a onto b. Negate both components and the result points elsewhere. The reflection uses the answer to construct the axis. It explains a distinction but cannot discover a new opposite.
 
-**Transfer** tests a less obvious prediction. Fit the shortest rotation carrying old to new in their two-dimensional plane. Leave the perpendicular space unchanged. Apply that rotation to ancient. The operation has no access to modern. Then rank modern using the rotated vector against the full candidate bank.
+## Exploratory transfer across pairs
+
+**Transfer** tests whether a turn constructed from one pair moves a related word. Fit the shortest rotation carrying old to new in their two-dimensional plane. Leave the perpendicular space unchanged. Apply that rotation to ancient. The operation has no access to modern. Then rank modern using the rotated vector against the full candidate bank.
 
 | Donor turn | Source | Scored partner | Before | After |
 |---|---|---|---:|---:|
@@ -32,6 +54,20 @@ The **Word map** gives each pair its own coordinate system. Take two unit vector
 | night → day | dark | bright | 8 | 8 |
 
 Old → new is the only one of 26 other turns that improved the rank of modern for ancient. Ancient itself remains first. Of all 702 off-diagonal transfers, 128 improve, 472 tie, 102 worsen. These are dependent comparisons. Exploring them does not establish a universal antonym operator.
+
+## Does rotation beat a simpler word operation?
+
+The follow-up [vocabulary controls](text_controls.json) compare movements of equal angular size. Lower rank means closer to the desired partner. Source words remain in the search.
+
+| Borrowed pair | Scored pair | No step | Rotation | Reverse | Equal-angle offset | Equal-angle endpoint |
+|---|---|---:|---:|---:|---:|---:|
+| old → new | ancient → modern | 23 | 10 | 36 | 11 | 19 |
+| ancient → modern | old → new | 20 | 12 | 16 | 12 | 17 |
+
+An offset step follows the component of the normalized donor difference tangent to the source. The endpoint step uses only the destination word. Both match the angular movement of the rotation. The offset all but ties the rotation. For ancient, the endpoint even has slightly higher cosine with modern (0.22485 vs 0.22401) while ranking it lower, because other words also move up. Rank measures competition among words. These two examples do not establish a special advantage for rotation.
+
+Run text_controls.py with the same snapshot as lexicon.py to regenerate the scores.
+
 
 ## What the camera measures
 
@@ -68,4 +104,3 @@ python build.py
 The two renderers skip existing JPEGs. Use an empty shots and frames directory in a fresh copy for a full rerender. The report checks all 222 files including shared zero controls. build.py writes data.js and a portable HTML copy one level above the repository.
 
 Text rankings use the original BF16 tied token row multiplied by the final normalization gain, centered on the first 2,000 eligible vocabulary entries and normalized. Candidates are 23,789 leading-space lowercase ASCII tokens of 3–12 letters, including fragments. The source itself counts in the rank. Lighthouse and stormy use normalized averages of normalized token vectors. This is a geometric readout without a language-model forward pass. The visual branch uses the quantized encoder and last-token slot states. These are separate measurements.
-

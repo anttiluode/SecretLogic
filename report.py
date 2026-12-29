@@ -186,4 +186,3 @@ for v, i in zip(levels, ids):
     )
 with Path("RESULTS.md").open("a", encoding="utf8") as f:
     f.write("\n".join(T) + "\n")
-

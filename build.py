@@ -37,4 +37,5 @@ html = html.replace(
     "<script>" + Path("atlas.js").read_text(encoding="utf-8") + "</script>",
 )
 html = html.replace('href="README.md"', 'href="SecretLogic/README.md"')
+html = html.replace('href="turn.html"', 'href="BorrowedTurn.html"')
 Path("../SecretLogic.html").write_text(html, encoding="utf-8")

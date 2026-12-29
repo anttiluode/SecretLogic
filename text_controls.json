@@ -1,0 +1,66 @@
+{
+  "old new ancient modern": {
+    "unchanged": {
+      "rank": 23,
+      "cosine": 0.208005,
+      "degrees": 0.0
+    },
+    "rotation": {
+      "rank": 10,
+      "cosine": 0.224005,
+      "degrees": 24.18
+    },
+    "reverse": {
+      "rank": 36,
+      "cosine": 0.167956,
+      "degrees": 24.18
+    },
+    "offset same angle": {
+      "rank": 11,
+      "cosine": 0.221349,
+      "degrees": 24.18
+    },
+    "endpoint same angle": {
+      "rank": 19,
+      "cosine": 0.224852,
+      "degrees": 24.18
+    },
+    "ordinary offset": {
+      "rank": 34,
+      "cosine": 0.168687,
+      "degrees": 60.848
+    }
+  },
+  "ancient modern old new": {
+    "unchanged": {
+      "rank": 20,
+      "cosine": 0.195628,
+      "degrees": 0.0
+    },
+    "rotation": {
+      "rank": 12,
+      "cosine": 0.221394,
+      "degrees": 23.678
+    },
+    "reverse": {
+      "rank": 16,
+      "cosine": 0.165345,
+      "degrees": 23.678
+    },
+    "offset same angle": {
+      "rank": 12,
+      "cosine": 0.221296,
+      "degrees": 23.678
+    },
+    "endpoint same angle": {
+      "rank": 17,
+      "cosine": 0.20995,
+      "degrees": 23.678
+    },
+    "ordinary offset": {
+      "rank": 6,
+      "cosine": 0.19027,
+      "degrees": 59.212
+    }
+  }
+}

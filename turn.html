@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borrow a turn · Secret Logic</title>
+<style>
+*{box-sizing:border-box}body{max-width:1220px;margin:auto;padding:28px 4vw;background:#101718;color:#f1eee1;font:16px/1.5 system-ui}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #495654;padding-bottom:18px}strong,small{font:13px monospace;letter-spacing:1px;color:#93e5c7}h1,h2{font:normal clamp(38px,5vw,68px)/1.07 Georgia;letter-spacing:-.04em;margin:28px 0 14px}h2{font-size:34px}p{color:#c3d2cd;max-width:780px}select,button{background:#1b2929;color:inherit;padding:9px 14px;border:1px solid #46605b;border-radius:20px;font:inherit;cursor:pointer}button.on,button:hover{background:#a0e9ce;color:#0b241e}.panel{background:#182324;border:1px solid #314140;border-radius:14px;padding:14px;min-width:0}.duo{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;margin-top:22px}.tile{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.tile button{border-radius:8px;padding:5px;font-size:13px}img{display:block;width:100%;border-radius:6px;aspect-ratio:1}.wipe{position:relative}.wipe img+img{position:absolute;inset:0}.wipe i{position:absolute;top:0;bottom:0;background:#ffe5a7;width:2px}.wipe input{width:100%;height:100%;position:absolute;inset:0;opacity:0;cursor:ew-resize;margin:0}input{width:100%;accent-color:#8fdbbd}.title{font:26px Georgia;margin-bottom:12px}.mini{font-size:13px;color:#c0d0cb}.chip{color:#ffc18c;font:14px monospace}.bar{height:8px;background:#80d9bf;border-radius:6px}.neg{background:#ffc18c}.line{display:grid;grid-template-columns:128px 1fr 66px;align-items:center;gap:8px;margin:12px 0;font-size:14px}.line code{text-align:right}hr{border:none;border-top:1px solid #384947;margin:22px 0}article{min-width:0}summary{cursor:pointer;color:#9ce3ce}footer{margin-top:42px;padding-bottom:20px}
+@media(max-width:850px){.duo{grid-template-columns:1fr}.tile{gap:4px}.tile button{font-size:12px}body{padding:18px}nav{gap:5px}button{font-size:14px;padding:7px 10px}}
+</style>
+<header><strong>◒ &nbsp; SECRET LOGIC &nbsp; / &nbsp; 02</strong><small>QWEN3 · BLOCK 8 &nbsp; / &nbsp; FLUX.2 KLEIN</small></header>
+<h1>Can you borrow a turn?</h1>
+<p>Take the rotation from <b>old</b> to <b>new</b>. Apply it to <b>ancient</b>. Does the building look more modern? Drag across the image to compare the same noise seed. Pick a thumbnail to change the right side.</p>
+<nav><div id="objects"></div><div id="seeds"></div></nav>
+<div class="duo"><article class="panel"><div class="row"><small>UNCHANGED</small><span class="chip" id="right"></span></div>
+<div class="wipe" style="margin:12px 0"><img id="after" alt="Intervention"><img id="before" alt="Unchanged"><i id="rule"></i><input aria-label="Reveal original" type="range" value="50" oninput="slide(this.value)"></div>
+<input aria-label="Comparison split" type="range" value="50" oninput="slide(this.value)">
+<div class="row"><span id="leftscore"></span><span id="rightscore"></span></div></article>
+<article><div class="tile" id="thumbs"></div><hr><div class="title">Change from unchanged</div><div id="bars"></div><div class="mini" id="components"></div><p class="mini">Higher favors “modern” over “ancient” in SigLIP. Scores are cosine differences × 1,000. A positive change can still leave an image on the ancient side.</p></article></div>
+<h2>Across all nine scenes</h2><div id="results"></div>
+<div class="duo"><article class="panel"><div class="title">Forward vs unchanged</div><div id="across"></div><p class="mini">Select any scene to inspect that pair. Mint bars show gains and peach bars show losses. Length is absolute change.</p></article><article class="panel"><div class="title">Frozen checks</div><div id="checks"></div><p class="mini">The two unrelated turns must each lose to the forward turn on mean score. The object check picks the best of three names, so it can miss a vanished object.</p></article></div>
+<section id="follow"></section><h2>How much did ancient move?</h2><div id="geometry"></div>
+<footer><small>EXPLORATORY · 3 STRUCTURES × 3 SEEDS × 6 PLANNED CONDITIONS + 2 FOLLOW-UPS</small></footer>
+<script src="turn_data.js"></script><script src="turn_ui.js"></script></html>
