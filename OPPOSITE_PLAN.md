@@ -9,3 +9,6 @@ Use the 23,789 leading-space Qwen tokens of the original atlas. Exclude only the
 3. References. Bare query, live training demonstrations and the direct text “The opposite of WORD is”. They contextualize performance. No selection using test results.
 
 For a positive transfer result require the example-derived intervention to beat every plain offset baseline, nearest neighbor, bare Qwen and shuffled control in test top one and MRR, and win top one against the strongest arithmetic method by overall top one in at least 7 of 10 families. Ties are not wins. A positive result could reflect recovery of a familiar pretrained task. This test does not show invention of a new logical rule or direct transfer into FLUX.
+## Illustration protocol (added before contextual results)
+
+Decode the first eligible prediction to a word. FLUX paints that literal word in a free prompt at seed 11, 512 square, four steps. Use empty glass, dirty car, open door, happy man, tall building and rough stone. Show source, strongest arithmetic by overall test hits (ties in order mean, nearest offset, residual), shared intervention and answer reference. Identical prompts reuse the same JPEG. The gallery illustrates word choices. No image is used to score language or claim continuous transfer to FLUX.
