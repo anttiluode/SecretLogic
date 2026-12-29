@@ -1,0 +1,63 @@
+# Secret Logic
+
+**What happens just below zero on “ancient”?** A small interactive atlas for exploring the difference between negating a word, removing an attribute and steering toward a related word.
+
+Open [index.html](index.html) locally with the files beside it. The sliders replay saved interventions. No model, network connection or server is needed to explore them. Click a photograph to enlarge it.
+
+| −2 | −0.5 | 0 |
+|---|---|---|
+| ![Extreme negative](shots/knob-11-0.jpg) | ![Mild negative](shots/knob-11-3.jpg) | ![Unmodified](shots/knob-11-8.jpg) |
+
+The observation came from Antti Luode's golden, ancient, coastal lighthouse in [PaintBySlidingConcepts2](https://github.com/anttiluode/PaintBySlidingConcepts2). The old blend clamps at the endpoints. Its separate word knob accepts negatives. We kept both routes visible, including a new, genuinely unclamped blend.
+
+## The interesting part of the text result
+
+The nearest token to minus ancient is **rep** (cosine 0.0639). Modern ranks **23,767th** there, but **23rd** in the positive direction. Ancient and modern make an angle of 77.99°, a long way from 180°. Across 27 hand-selected English contrasts, the median partner rank is 14 in the positive direction. The median for all 702 mismatched pairs is 2,939. These are exploratory examples selected with knowledge of some results. They cannot estimate the prevalence of this pattern across language.
+
+The **Word map** gives each pair its own coordinate system. Take two unit vectors a and b. Their sum and difference are orthogonal. Keep the sum component and reverse the difference to reflect a onto b. Negate both components and the result points elsewhere. The reflection uses the answer to construct the axis. It explains a distinction but cannot discover a new opposite.
+
+**Transfer** tests a less obvious prediction. Fit the shortest rotation carrying old to new in their two-dimensional plane. Leave the perpendicular space unchanged. Apply that rotation to ancient. The operation has no access to modern. Then rank modern using the rotated vector against the full candidate bank.
+
+| Donor turn | Source | Scored partner | Before | After |
+|---|---|---|---:|---:|
+| old → new | ancient | modern | 23 | 10 |
+| ancient → modern | old | new | 20 | 12 |
+| night → day | dark | bright | 8 | 8 |
+
+Old → new is the only one of 26 other turns that improved the rank of modern for ancient. Ancient itself remains first. Of all 702 off-diagonal transfers, 128 improve, 472 tie, 102 worsen. These are dependent comparisons. Exploring them does not establish a universal antonym operator.
+
+## What the camera measures
+
+- **Lighthouse** fixes the four default slot words, seed and sampler. It adds the centered ancient direction after block 7 at every position including the sealed tail, and also during slot extraction. Strength is in units of the original median residual norm. The fine sweep runs from −0.6 to −0.1 in steps of 0.1 inside a wider −2 to +2 sweep.
+- **Slot atlas** directly overwrites one slot after block 8 with (1−t) h(thing) + t h(word). Each h is the final token state from “a photograph of the WORD”. No additive knob. The six modifiers share golden / variable / coastal / lighthouse. The two nouns use golden / quiet / coastal / variable. “Thing” is one chosen reference, not a universal semantic origin. Zero frames are shared within a context and seed.
+- **Rotation** follows the great circle from the direction of thing toward ancient, at the norm of thing. The linear sweep and arc match at zero and in direction at +1. They differ in norm and angular speed. The comparator at right explicitly supplies modern at +1. No modern signal enters the ancient trajectories.
+- **Controls** cross three free prompts with six treatments. Plain, explicitly ancient, ancient with a −1 ancient knob, plain with a −1 ancient knob, plain with a +1 modern knob, explicitly modern. The prompts and order are in paint.py.
+- **Readout** uses google/siglip-base-patch16-224 on the saved JPEGs. Each label is embedded as “a photograph of LABEL”. The modern score minus the ancient score is a relative preference between two labels. Both can fit poorly when the object disappears. The largest gain measures a change against the same seed at zero. Inspect the images before interpreting this as a change in architectural age. **Text hits and image labels have different candidate banks**. A mismatch alone cannot show disagreement between models.
+
+[Paired scores](RESULTS.md) · [Raw image measurements](scores.json) · [Text ranks](text.json) · [Rotation results](transfer.json)
+
+## Three different meanings of rotation
+
+Murphy and Brostow, *The Platonic Representation Hypothesis in Jacobian-Space* (supplied preprint 2611.33304v1, Fig. 1), align **different models** with a rotation learned from many corresponding word effects. They use directions obtained via a context-averaged Jacobian. Our text transfer rotates **within one vocabulary**. Our visual arc rotates **one intermediate slot**. Neither is a replication of the paper. Neither uses the rotary positional clock.
+
+In [the Klein pipeline](https://huggingface.co/docs/diffusers/en/api/pipelines/flux2), Qwen3 supplies conditioning to the image generator. Here the generator receives states after blocks 8, 17 and 26. The edited block-8 state also continues through later Qwen blocks. The generated picture goes to a separate SigLIP observer. Nothing sends that picture back into Qwen. This architecture alone does not establish whether the two weight sets were jointly updated during training.
+
+## Reproduce
+
+Use the CUDA environment for PaintBySlidingConcepts2, checked out at 0a2ca104b2781bae80fcb5c268feb1d0116a86cd. Set HF_HOME to a populated local Hugging Face cache. The rendering scripts run offline and default to E:/Antti-HuggingFace. The original source stays unchanged. Python 3.13 with CUDA PyTorch, bitsandbytes NF4 Qwen3-4B, FLUX.2 klein 4B, 512 square, 4 steps, guidance 1, seeds 11 and 37. The local checkpoint snapshot was e7b7dc27f91deacad38e78976d1f2b499d76a294. Hardware and library versions can affect exact pixels.
+
+```powershell
+$base = 'D:/anttiluode/PaintBySlidingConcepts2'
+$snapshot = 'E:/Antti-HuggingFace/hub/models--black-forest-labs--FLUX.2-klein-4B/snapshots/e7b7dc27f91deacad38e78976d1f2b499d76a294'
+python lexicon.py $snapshot
+python check.py
+py -3.13 paint.py $base
+py -3.13 slots.py $base
+py -3.13 score.py $base
+python report.py
+python build.py
+```
+
+The two renderers skip existing JPEGs. Use an empty shots and frames directory in a fresh copy for a full rerender. The report checks all 222 files including shared zero controls. build.py writes data.js and a portable HTML copy one level above the repository.
+
+Text rankings use the original BF16 tied token row multiplied by the final normalization gain, centered on the first 2,000 eligible vocabulary entries and normalized. Candidates are 23,789 leading-space lowercase ASCII tokens of 3–12 letters, including fragments. The source itself counts in the rank. Lighthouse and stormy use normalized averages of normalized token vectors. This is a geometric readout without a language-model forward pass. The visual branch uses the quantized encoder and last-token slot states. These are separate measurements.

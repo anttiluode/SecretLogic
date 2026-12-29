@@ -1,0 +1,10262 @@
+[
+ [
+  {
+   "rank": 1,
+   "near": [
+    "modern",
+    "moderne",
+    "contemporary",
+    "modem",
+    "moden",
+    "nowadays",
+    "newer",
+    "contempor"
+   ],
+   "angle": 77.99
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 1.81
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 3.52
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "hot",
+    "chilled",
+    "icy"
+   ],
+   "angle": 3.17
+  },
+  {
+   "rank": 179,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 3.72
+  },
+  {
+   "rank": 108,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 2.57
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 2.13
+  },
+  {
+   "rank": 12,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "modern",
+    "vieille",
+    "outdated",
+    "oldest"
+   ],
+   "angle": 23.68
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 4.7
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 1.21
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 1.03
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 1.95
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 2.08
+  },
+  {
+   "rank": 16,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 2.56
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 2.46
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 0.97
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 5.43
+  },
+  {
+   "rank": 30,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 7.0
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 1.82
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 2.12
+  },
+  {
+   "rank": 91,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "heights",
+    "towering",
+    "tally",
+    "altura"
+   ],
+   "angle": 1.17
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "peque",
+    "tiny",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 3.24
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 5.13
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 3.12
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "lover",
+    "amor",
+    "lovers",
+    "amour"
+   ],
+   "angle": 1.49
+  },
+  {
+   "rank": 1165,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.6
+  },
+  {
+   "rank": 96,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 0.44
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 1.98
+  },
+  {
+   "rank": 1,
+   "near": [
+    "day",
+    "giorno",
+    "days",
+    "jour",
+    "week",
+    "night",
+    "daytime",
+    "daily"
+   ],
+   "angle": 69.89
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 7.98
+  },
+  {
+   "rank": 4,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "warm",
+    "cool",
+    "hot",
+    "chilled",
+    "icy"
+   ],
+   "angle": 4.19
+  },
+  {
+   "rank": 181,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 1.25
+  },
+  {
+   "rank": 109,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 0.88
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 1.98
+  },
+  {
+   "rank": 17,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 1.38
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 11.19
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 3.01
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 0.91
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 1.27
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 0.94
+  },
+  {
+   "rank": 17,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "thick"
+   ],
+   "angle": 1.67
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 0.79
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 0.35
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 1.07
+  },
+  {
+   "rank": 28,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 1.46
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 1.84
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 2.9
+  },
+  {
+   "rank": 84,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 1.48
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 1.37
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 1.29
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 1.08
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 3.04
+  },
+  {
+   "rank": 1193,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.67
+  },
+  {
+   "rank": 100,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.13
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 3.6
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 8.42
+  },
+  {
+   "rank": 1,
+   "near": [
+    "bright",
+    "brighter",
+    "brightness",
+    "brightly",
+    "brightest",
+    "brilliant",
+    "brill",
+    "vibrant"
+   ],
+   "angle": 74.17
+  },
+  {
+   "rank": 4,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "warm",
+    "cool",
+    "hot",
+    "chilled",
+    "cooler"
+   ],
+   "angle": 10.22
+  },
+  {
+   "rank": 174,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 2.79
+  },
+  {
+   "rank": 106,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 3.23
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 6.58
+  },
+  {
+   "rank": 20,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 3.71
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 4.4
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 7.5
+  },
+  {
+   "rank": 24,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "happily",
+    "unhappy",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 8.9
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 3.02
+  },
+  {
+   "rank": 19,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "enrich",
+    "wealthy",
+    "riches"
+   ],
+   "angle": 7.6
+  },
+  {
+   "rank": 22,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lightweight"
+   ],
+   "angle": 9.2
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 7.1
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 8.02
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 1.51
+  },
+  {
+   "rank": 30,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 10.04
+  },
+  {
+   "rank": 8,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "blanco",
+    "whitelist",
+    "whitespace",
+    "black"
+   ],
+   "angle": 10.15
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 8.58
+  },
+  {
+   "rank": 128,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 7.85
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "peque",
+    "tiny",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 6.58
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 3.23
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 2.91
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 2.5
+  },
+  {
+   "rank": 1374,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 3.81
+  },
+  {
+   "rank": 94,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.83
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 2.74
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 4.09
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 9.97
+  },
+  {
+   "rank": 1,
+   "near": [
+    "warm",
+    "warmth",
+    "warmer",
+    "warmed",
+    "warming",
+    "warmly",
+    "cold",
+    "hot"
+   ],
+   "angle": 70.82
+  },
+  {
+   "rank": 193,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 4.24
+  },
+  {
+   "rank": 109,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 0.77
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaner",
+    "cleaned",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 10.04
+  },
+  {
+   "rank": 19,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 6.01
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 11.82
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "moist",
+    "drought",
+    "parch"
+   ],
+   "angle": 11.26
+  },
+  {
+   "rank": 21,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 5.14
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 4.65
+  },
+  {
+   "rank": 19,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "enrich",
+    "wealthy",
+    "riches"
+   ],
+   "angle": 4.84
+  },
+  {
+   "rank": 18,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 5.54
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 9.32
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 6.59
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 1.16
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 2.87
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 4.09
+  },
+  {
+   "rank": 20,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 7.24
+  },
+  {
+   "rank": 118,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 5.08
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 4.7
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 2.05
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 3.43
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 2.7
+  },
+  {
+   "rank": 1275,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.16
+  },
+  {
+   "rank": 93,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 0.57
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 4.64
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 2.66
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 4.18
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "chilled",
+    "hot",
+    "icy"
+   ],
+   "angle": 4.26
+  },
+  {
+   "rank": 1,
+   "near": [
+    "crowded",
+    "overcrow",
+    "crowds",
+    "crowd",
+    "cramped",
+    "crow",
+    "congest",
+    "bustling"
+   ],
+   "angle": 86.16
+  },
+  {
+   "rank": 125,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 6.19
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleaners"
+   ],
+   "angle": 8.02
+  },
+  {
+   "rank": 22,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 4.72
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 4.22
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "humid"
+   ],
+   "angle": 8.57
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 2.83
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 10.54
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 3.27
+  },
+  {
+   "rank": 16,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "thick"
+   ],
+   "angle": 5.69
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 3.56
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 2.79
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 1.68
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 4.48
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "whitelist",
+    "blanco",
+    "whitespace"
+   ],
+   "angle": 4.54
+  },
+  {
+   "rank": 18,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 6.46
+  },
+  {
+   "rank": 99,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "heights",
+    "towering",
+    "tally",
+    "altura"
+   ],
+   "angle": 2.66
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "peque",
+    "tiny",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 5.82
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 0.54
+  },
+  {
+   "rank": 15,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 5.06
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 2.26
+  },
+  {
+   "rank": 1191,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.4
+  },
+  {
+   "rank": 76,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 4.2
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 4.66
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 0.7
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 4.21
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "hot",
+    "chilled",
+    "icy"
+   ],
+   "angle": 0.85
+  },
+  {
+   "rank": 184,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 7.33
+  },
+  {
+   "rank": 1,
+   "near": [
+    "intact",
+    "integrity",
+    "untouched",
+    "unchanged",
+    "pristine",
+    "preserved",
+    "unaffected",
+    "alive"
+   ],
+   "angle": 82.8
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaner",
+    "cleaned",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleaners"
+   ],
+   "angle": 6.18
+  },
+  {
+   "rank": 21,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 3.75
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 1.12
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 2.44
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 2.45
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 3.4
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 1.78
+  },
+  {
+   "rank": 18,
+   "near": [
+    "heavy",
+    "heavier",
+    "heav",
+    "heavily",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "thick"
+   ],
+   "angle": 4.02
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 1.64
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 3.36
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 1.73
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 4.56
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 1.79
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 0.65
+  },
+  {
+   "rank": 90,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "heights",
+    "towering",
+    "tally",
+    "altura"
+   ],
+   "angle": 2.33
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "peque",
+    "tiny",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 2.5
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 3.78
+  },
+  {
+   "rank": 15,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 16.85
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 1.91
+  },
+  {
+   "rank": 1208,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.5
+  },
+  {
+   "rank": 90,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.14
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 3.23
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 0.84
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 9.88
+  },
+  {
+   "rank": 6,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "chilled",
+    "hot",
+    "warm",
+    "cool",
+    "icy"
+   ],
+   "angle": 6.87
+  },
+  {
+   "rank": 167,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 7.11
+  },
+  {
+   "rank": 111,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 2.94
+  },
+  {
+   "rank": 1,
+   "near": [
+    "dirty",
+    "filthy",
+    "dirt",
+    "clean",
+    "muddy",
+    "dusty",
+    "messy",
+    "cleanliness"
+   ],
+   "angle": 70.66
+  },
+  {
+   "rank": 21,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 4.93
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 2.81
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "moist",
+    "drought",
+    "humid"
+   ],
+   "angle": 10.3
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 5.52
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 7.98
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 3.14
+  },
+  {
+   "rank": 16,
+   "near": [
+    "heavy",
+    "heavier",
+    "heav",
+    "heavily",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 6.38
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 4.12
+  },
+  {
+   "rank": 9,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 13.25
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 4.26
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 7.64
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 3.83
+  },
+  {
+   "rank": 17,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "silenced",
+    "calm",
+    "silently"
+   ],
+   "angle": 9.25
+  },
+  {
+   "rank": 93,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 2.35
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 2.77
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 0.57
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 4.45
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 0.48
+  },
+  {
+   "rank": 1207,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 0.77
+  },
+  {
+   "rank": 92,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.37
+  }
+ ],
+ [
+  {
+   "rank": 10,
+   "near": [
+    "ancient",
+    "anc",
+    "medieval",
+    "new",
+    "ancestral",
+    "antiqu",
+    "antique",
+    "ance"
+   ],
+   "angle": 24.18
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 1.59
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 3.9
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "hot",
+    "chilled",
+    "icy"
+   ],
+   "angle": 6.5
+  },
+  {
+   "rank": 185,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 4.9
+  },
+  {
+   "rank": 109,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 3.6
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 4.42
+  },
+  {
+   "rank": 1,
+   "near": [
+    "new",
+    "neue",
+    "neuen",
+    "nuevo",
+    "nueva",
+    "nuevos",
+    "nuevas",
+    "nouvelle"
+   ],
+   "angle": 78.72
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 1.85
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 3.56
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 1.29
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 6.21
+  },
+  {
+   "rank": 19,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 3.09
+  },
+  {
+   "rank": 15,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 4.19
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 2.34
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 0.32
+  },
+  {
+   "rank": 9,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "innate"
+   ],
+   "angle": 3.73
+  },
+  {
+   "rank": 30,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 4.33
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 4.18
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 1.26
+  },
+  {
+   "rank": 73,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 6.19
+  },
+  {
+   "rank": 9,
+   "near": [
+    "small",
+    "pequ",
+    "peque",
+    "tiny",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "petites"
+   ],
+   "angle": 10.42
+  },
+  {
+   "rank": 15,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "tomorrow",
+    "upcoming",
+    "someday"
+   ],
+   "angle": 7.74
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 5.24
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 1.23
+  },
+  {
+   "rank": 1157,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.05
+  },
+  {
+   "rank": 92,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 2.73
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 3.04
+  },
+  {
+   "rank": 9,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 9.11
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 2.58
+  },
+  {
+   "rank": 6,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "hot",
+    "cool",
+    "warm",
+    "chilled",
+    "cooler"
+   ],
+   "angle": 9.54
+  },
+  {
+   "rank": 180,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 1.17
+  },
+  {
+   "rank": 109,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 1.12
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 0.89
+  },
+  {
+   "rank": 18,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 0.96
+  },
+  {
+   "rank": 1,
+   "near": [
+    "summer",
+    "summers",
+    "winter",
+    "autumn",
+    "summ",
+    "spring",
+    "winters",
+    "seasonal"
+   ],
+   "angle": 56.01
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 2.42
+  },
+  {
+   "rank": 19,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 1.11
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 1.03
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 0.68
+  },
+  {
+   "rank": 17,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "thick"
+   ],
+   "angle": 1.57
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 2.37
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 1.11
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 0.76
+  },
+  {
+   "rank": 28,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 0.68
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 2.33
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 1.27
+  },
+  {
+   "rank": 98,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 1.48
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 2.14
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 3.43
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 1.44
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 1.32
+  },
+  {
+   "rank": 1267,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 0.89
+  },
+  {
+   "rank": 98,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.24
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 1.92
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 1.68
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 6.93
+  },
+  {
+   "rank": 6,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "chilled",
+    "hot",
+    "warm",
+    "cool",
+    "icy"
+   ],
+   "angle": 9.83
+  },
+  {
+   "rank": 177,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 7.23
+  },
+  {
+   "rank": 110,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 1.3
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 9.16
+  },
+  {
+   "rank": 20,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 3.22
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 4.15
+  },
+  {
+   "rank": 1,
+   "near": [
+    "wet",
+    "moist",
+    "damp",
+    "dry",
+    "humid",
+    "moisture",
+    "rainy",
+    "soaked"
+   ],
+   "angle": 70.33
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 3.13
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 2.37
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 2.2
+  },
+  {
+   "rank": 17,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 4.15
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 6.48
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 4.86
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 1.54
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 1.12
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 4.35
+  },
+  {
+   "rank": 18,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 8.07
+  },
+  {
+   "rank": 103,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 2.65
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 2.59
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 0.26
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 2.17
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 1.18
+  },
+  {
+   "rank": 1277,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.47
+  },
+  {
+   "rank": 98,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.4
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 1.46
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 0.93
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 6.47
+  },
+  {
+   "rank": 4,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "warm",
+    "cool",
+    "chilled",
+    "hot",
+    "icy"
+   ],
+   "angle": 5.56
+  },
+  {
+   "rank": 185,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 1.89
+  },
+  {
+   "rank": 111,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 1.66
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaner",
+    "cleaned",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 4.73
+  },
+  {
+   "rank": 17,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 2.48
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 1.2
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 3.61
+  },
+  {
+   "rank": 1,
+   "near": [
+    "sad",
+    "sadness",
+    "saddened",
+    "tragic",
+    "sorrow",
+    "sadly",
+    "melanch",
+    "unhappy"
+   ],
+   "angle": 76.58
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 2.49
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "enrich",
+    "wealthy",
+    "riches"
+   ],
+   "angle": 4.17
+  },
+  {
+   "rank": 17,
+   "near": [
+    "heavy",
+    "heavier",
+    "heav",
+    "heavily",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "thick"
+   ],
+   "angle": 4.22
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 5.45
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 5.24
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 1.51
+  },
+  {
+   "rank": 28,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "beauty",
+    "lovely",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 10.14
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 1.13
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 5.13
+  },
+  {
+   "rank": 90,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 3.93
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 1.05
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 2.29
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 4.4
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 7.57
+  },
+  {
+   "rank": 1087,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 2.96
+  },
+  {
+   "rank": 94,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 2.13
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 1.82
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 1.65
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 4.68
+  },
+  {
+   "rank": 6,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "chilled",
+    "warm",
+    "hot",
+    "icy"
+   ],
+   "angle": 6.93
+  },
+  {
+   "rank": 133,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 9.16
+  },
+  {
+   "rank": 116,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 5.2
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 7.48
+  },
+  {
+   "rank": 20,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 4.24
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 1.16
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 3.01
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 2.95
+  },
+  {
+   "rank": 1,
+   "near": [
+    "closed",
+    "closes",
+    "closing",
+    "closure",
+    "closures",
+    "cerr",
+    "open",
+    "sealed"
+   ],
+   "angle": 72.63
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 1.26
+  },
+  {
+   "rank": 17,
+   "near": [
+    "heavy",
+    "heavier",
+    "heav",
+    "heavily",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 2.75
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 3.26
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 3.15
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 2.89
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 1.88
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 3.08
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 3.85
+  },
+  {
+   "rank": 103,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 0.48
+  },
+  {
+   "rank": 9,
+   "near": [
+    "small",
+    "pequ",
+    "peque",
+    "tiny",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "petites"
+   ],
+   "angle": 5.05
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 1.0
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 2.96
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 2.07
+  },
+  {
+   "rank": 1131,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 2.22
+  },
+  {
+   "rank": 96,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 3.82
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 2.92
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 2.66
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 6.48
+  },
+  {
+   "rank": 6,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "chilled",
+    "warm",
+    "hot",
+    "icy"
+   ],
+   "angle": 5.22
+  },
+  {
+   "rank": 192,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 2.67
+  },
+  {
+   "rank": 102,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 3.72
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 2.89
+  },
+  {
+   "rank": 20,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 7.23
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 1.27
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 4.27
+  },
+  {
+   "rank": 19,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 4.22
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 1.29
+  },
+  {
+   "rank": 1,
+   "near": [
+    "poor",
+    "poorer",
+    "poorest",
+    "poorly",
+    "impoverished",
+    "pau",
+    "inadequate",
+    "bad"
+   ],
+   "angle": 79.56
+  },
+  {
+   "rank": 13,
+   "near": [
+    "heavy",
+    "heavier",
+    "heav",
+    "heavily",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 9.01
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 4.89
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 2.99
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 2.73
+  },
+  {
+   "rank": 26,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 9.65
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 2.29
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 2.16
+  },
+  {
+   "rank": 91,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 7.94
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "peque",
+    "tiny",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 6.36
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 1.85
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 2.8
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 0.88
+  },
+  {
+   "rank": 1266,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.96
+  },
+  {
+   "rank": 101,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 2.84
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 2.57
+  },
+  {
+   "rank": 11,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 4.93
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 15.22
+  },
+  {
+   "rank": 4,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "warm",
+    "cool",
+    "chilled",
+    "hot",
+    "icy"
+   ],
+   "angle": 6.5
+  },
+  {
+   "rank": 201,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 3.09
+  },
+  {
+   "rank": 104,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 3.88
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 4.17
+  },
+  {
+   "rank": 17,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 4.34
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 1.48
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 4.07
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 4.21
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 3.56
+  },
+  {
+   "rank": 19,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "enrich",
+    "wealthy",
+    "riches"
+   ],
+   "angle": 7.17
+  },
+  {
+   "rank": 1,
+   "near": [
+    "light",
+    "lighter",
+    "lights",
+    "luz",
+    "lighting",
+    "lightweight",
+    "lighten",
+    "lightly"
+   ],
+   "angle": 78.88
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 7.48
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 4.65
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 2.85
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 3.61
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 7.47
+  },
+  {
+   "rank": 21,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 3.99
+  },
+  {
+   "rank": 65,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "heights",
+    "towering",
+    "tally",
+    "altura"
+   ],
+   "angle": 9.42
+  },
+  {
+   "rank": 9,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "petites"
+   ],
+   "angle": 8.31
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 2.47
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 1.18
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 4.3
+  },
+  {
+   "rank": 1417,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.91
+  },
+  {
+   "rank": 93,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 3.54
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 1.02
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 1.54
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 7.57
+  },
+  {
+   "rank": 7,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "chilled",
+    "cool",
+    "hot",
+    "warm",
+    "icy"
+   ],
+   "angle": 8.1
+  },
+  {
+   "rank": 175,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 1.53
+  },
+  {
+   "rank": 108,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 0.95
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 4.79
+  },
+  {
+   "rank": 20,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 3.47
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 1.6
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 6.05
+  },
+  {
+   "rank": 21,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 3.27
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 3.8
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 4.11
+  },
+  {
+   "rank": 21,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 9.95
+  },
+  {
+   "rank": 1,
+   "near": [
+    "hard",
+    "harder",
+    "hardness",
+    "hardest",
+    "hardened",
+    "tough",
+    "hardcoded",
+    "soft"
+   ],
+   "angle": 71.59
+  },
+  {
+   "rank": 8,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "rough"
+   ],
+   "angle": 11.37
+  },
+  {
+   "rank": 9,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "innate"
+   ],
+   "angle": 3.03
+  },
+  {
+   "rank": 26,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 2.13
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 4.28
+  },
+  {
+   "rank": 17,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 8.25
+  },
+  {
+   "rank": 120,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 3.33
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "peque",
+    "tiny",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 6.72
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 0.26
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 3.4
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 2.68
+  },
+  {
+   "rank": 1305,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.25
+  },
+  {
+   "rank": 98,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 0.19
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 1.22
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 2.61
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 6.54
+  },
+  {
+   "rank": 4,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "warm",
+    "hot",
+    "chilled",
+    "cool",
+    "icy"
+   ],
+   "angle": 4.84
+  },
+  {
+   "rank": 171,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 2.53
+  },
+  {
+   "rank": 111,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 2.95
+  },
+  {
+   "rank": 11,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleaners"
+   ],
+   "angle": 14.14
+  },
+  {
+   "rank": 19,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 1.86
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 3.81
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 7.03
+  },
+  {
+   "rank": 19,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 4.12
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 2.82
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 3.45
+  },
+  {
+   "rank": 17,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 6.08
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 12.17
+  },
+  {
+   "rank": 1,
+   "near": [
+    "rough",
+    "crude",
+    "coarse",
+    "roughly",
+    "rugged",
+    "rude",
+    "rou",
+    "rud"
+   ],
+   "angle": 77.03
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 3.61
+  },
+  {
+   "rank": 26,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 4.91
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 4.86
+  },
+  {
+   "rank": 17,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 7.1
+  },
+  {
+   "rank": 104,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 4.23
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 5.72
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 1.65
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 1.86
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 2.58
+  },
+  {
+   "rank": 1288,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 0.85
+  },
+  {
+   "rank": 101,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.51
+  }
+ ],
+ [
+  {
+   "rank": 24,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 6.1
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 1.89
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 2.28
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "hot",
+    "chilled",
+    "icy"
+   ],
+   "angle": 2.89
+  },
+  {
+   "rank": 179,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 3.44
+  },
+  {
+   "rank": 111,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 1.75
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 4.11
+  },
+  {
+   "rank": 20,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 1.68
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 2.45
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 2.69
+  },
+  {
+   "rank": 19,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 2.08
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 3.1
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 2.7
+  },
+  {
+   "rank": 18,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 2.54
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 4.44
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 3.69
+  },
+  {
+   "rank": 1,
+   "near": [
+    "artificial",
+    "artificially",
+    "unnatural",
+    "synthetic",
+    "art",
+    "artistic",
+    "artifact",
+    "fake"
+   ],
+   "angle": 77.78
+  },
+  {
+   "rank": 26,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 3.97
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 1.96
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "silent",
+    "quietly",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 2.37
+  },
+  {
+   "rank": 100,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 1.08
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 3.91
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 1.98
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 3.55
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 1.89
+  },
+  {
+   "rank": 1370,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.93
+  },
+  {
+   "rank": 97,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.25
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antiqu",
+    "antique",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 7.1
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 2.19
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 6.71
+  },
+  {
+   "rank": 4,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "warm",
+    "cool",
+    "hot",
+    "chilled",
+    "icy"
+   ],
+   "angle": 3.31
+  },
+  {
+   "rank": 189,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 2.84
+  },
+  {
+   "rank": 110,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 3.78
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 7.14
+  },
+  {
+   "rank": 18,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 8.56
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 1.31
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 1.1
+  },
+  {
+   "rank": 19,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 10.67
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 1.07
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 8.47
+  },
+  {
+   "rank": 14,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "thick"
+   ],
+   "angle": 6.12
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 1.92
+  },
+  {
+   "rank": 9,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 4.56
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 4.57
+  },
+  {
+   "rank": 1,
+   "near": [
+    "ugly",
+    "ugl",
+    "nasty",
+    "horrible",
+    "disgusting",
+    "unpleasant",
+    "messy",
+    "gorgeous"
+   ],
+   "angle": 71.49
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 3.03
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 4.73
+  },
+  {
+   "rank": 69,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "heights",
+    "towering",
+    "tally",
+    "altura"
+   ],
+   "angle": 4.21
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 3.04
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 2.21
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "survive",
+    "lived"
+   ],
+   "angle": 4.53
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 7.65
+  },
+  {
+   "rank": 1075,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 3.26
+  },
+  {
+   "rank": 104,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.86
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 2.22
+  },
+  {
+   "rank": 11,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 3.38
+  },
+  {
+   "rank": 7,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "bright",
+    "dusk"
+   ],
+   "angle": 19.91
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "hot",
+    "chilled",
+    "icy"
+   ],
+   "angle": 4.37
+  },
+  {
+   "rank": 192,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 3.68
+  },
+  {
+   "rank": 108,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 2.71
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 5.38
+  },
+  {
+   "rank": 20,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 3.46
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 2.78
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 4.39
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 0.72
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 3.07
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "enrich",
+    "wealthy",
+    "riches"
+   ],
+   "angle": 1.92
+  },
+  {
+   "rank": 19,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "thick"
+   ],
+   "angle": 4.16
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 4.09
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 4.19
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 2.61
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 2.4
+  },
+  {
+   "rank": 1,
+   "near": [
+    "black",
+    "blacks",
+    "blacklist",
+    "schwar",
+    "white",
+    "negro",
+    "zwarte",
+    "dark"
+   ],
+   "angle": 67.65
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 2.47
+  },
+  {
+   "rank": 102,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 1.84
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "peque",
+    "tiny",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 6.03
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 0.64
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 0.64
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 2.47
+  },
+  {
+   "rank": 1244,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 0.65
+  },
+  {
+   "rank": 94,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 0.84
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 2.26
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 3.67
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 8.3
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "hot",
+    "warm",
+    "chilled",
+    "cool",
+    "icy"
+   ],
+   "angle": 7.74
+  },
+  {
+   "rank": 175,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 3.87
+  },
+  {
+   "rank": 107,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 1.05
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleaners"
+   ],
+   "angle": 9.9
+  },
+  {
+   "rank": 17,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 3.89
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 1.68
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 9.73
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 5.88
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 1.67
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "enrich",
+    "wealthy",
+    "riches"
+   ],
+   "angle": 3.42
+  },
+  {
+   "rank": 15,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 8.33
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 9.88
+  },
+  {
+   "rank": 9,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 7.34
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 2.58
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 4.45
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 3.91
+  },
+  {
+   "rank": 1,
+   "near": [
+    "loud",
+    "louder",
+    "loudly",
+    "noisy",
+    "lou",
+    "noise",
+    "audible",
+    "aloud"
+   ],
+   "angle": 78.12
+  },
+  {
+   "rank": 81,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "heights",
+    "towering",
+    "tally",
+    "altura"
+   ],
+   "angle": 10.76
+  },
+  {
+   "rank": 7,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "large",
+    "kleinen"
+   ],
+   "angle": 5.51
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 1.21
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 4.28
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 2.63
+  },
+  {
+   "rank": 1182,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 2.3
+  },
+  {
+   "rank": 89,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.39
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 1.56
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 1.81
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 7.21
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "chilled",
+    "hot",
+    "icy"
+   ],
+   "angle": 6.17
+  },
+  {
+   "rank": 191,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 2.81
+  },
+  {
+   "rank": 109,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 1.71
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 2.13
+  },
+  {
+   "rank": 16,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 7.75
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 1.81
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 2.91
+  },
+  {
+   "rank": 18,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 3.98
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 4.51
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "enrich",
+    "wealthy",
+    "riches"
+   ],
+   "angle": 7.37
+  },
+  {
+   "rank": 13,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lightweight"
+   ],
+   "angle": 10.56
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 7.97
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 3.68
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 1.71
+  },
+  {
+   "rank": 28,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 1.25
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 2.96
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "silent",
+    "quietly",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 4.96
+  },
+  {
+   "rank": 1,
+   "near": [
+    "short",
+    "shorter",
+    "shorts",
+    "shortest",
+    "shortened",
+    "shorten",
+    "brief",
+    "long"
+   ],
+   "angle": 84.61
+  },
+  {
+   "rank": 10,
+   "near": [
+    "small",
+    "pequ",
+    "peque",
+    "smaller",
+    "tiny",
+    "kleine",
+    "kleinen",
+    "petites"
+   ],
+   "angle": 18.59
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 2.39
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 3.91
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 1.39
+  },
+  {
+   "rank": 1131,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 4.11
+  },
+  {
+   "rank": 89,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 3.45
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 3.9
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 0.12
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 5.8
+  },
+  {
+   "rank": 4,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "warm",
+    "cool",
+    "chilled",
+    "hot",
+    "icy"
+   ],
+   "angle": 4.33
+  },
+  {
+   "rank": 168,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 4.65
+  },
+  {
+   "rank": 107,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 2.02
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 2.5
+  },
+  {
+   "rank": 22,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 6.88
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 1.65
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 1.99
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 0.92
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 4.26
+  },
+  {
+   "rank": 19,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "enrich",
+    "wealthy",
+    "riches"
+   ],
+   "angle": 4.72
+  },
+  {
+   "rank": 20,
+   "near": [
+    "heavy",
+    "heavier",
+    "heav",
+    "heavily",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 11.84
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 5.67
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 4.67
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 3.67
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 3.09
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 5.26
+  },
+  {
+   "rank": 17,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 4.4
+  },
+  {
+   "rank": 1322,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 9.5
+  },
+  {
+   "rank": 1,
+   "near": [
+    "large",
+    "larger",
+    "huge",
+    "small",
+    "largest",
+    "larg",
+    "big",
+    "grandes"
+   ],
+   "angle": 64.22
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 1.91
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 3.37
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 1.24
+  },
+  {
+   "rank": 1159,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.77
+  },
+  {
+   "rank": 96,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 0.25
+  }
+ ],
+ [
+  {
+   "rank": 24,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 5.01
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 0.36
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 2.34
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "hot",
+    "chilled",
+    "icy"
+   ],
+   "angle": 1.34
+  },
+  {
+   "rank": 184,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 2.18
+  },
+  {
+   "rank": 109,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 2.14
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 1.45
+  },
+  {
+   "rank": 21,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 8.44
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 3.28
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 0.36
+  },
+  {
+   "rank": 19,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 1.03
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 1.57
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 1.33
+  },
+  {
+   "rank": 17,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "thick"
+   ],
+   "angle": 2.67
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 1.44
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 1.59
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 2.32
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 3.21
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 0.74
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 1.28
+  },
+  {
+   "rank": 96,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 0.37
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 1.43
+  },
+  {
+   "rank": 1,
+   "near": [
+    "past",
+    "paste",
+    "pasado",
+    "previous",
+    "pasture",
+    "beyond",
+    "pastor",
+    "prior"
+   ],
+   "angle": 79.47
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 2.08
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 1.26
+  },
+  {
+   "rank": 1224,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 1.91
+  },
+  {
+   "rank": 94,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.83
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 3.0
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 1.33
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 5.28
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "hot",
+    "chilled",
+    "icy"
+   ],
+   "angle": 5.95
+  },
+  {
+   "rank": 202,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 6.27
+  },
+  {
+   "rank": 158,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 6.75
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 2.53
+  },
+  {
+   "rank": 16,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 5.14
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 2.51
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 7.96
+  },
+  {
+   "rank": 18,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 4.52
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 3.25
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 3.07
+  },
+  {
+   "rank": 17,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "lighter"
+   ],
+   "angle": 3.65
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 2.42
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 2.09
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 2.97
+  },
+  {
+   "rank": 27,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 3.22
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 1.96
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 2.75
+  },
+  {
+   "rank": 81,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 2.18
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 4.7
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 3.32
+  },
+  {
+   "rank": 1,
+   "near": [
+    "dead",
+    "deceased",
+    "deadlock",
+    "died",
+    "deadline",
+    "corpse",
+    "corpses",
+    "death"
+   ],
+   "angle": 76.46
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "lover",
+    "amor",
+    "lovers",
+    "amour"
+   ],
+   "angle": 1.39
+  },
+  {
+   "rank": 1231,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 0.79
+  },
+  {
+   "rank": 95,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.23
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 1.24
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 3.36
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 3.21
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "chilled",
+    "hot",
+    "icy"
+   ],
+   "angle": 3.78
+  },
+  {
+   "rank": 185,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 1.87
+  },
+  {
+   "rank": 107,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 0.94
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 0.98
+  },
+  {
+   "rank": 20,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 2.77
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 0.91
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 3.19
+  },
+  {
+   "rank": 19,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 7.4
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 2.44
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 1.92
+  },
+  {
+   "rank": 17,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "thick"
+   ],
+   "angle": 1.66
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 2.95
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 2.66
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 1.96
+  },
+  {
+   "rank": 22,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 7.73
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 2.62
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 1.71
+  },
+  {
+   "rank": 87,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 1.75
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 2.67
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 3.37
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 2.14
+  },
+  {
+   "rank": 1,
+   "near": [
+    "hate",
+    "hates",
+    "hatred",
+    "hated",
+    "dislike",
+    "hateful",
+    "dislikes",
+    "love"
+   ],
+   "angle": 72.52
+  },
+  {
+   "rank": 1834,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 3.88
+  },
+  {
+   "rank": 97,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.53
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 1.45
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 1.73
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 4.78
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "hot",
+    "chilled",
+    "icy"
+   ],
+   "angle": 2.5
+  },
+  {
+   "rank": 185,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 1.89
+  },
+  {
+   "rank": 108,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 1.51
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 1.46
+  },
+  {
+   "rank": 20,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 0.72
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 2.21
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 0.68
+  },
+  {
+   "rank": 20,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 1.79
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 2.44
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "wealthy",
+    "enrich",
+    "riches"
+   ],
+   "angle": 1.05
+  },
+  {
+   "rank": 15,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "thick"
+   ],
+   "angle": 1.29
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 2.13
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 1.39
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 1.68
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 2.18
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 1.93
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 1.33
+  },
+  {
+   "rank": 110,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "heights",
+    "towering",
+    "tally",
+    "altura"
+   ],
+   "angle": 4.31
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 1.65
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 2.45
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 1.76
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 6.79
+  },
+  {
+   "rank": 1,
+   "near": [
+    "lie",
+    "lies",
+    "lying",
+    "lied",
+    "liegt",
+    "lay",
+    "liar",
+    "lieutenant"
+   ],
+   "angle": 87.22
+  },
+  {
+   "rank": 95,
+   "near": [
+    "order",
+    "orders",
+    "ordering",
+    "orden",
+    "ordered",
+    "ord",
+    "reorder",
+    "orderby"
+   ],
+   "angle": 1.13
+  }
+ ],
+ [
+  {
+   "rank": 23,
+   "near": [
+    "ancient",
+    "anc",
+    "antique",
+    "antiqu",
+    "medieval",
+    "ancestral",
+    "old",
+    "ance"
+   ],
+   "angle": 2.04
+  },
+  {
+   "rank": 10,
+   "near": [
+    "night",
+    "nights",
+    "nighttime",
+    "noche",
+    "evening",
+    "nuit",
+    "noct",
+    "nightly"
+   ],
+   "angle": 2.37
+  },
+  {
+   "rank": 8,
+   "near": [
+    "dark",
+    "darker",
+    "darkness",
+    "darkest",
+    "darken",
+    "dunk",
+    "black",
+    "bright"
+   ],
+   "angle": 3.62
+  },
+  {
+   "rank": 5,
+   "near": [
+    "cold",
+    "colder",
+    "chilly",
+    "cool",
+    "warm",
+    "hot",
+    "chilled",
+    "icy"
+   ],
+   "angle": 1.09
+  },
+  {
+   "rank": 170,
+   "near": [
+    "empty",
+    "empt",
+    "emptied",
+    "vacant",
+    "blank",
+    "hollow",
+    "isempty",
+    "vac"
+   ],
+   "angle": 2.66
+  },
+  {
+   "rank": 109,
+   "near": [
+    "broken",
+    "broke",
+    "breaking",
+    "breaks",
+    "break",
+    "shattered",
+    "breakdown",
+    "fractured"
+   ],
+   "angle": 3.33
+  },
+  {
+   "rank": 13,
+   "near": [
+    "clean",
+    "cleaned",
+    "cleaner",
+    "cleaning",
+    "cleans",
+    "cleanliness",
+    "cleanup",
+    "cleanly"
+   ],
+   "angle": 0.07
+  },
+  {
+   "rank": 20,
+   "near": [
+    "old",
+    "older",
+    "olds",
+    "vieux",
+    "vieille",
+    "oldest",
+    "outdated",
+    "ancient"
+   ],
+   "angle": 3.64
+  },
+  {
+   "rank": 3,
+   "near": [
+    "winter",
+    "winters",
+    "summer",
+    "autumn",
+    "spring",
+    "summers",
+    "seasonal",
+    "offseason"
+   ],
+   "angle": 2.22
+  },
+  {
+   "rank": 5,
+   "near": [
+    "dry",
+    "dried",
+    "drying",
+    "dryer",
+    "wet",
+    "drought",
+    "moist",
+    "parch"
+   ],
+   "angle": 1.33
+  },
+  {
+   "rank": 19,
+   "near": [
+    "happy",
+    "happiness",
+    "happier",
+    "unhappy",
+    "happily",
+    "feliz",
+    "happiest",
+    "joyful"
+   ],
+   "angle": 1.61
+  },
+  {
+   "rank": 7,
+   "near": [
+    "open",
+    "opens",
+    "openness",
+    "opened",
+    "opening",
+    "abrir",
+    "closed",
+    "openly"
+   ],
+   "angle": 3.37
+  },
+  {
+   "rank": 18,
+   "near": [
+    "rich",
+    "richer",
+    "richness",
+    "richest",
+    "enriched",
+    "enrich",
+    "wealthy",
+    "riches"
+   ],
+   "angle": 3.24
+  },
+  {
+   "rank": 17,
+   "near": [
+    "heavy",
+    "heavier",
+    "heavily",
+    "heav",
+    "heavyweight",
+    "hefty",
+    "schwer",
+    "thick"
+   ],
+   "angle": 2.25
+  },
+  {
+   "rank": 7,
+   "near": [
+    "soft",
+    "softer",
+    "soften",
+    "softened",
+    "softly",
+    "softmax",
+    "hard",
+    "software"
+   ],
+   "angle": 0.48
+  },
+  {
+   "rank": 10,
+   "near": [
+    "smooth",
+    "smoother",
+    "smoothly",
+    "smoothed",
+    "smoothing",
+    "seamless",
+    "smo",
+    "silky"
+   ],
+   "angle": 1.59
+  },
+  {
+   "rank": 8,
+   "near": [
+    "natural",
+    "naturally",
+    "natur",
+    "nat",
+    "natuur",
+    "unnatural",
+    "nature",
+    "artificial"
+   ],
+   "angle": 2.67
+  },
+  {
+   "rank": 29,
+   "near": [
+    "beautiful",
+    "gorgeous",
+    "beautifully",
+    "lovely",
+    "beauty",
+    "magnificent",
+    "wonderful",
+    "beaut"
+   ],
+   "angle": 3.24
+  },
+  {
+   "rank": 5,
+   "near": [
+    "white",
+    "whites",
+    "blanc",
+    "whit",
+    "black",
+    "blanco",
+    "whitelist",
+    "whitespace"
+   ],
+   "angle": 1.19
+  },
+  {
+   "rank": 19,
+   "near": [
+    "quiet",
+    "quieter",
+    "quietly",
+    "silent",
+    "silence",
+    "calm",
+    "silenced",
+    "tranquil"
+   ],
+   "angle": 2.43
+  },
+  {
+   "rank": 78,
+   "near": [
+    "tall",
+    "taller",
+    "tallest",
+    "height",
+    "towering",
+    "heights",
+    "tally",
+    "altura"
+   ],
+   "angle": 4.07
+  },
+  {
+   "rank": 8,
+   "near": [
+    "small",
+    "pequ",
+    "tiny",
+    "peque",
+    "smaller",
+    "kleine",
+    "kleinen",
+    "large"
+   ],
+   "angle": 1.81
+  },
+  {
+   "rank": 14,
+   "near": [
+    "future",
+    "futuro",
+    "fut",
+    "futures",
+    "futuristic",
+    "upcoming",
+    "tomorrow",
+    "someday"
+   ],
+   "angle": 1.43
+  },
+  {
+   "rank": 14,
+   "near": [
+    "alive",
+    "living",
+    "vivo",
+    "live",
+    "viv",
+    "vive",
+    "lived",
+    "survive"
+   ],
+   "angle": 2.28
+  },
+  {
+   "rank": 10,
+   "near": [
+    "love",
+    "loves",
+    "loving",
+    "loved",
+    "amor",
+    "lover",
+    "lovers",
+    "amour"
+   ],
+   "angle": 0.25
+  },
+  {
+   "rank": 1303,
+   "near": [
+    "truth",
+    "truths",
+    "truthful",
+    "verdad",
+    "verdade",
+    "honesty",
+    "falsehood",
+    "honestly"
+   ],
+   "angle": 2.8
+  },
+  {
+   "rank": 1,
+   "near": [
+    "chaos",
+    "chaotic",
+    "turmoil",
+    "cha",
+    "disorder",
+    "randomness",
+    "madness",
+    "turbulence"
+   ],
+   "angle": 86.85
+  }
+ ]
+]
