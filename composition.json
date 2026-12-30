@@ -1,0 +1,3712 @@
+{
+ "tasks": {
+  "Opposite + Opposite": [
+   {
+    "x": "true",
+    "a": "false",
+    "b": "false",
+    "y": "true",
+    "first": {
+     "first": "false",
+     "top": [
+      "false",
+      "error",
+      "lie"
+     ],
+     "raw": " false"
+    },
+    "reverseFirst": {
+     "first": "false",
+     "top": [
+      "false",
+      "error",
+      "lie"
+     ],
+     "raw": " false"
+    },
+    "chain": {
+     "first": "true",
+     "top": [
+      "true",
+      "unknown",
+      "real"
+     ],
+     "raw": " true"
+    },
+    "reverse": {
+     "first": "true",
+     "top": [
+      "true",
+      "unknown",
+      "real"
+     ],
+     "raw": " true"
+    },
+    "sum": {
+     "first": "false",
+     "top": [
+      "false",
+      "falsehood",
+      "untrue"
+     ],
+     "raw": "false"
+    },
+    "half": {
+     "first": "false",
+     "top": [
+      "false",
+      "error",
+      "lie"
+     ],
+     "raw": " false"
+    },
+    "bare": {
+     "first": "true",
+     "top": [
+      "true",
+      "false",
+      "error"
+     ],
+     "raw": " ok"
+    }
+   },
+   {
+    "x": "light",
+    "a": "heavy",
+    "b": "heavy",
+    "y": "light",
+    "first": {
+     "first": "dark",
+     "top": [
+      "dark",
+      "shadow",
+      "darkness"
+     ],
+     "raw": " dark"
+    },
+    "reverseFirst": {
+     "first": "dark",
+     "top": [
+      "dark",
+      "shadow",
+      "darkness"
+     ],
+     "raw": " dark"
+    },
+    "chain": {
+     "first": "light",
+     "top": [
+      "light",
+      "bright",
+      "white"
+     ],
+     "raw": " light"
+    },
+    "reverse": {
+     "first": "light",
+     "top": [
+      "light",
+      "bright",
+      "white"
+     ],
+     "raw": " light"
+    },
+    "sum": {
+     "first": "darkness",
+     "top": [
+      "darkness",
+      "dark",
+      "dusk"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "dark",
+     "top": [
+      "dark",
+      "shadow",
+      "darkness"
+     ],
+     "raw": " dark"
+    },
+    "bare": {
+     "first": "light",
+     "top": [
+      "light",
+      "dark",
+      "the"
+     ],
+     "raw": " light"
+    }
+   },
+   {
+    "x": "high",
+    "a": "low",
+    "b": "low",
+    "y": "high",
+    "first": {
+     "first": "low",
+     "top": [
+      "low",
+      "ground",
+      "medium"
+     ],
+     "raw": " low"
+    },
+    "reverseFirst": {
+     "first": "low",
+     "top": [
+      "low",
+      "ground",
+      "medium"
+     ],
+     "raw": " low"
+    },
+    "chain": {
+     "first": "high",
+     "top": [
+      "high",
+      "low",
+      "higher"
+     ],
+     "raw": " high"
+    },
+    "reverse": {
+     "first": "high",
+     "top": [
+      "high",
+      "low",
+      "higher"
+     ],
+     "raw": " high"
+    },
+    "sum": {
+     "first": "low",
+     "top": [
+      "low",
+      "light",
+      "contrast"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "low",
+     "top": [
+      "low",
+      "ground",
+      "medium"
+     ],
+     "raw": " low"
+    },
+    "bare": {
+     "first": "low",
+     "top": [
+      "low",
+      "high",
+      "medium"
+     ],
+     "raw": " low"
+    }
+   },
+   {
+    "x": "good",
+    "a": "bad",
+    "b": "bad",
+    "y": "good",
+    "first": {
+     "first": "bad",
+     "top": [
+      "bad",
+      "evil",
+      "not"
+     ],
+     "raw": " bad"
+    },
+    "reverseFirst": {
+     "first": "bad",
+     "top": [
+      "bad",
+      "evil",
+      "not"
+     ],
+     "raw": " bad"
+    },
+    "chain": {
+     "first": "good",
+     "top": [
+      "good",
+      "not",
+      "bad"
+     ],
+     "raw": " good"
+    },
+    "reverse": {
+     "first": "good",
+     "top": [
+      "good",
+      "not",
+      "bad"
+     ],
+     "raw": " good"
+    },
+    "sum": {
+     "first": "bad",
+     "top": [
+      "bad",
+      "evil",
+      "opposite"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "bad",
+     "top": [
+      "bad",
+      "evil",
+      "not"
+     ],
+     "raw": " bad"
+    },
+    "bare": {
+     "first": "good",
+     "top": [
+      "good",
+      "bad",
+      "not"
+     ],
+     "raw": " good"
+    }
+   },
+   {
+    "x": "tall",
+    "a": "short",
+    "b": "short",
+    "y": "tall",
+    "first": {
+     "first": "short",
+     "top": [
+      "short",
+      "small",
+      "wide"
+     ],
+     "raw": " short"
+    },
+    "reverseFirst": {
+     "first": "short",
+     "top": [
+      "short",
+      "small",
+      "wide"
+     ],
+     "raw": " short"
+    },
+    "chain": {
+     "first": "long",
+     "top": [
+      "long",
+      "full",
+      "tall"
+     ],
+     "raw": " long"
+    },
+    "reverse": {
+     "first": "long",
+     "top": [
+      "long",
+      "full",
+      "tall"
+     ],
+     "raw": " long"
+    },
+    "sum": {
+     "first": "short",
+     "top": [
+      "short",
+      "dwarf",
+      "broad"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "short",
+     "top": [
+      "short",
+      "small",
+      "wide"
+     ],
+     "raw": " short"
+    },
+    "bare": {
+     "first": "short",
+     "top": [
+      "short",
+      "tall",
+      "height"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "small",
+    "a": "large",
+    "b": "large",
+    "y": "small",
+    "first": {
+     "first": "big",
+     "top": [
+      "big",
+      "large",
+      "huge"
+     ],
+     "raw": " big"
+    },
+    "reverseFirst": {
+     "first": "big",
+     "top": [
+      "big",
+      "large",
+      "huge"
+     ],
+     "raw": " big"
+    },
+    "chain": {
+     "first": "small",
+     "top": [
+      "small",
+      "little",
+      "tiny"
+     ],
+     "raw": " small"
+    },
+    "reverse": {
+     "first": "small",
+     "top": [
+      "small",
+      "little",
+      "tiny"
+     ],
+     "raw": " small"
+    },
+    "sum": {
+     "first": "giant",
+     "top": [
+      "giant",
+      "large",
+      "big"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "big",
+     "top": [
+      "big",
+      "large",
+      "huge"
+     ],
+     "raw": " big"
+    },
+    "bare": {
+     "first": "small",
+     "top": [
+      "small",
+      "large",
+      "medium"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "happy",
+    "a": "sad",
+    "b": "sad",
+    "y": "happy",
+    "first": {
+     "first": "sad",
+     "top": [
+      "sad",
+      "angry",
+      "unhappy"
+     ],
+     "raw": " sad"
+    },
+    "reverseFirst": {
+     "first": "sad",
+     "top": [
+      "sad",
+      "angry",
+      "unhappy"
+     ],
+     "raw": " sad"
+    },
+    "chain": {
+     "first": "happy",
+     "top": [
+      "happy",
+      "joy",
+      "funny"
+     ],
+     "raw": " happy"
+    },
+    "reverse": {
+     "first": "happy",
+     "top": [
+      "happy",
+      "joy",
+      "funny"
+     ],
+     "raw": " happy"
+    },
+    "sum": {
+     "first": "sad",
+     "top": [
+      "sad",
+      "sorrow",
+      "unhappy"
+     ],
+     "raw": "-s"
+    },
+    "half": {
+     "first": "sad",
+     "top": [
+      "sad",
+      "angry",
+      "unhappy"
+     ],
+     "raw": " sad"
+    },
+    "bare": {
+     "first": "happy",
+     "top": [
+      "happy",
+      "sad",
+      "not"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "open",
+    "a": "closed",
+    "b": "closed",
+    "y": "open",
+    "first": {
+     "first": "close",
+     "top": [
+      "close",
+      "closed",
+      "shut"
+     ],
+     "raw": " close"
+    },
+    "reverseFirst": {
+     "first": "close",
+     "top": [
+      "close",
+      "closed",
+      "shut"
+     ],
+     "raw": " close"
+    },
+    "chain": {
+     "first": "open",
+     "top": [
+      "open",
+      "cancel",
+      "opened"
+     ],
+     "raw": " open"
+    },
+    "reverse": {
+     "first": "open",
+     "top": [
+      "open",
+      "cancel",
+      "opened"
+     ],
+     "raw": " open"
+    },
+    "sum": {
+     "first": "close",
+     "top": [
+      "close",
+      "shut",
+      "closed"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "close",
+     "top": [
+      "close",
+      "closed",
+      "shut"
+     ],
+     "raw": " close"
+    },
+    "bare": {
+     "first": "close",
+     "top": [
+      "close",
+      "open",
+      "closed"
+     ],
+     "raw": " close"
+    }
+   },
+   {
+    "x": "strong",
+    "a": "weak",
+    "b": "weak",
+    "y": "strong",
+    "first": {
+     "first": "weak",
+     "top": [
+      "weak",
+      "soft",
+      "light"
+     ],
+     "raw": " weak"
+    },
+    "reverseFirst": {
+     "first": "weak",
+     "top": [
+      "weak",
+      "soft",
+      "light"
+     ],
+     "raw": " weak"
+    },
+    "chain": {
+     "first": "strong",
+     "top": [
+      "strong",
+      "loud",
+      "none"
+     ],
+     "raw": " strong"
+    },
+    "reverse": {
+     "first": "strong",
+     "top": [
+      "strong",
+      "loud",
+      "none"
+     ],
+     "raw": " strong"
+    },
+    "sum": {
+     "first": "weak",
+     "top": [
+      "weak",
+      "weakness",
+      "opposite"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "weak",
+     "top": [
+      "weak",
+      "soft",
+      "light"
+     ],
+     "raw": " weak"
+    },
+    "bare": {
+     "first": "strong",
+     "top": [
+      "strong",
+      "weak",
+      "the"
+     ],
+     "raw": " strong"
+    }
+   },
+   {
+    "x": "rich",
+    "a": "poor",
+    "b": "poor",
+    "y": "rich",
+    "first": {
+     "first": "poor",
+     "top": [
+      "poor",
+      "deep",
+      "green"
+     ],
+     "raw": " poor"
+    },
+    "reverseFirst": {
+     "first": "poor",
+     "top": [
+      "poor",
+      "deep",
+      "green"
+     ],
+     "raw": " poor"
+    },
+    "chain": {
+     "first": "rich",
+     "top": [
+      "rich",
+      "good",
+      "wealthy"
+     ],
+     "raw": " rich"
+    },
+    "reverse": {
+     "first": "rich",
+     "top": [
+      "rich",
+      "good",
+      "wealthy"
+     ],
+     "raw": " rich"
+    },
+    "sum": {
+     "first": "deep",
+     "top": [
+      "deep",
+      "slang",
+      "storm"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "poor",
+     "top": [
+      "poor",
+      "deep",
+      "green"
+     ],
+     "raw": " poor"
+    },
+    "bare": {
+     "first": "rich",
+     "top": [
+      "rich",
+      "poor",
+      "richer"
+     ],
+     "raw": " rich"
+    }
+   },
+   {
+    "x": "inside",
+    "a": "outside",
+    "b": "outside",
+    "y": "inside",
+    "first": {
+     "first": "outside",
+     "top": [
+      "outside",
+      "out",
+      "external"
+     ],
+     "raw": " outside"
+    },
+    "reverseFirst": {
+     "first": "outside",
+     "top": [
+      "outside",
+      "out",
+      "external"
+     ],
+     "raw": " outside"
+    },
+    "chain": {
+     "first": "inside",
+     "top": [
+      "inside",
+      "center",
+      "middle"
+     ],
+     "raw": " inside"
+    },
+    "reverse": {
+     "first": "inside",
+     "top": [
+      "inside",
+      "center",
+      "middle"
+     ],
+     "raw": " inside"
+    },
+    "sum": {
+     "first": "outside",
+     "top": [
+      "outside",
+      "above",
+      "beyond"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "outside",
+     "top": [
+      "outside",
+      "out",
+      "external"
+     ],
+     "raw": " outside"
+    },
+    "bare": {
+     "first": "inside",
+     "top": [
+      "inside",
+      "outside",
+      "the"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "left",
+    "a": "right",
+    "b": "right",
+    "y": "left",
+    "first": {
+     "first": "right",
+     "top": [
+      "right",
+      "down",
+      "top"
+     ],
+     "raw": " right"
+    },
+    "reverseFirst": {
+     "first": "right",
+     "top": [
+      "right",
+      "down",
+      "top"
+     ],
+     "raw": " right"
+    },
+    "chain": {
+     "first": "left",
+     "top": [
+      "left",
+      "wrong",
+      "down"
+     ],
+     "raw": " left"
+    },
+    "reverse": {
+     "first": "left",
+     "top": [
+      "left",
+      "wrong",
+      "down"
+     ],
+     "raw": " left"
+    },
+    "sum": {
+     "first": "right",
+     "top": [
+      "right",
+      "above",
+      "opposite"
+     ],
+     "raw": "-right"
+    },
+    "half": {
+     "first": "right",
+     "top": [
+      "right",
+      "down",
+      "top"
+     ],
+     "raw": " right"
+    },
+    "bare": {
+     "first": "right",
+     "top": [
+      "right",
+      "left",
+      "root"
+     ],
+     "raw": " right"
+    }
+   }
+  ],
+  "Opposite + Plural": [
+   {
+    "x": "friend",
+    "a": "enemy",
+    "b": "friends",
+    "y": "enemies",
+    "first": {
+     "first": "enemy",
+     "top": [
+      "enemy",
+      "foe",
+      "not"
+     ],
+     "raw": " enemy"
+    },
+    "reverseFirst": {
+     "first": "friend",
+     "top": [
+      "friend",
+      "friendly",
+      "fri"
+     ],
+     "raw": " friend"
+    },
+    "chain": {
+     "first": "enemy",
+     "top": [
+      "enemy",
+      "enemies",
+      "monster"
+     ],
+     "raw": " enemy"
+    },
+    "reverse": {
+     "first": "enemy",
+     "top": [
+      "enemy",
+      "foe",
+      "not"
+     ],
+     "raw": " enemy"
+    },
+    "sum": {
+     "first": "enemy",
+     "top": [
+      "enemy",
+      "etc",
+      "foe"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "enemy",
+     "top": [
+      "enemy",
+      "foe",
+      "friend"
+     ],
+     "raw": " enemy"
+    },
+    "bare": {
+     "first": "friend",
+     "top": [
+      "friend",
+      "add",
+      "friends"
+     ],
+     "raw": " friend"
+    }
+   },
+   {
+    "x": "enemy",
+    "a": "friend",
+    "b": "enemies",
+    "y": "friends",
+    "first": {
+     "first": "player",
+     "top": [
+      "player",
+      "hero",
+      "ally"
+     ],
+     "raw": " player"
+    },
+    "reverseFirst": {
+     "first": "enemy",
+     "top": [
+      "enemy",
+      "enemies",
+      "monster"
+     ],
+     "raw": " enemy"
+    },
+    "chain": {
+     "first": "player",
+     "top": [
+      "player",
+      "enemy",
+      "etc"
+     ],
+     "raw": " player"
+    },
+    "reverse": {
+     "first": "player",
+     "top": [
+      "player",
+      "hero",
+      "ally"
+     ],
+     "raw": " player"
+    },
+    "sum": {
+     "first": "etc",
+     "top": [
+      "etc",
+      "soldier",
+      "monster"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "player",
+     "top": [
+      "player",
+      "friend",
+      "enemy"
+     ],
+     "raw": " player"
+    },
+    "bare": {
+     "first": "enemy",
+     "top": [
+      "enemy",
+      "player",
+      "attack"
+     ],
+     "raw": " enemy"
+    }
+   },
+   {
+    "x": "winner",
+    "a": "loser",
+    "b": "winners",
+    "y": "losers",
+    "first": {
+     "first": "loser",
+     "top": [
+      "loser",
+      "runner",
+      "something"
+     ],
+     "raw": " loser"
+    },
+    "reverseFirst": {
+     "first": "winner",
+     "top": [
+      "winner",
+      "the",
+      "loser"
+     ],
+     "raw": " winner"
+    },
+    "chain": {
+     "first": "loser",
+     "top": [
+      "loser",
+      "winner",
+      "losers"
+     ],
+     "raw": " loser"
+    },
+    "reverse": {
+     "first": "loser",
+     "top": [
+      "loser",
+      "runner",
+      "something"
+     ],
+     "raw": " loser"
+    },
+    "sum": {
+     "first": "etc",
+     "top": [
+      "etc",
+      "loser",
+      "king"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "loser",
+     "top": [
+      "loser",
+      "winner",
+      "runner"
+     ],
+     "raw": " loser"
+    },
+    "bare": {
+     "first": "the",
+     "top": [
+      "the",
+      "winner",
+      "loser"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "boy",
+    "a": "girl",
+    "b": "boys",
+    "y": "girls",
+    "first": {
+     "first": "girl",
+     "top": [
+      "girl",
+      "dog",
+      "cat"
+     ],
+     "raw": " girl"
+    },
+    "reverseFirst": {
+     "first": "boy",
+     "top": [
+      "boy",
+      "baby",
+      "boys"
+     ],
+     "raw": " boy"
+    },
+    "chain": {
+     "first": "girl",
+     "top": [
+      "girl",
+      "girls",
+      "gir"
+     ],
+     "raw": " girl"
+    },
+    "reverse": {
+     "first": "girl",
+     "top": [
+      "girl",
+      "dog",
+      "cat"
+     ],
+     "raw": " girl"
+    },
+    "sum": {
+     "first": "girl",
+     "top": [
+      "girl",
+      "tree",
+      "man"
+     ],
+     "raw": " ("
+    },
+    "half": {
+     "first": "girl",
+     "top": [
+      "girl",
+      "boy",
+      "girls"
+     ],
+     "raw": " girl"
+    },
+    "bare": {
+     "first": "girl",
+     "top": [
+      "girl",
+      "boy",
+      "the"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "king",
+    "a": "queen",
+    "b": "kings",
+    "y": "queens",
+    "first": {
+     "first": "queen",
+     "top": [
+      "queen",
+      "thief",
+      "prisoner"
+     ],
+     "raw": " queen"
+    },
+    "reverseFirst": {
+     "first": "king",
+     "top": [
+      "king",
+      "kingdom",
+      "the"
+     ],
+     "raw": " king"
+    },
+    "chain": {
+     "first": "queen",
+     "top": [
+      "queen",
+      "queens",
+      "king"
+     ],
+     "raw": " queen"
+    },
+    "reverse": {
+     "first": "queen",
+     "top": [
+      "queen",
+      "thief",
+      "prisoner"
+     ],
+     "raw": " queen"
+    },
+    "sum": {
+     "first": "etc",
+     "top": [
+      "etc",
+      "castle",
+      "queen"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "queen",
+     "top": [
+      "queen",
+      "king",
+      "crown"
+     ],
+     "raw": " queen"
+    },
+    "bare": {
+     "first": "king",
+     "top": [
+      "king",
+      "queen",
+      "the"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "man",
+    "a": "woman",
+    "b": "men",
+    "y": "women",
+    "first": {
+     "first": "woman",
+     "top": [
+      "woman",
+      "girl",
+      "child"
+     ],
+     "raw": " woman"
+    },
+    "reverseFirst": {
+     "first": "man",
+     "top": [
+      "man",
+      "woman",
+      "mans"
+     ],
+     "raw": " man"
+    },
+    "chain": {
+     "first": "woman",
+     "top": [
+      "woman",
+      "women",
+      "lady"
+     ],
+     "raw": " woman"
+    },
+    "reverse": {
+     "first": "woman",
+     "top": [
+      "woman",
+      "girl",
+      "child"
+     ],
+     "raw": " woman"
+    },
+    "sum": {
+     "first": "etc",
+     "top": [
+      "etc",
+      "tree",
+      "astronom"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "woman",
+     "top": [
+      "woman",
+      "women",
+      "girl"
+     ],
+     "raw": " woman"
+    },
+    "bare": {
+     "first": "man",
+     "top": [
+      "man",
+      "the",
+      "woman"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "husband",
+    "a": "wife",
+    "b": "husbands",
+    "y": "wives",
+    "first": {
+     "first": "wife",
+     "top": [
+      "wife",
+      "bride",
+      "girlfriend"
+     ],
+     "raw": " wife"
+    },
+    "reverseFirst": {
+     "first": "husband",
+     "top": [
+      "husband",
+      "father",
+      "brother"
+     ],
+     "raw": " husband"
+    },
+    "chain": {
+     "first": "wife",
+     "top": [
+      "wife",
+      "husband",
+      "wise"
+     ],
+     "raw": " wife"
+    },
+    "reverse": {
+     "first": "wife",
+     "top": [
+      "wife",
+      "bride",
+      "girlfriend"
+     ],
+     "raw": " wife"
+    },
+    "sum": {
+     "first": "etc",
+     "top": [
+      "etc",
+      "sailor",
+      "father"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "wife",
+     "top": [
+      "wife",
+      "mother",
+      "girlfriend"
+     ],
+     "raw": " wife"
+    },
+    "bare": {
+     "first": "wife",
+     "top": [
+      "wife",
+      "husband",
+      "spouse"
+     ],
+     "raw": " wife"
+    }
+   },
+   {
+    "x": "brother",
+    "a": "sister",
+    "b": "brothers",
+    "y": "sisters",
+    "first": {
+     "first": "sister",
+     "top": [
+      "sister",
+      "enemy",
+      "mother"
+     ],
+     "raw": " sister"
+    },
+    "reverseFirst": {
+     "first": "brother",
+     "top": [
+      "brother",
+      "brothers",
+      "sister"
+     ],
+     "raw": " brother"
+    },
+    "chain": {
+     "first": "sister",
+     "top": [
+      "sister",
+      "brother",
+      "sibling"
+     ],
+     "raw": " sister"
+    },
+    "reverse": {
+     "first": "sister",
+     "top": [
+      "sister",
+      "enemy",
+      "mother"
+     ],
+     "raw": " sister"
+    },
+    "sum": {
+     "first": "etc",
+     "top": [
+      "etc",
+      "mother",
+      "sister"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "sister",
+     "top": [
+      "sister",
+      "sisters",
+      "brother"
+     ],
+     "raw": " sister"
+    },
+    "bare": {
+     "first": "brother",
+     "top": [
+      "brother",
+      "sister",
+      "sibling"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "son",
+    "a": "daughter",
+    "b": "sons",
+    "y": "daughters",
+    "first": {
+     "first": "son",
+     "top": [
+      "son",
+      "daughter",
+      "are"
+     ],
+     "raw": " son"
+    },
+    "reverseFirst": {
+     "first": "son",
+     "top": [
+      "son",
+      "sons",
+      "sont"
+     ],
+     "raw": " son"
+    },
+    "chain": {
+     "first": "son",
+     "top": [
+      "son",
+      "sons",
+      "sont"
+     ],
+     "raw": " son"
+    },
+    "reverse": {
+     "first": "son",
+     "top": [
+      "son",
+      "daughter",
+      "are"
+     ],
+     "raw": " son"
+    },
+    "sum": {
+     "first": "etc",
+     "top": [
+      "etc",
+      "planet",
+      "sin"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "son",
+     "top": [
+      "son",
+      "sons",
+      "daughter"
+     ],
+     "raw": " son"
+    },
+    "bare": {
+     "first": "son",
+     "top": [
+      "son",
+      "the",
+      "parent"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "parent",
+    "a": "child",
+    "b": "parents",
+    "y": "children",
+    "first": {
+     "first": "child",
+     "top": [
+      "child",
+      "children",
+      "sibling"
+     ],
+     "raw": " child"
+    },
+    "reverseFirst": {
+     "first": "parent",
+     "top": [
+      "parent",
+      "previous",
+      "etc"
+     ],
+     "raw": " parent"
+    },
+    "chain": {
+     "first": "child",
+     "top": [
+      "child",
+      "children",
+      "parent"
+     ],
+     "raw": " child"
+    },
+    "reverse": {
+     "first": "child",
+     "top": [
+      "child",
+      "children",
+      "sibling"
+     ],
+     "raw": " child"
+    },
+    "sum": {
+     "first": "child",
+     "top": [
+      "child",
+      "etc",
+      "grand"
+     ],
+     "raw": "child"
+    },
+    "half": {
+     "first": "child",
+     "top": [
+      "child",
+      "children",
+      "parent"
+     ],
+     "raw": " child"
+    },
+    "bare": {
+     "first": "child",
+     "top": [
+      "child",
+      "parent",
+      "children"
+     ],
+     "raw": " child"
+    }
+   },
+   {
+    "x": "question",
+    "a": "answer",
+    "b": "questions",
+    "y": "answers",
+    "first": {
+     "first": "answer",
+     "top": [
+      "answer",
+      "what",
+      "challenge"
+     ],
+     "raw": " answer"
+    },
+    "reverseFirst": {
+     "first": "question",
+     "top": [
+      "question",
+      "what",
+      "problem"
+     ],
+     "raw": " question"
+    },
+    "chain": {
+     "first": "answer",
+     "top": [
+      "answer",
+      "the",
+      "answered"
+     ],
+     "raw": " answer"
+    },
+    "reverse": {
+     "first": "answer",
+     "top": [
+      "answer",
+      "what",
+      "challenge"
+     ],
+     "raw": " answer"
+    },
+    "sum": {
+     "first": "answer",
+     "top": [
+      "answer",
+      "etc",
+      "question"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "what",
+     "top": [
+      "what",
+      "how",
+      "question"
+     ],
+     "raw": " what"
+    },
+    "bare": {
+     "first": "answer",
+     "top": [
+      "answer",
+      "the",
+      "question"
+     ],
+     "raw": " \""
+    }
+   },
+   {
+    "x": "hero",
+    "a": "villain",
+    "b": "heroes",
+    "y": "villains",
+    "first": {
+     "first": "villain",
+     "top": [
+      "villain",
+      "enemy",
+      "vill"
+     ],
+     "raw": " villain"
+    },
+    "reverseFirst": {
+     "first": "hero",
+     "top": [
+      "hero",
+      "her",
+      "heroine"
+     ],
+     "raw": " hero"
+    },
+    "chain": {
+     "first": "villain",
+     "top": [
+      "villain",
+      "vill",
+      "evil"
+     ],
+     "raw": " villain"
+    },
+    "reverse": {
+     "first": "villain",
+     "top": [
+      "villain",
+      "enemy",
+      "vill"
+     ],
+     "raw": " villain"
+    },
+    "sum": {
+     "first": "villain",
+     "top": [
+      "villain",
+      "etc",
+      "monster"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "villain",
+     "top": [
+      "villain",
+      "enemy",
+      "vill"
+     ],
+     "raw": " villain"
+    },
+    "bare": {
+     "first": "enemy",
+     "top": [
+      "enemy",
+      "hero",
+      "name"
+     ],
+     "raw": " "
+    }
+   }
+  ],
+  "Opposite + Past": [
+   {
+    "x": "win",
+    "a": "lose",
+    "b": "won",
+    "y": "lost",
+    "first": {
+     "first": "lose",
+     "top": [
+      "lose",
+      "loss",
+      "fail"
+     ],
+     "raw": " lose"
+    },
+    "reverseFirst": {
+     "first": "win",
+     "top": [
+      "win",
+      "won",
+      "wins"
+     ],
+     "raw": " win"
+    },
+    "chain": {
+     "first": "lose",
+     "top": [
+      "lose",
+      "lost",
+      "loses"
+     ],
+     "raw": " lose"
+    },
+    "reverse": {
+     "first": "lose",
+     "top": [
+      "lose",
+      "loss",
+      "fail"
+     ],
+     "raw": " lose"
+    },
+    "sum": {
+     "first": "lose",
+     "top": [
+      "lose",
+      "end",
+      "stop"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "lose",
+     "top": [
+      "lose",
+      "loss",
+      "win"
+     ],
+     "raw": " lose"
+    },
+    "bare": {
+     "first": "win",
+     "top": [
+      "win",
+      "lose",
+      "loss"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "lose",
+    "a": "win",
+    "b": "lost",
+    "y": "won",
+    "first": {
+     "first": "win",
+     "top": [
+      "win",
+      "gain",
+      "find"
+     ],
+     "raw": " win"
+    },
+    "reverseFirst": {
+     "first": "lose",
+     "top": [
+      "lose",
+      "lost",
+      "loses"
+     ],
+     "raw": " lose"
+    },
+    "chain": {
+     "first": "win",
+     "top": [
+      "win",
+      "won",
+      "wins"
+     ],
+     "raw": " win"
+    },
+    "reverse": {
+     "first": "win",
+     "top": [
+      "win",
+      "gain",
+      "find"
+     ],
+     "raw": " win"
+    },
+    "sum": {
+     "first": "gain",
+     "top": [
+      "gain",
+      "win",
+      "winner"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "win",
+     "top": [
+      "win",
+      "gain",
+      "lose"
+     ],
+     "raw": " win"
+    },
+    "bare": {
+     "first": "lose",
+     "top": [
+      "lose",
+      "win",
+      "you"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "give",
+    "a": "take",
+    "b": "gave",
+    "y": "took",
+    "first": {
+     "first": "take",
+     "top": [
+      "take",
+      "receive",
+      "get"
+     ],
+     "raw": " take"
+    },
+    "reverseFirst": {
+     "first": "give",
+     "top": [
+      "give",
+      "gives",
+      "gave"
+     ],
+     "raw": " give"
+    },
+    "chain": {
+     "first": "take",
+     "top": [
+      "take",
+      "took",
+      "takes"
+     ],
+     "raw": " take"
+    },
+    "reverse": {
+     "first": "take",
+     "top": [
+      "take",
+      "receive",
+      "get"
+     ],
+     "raw": " take"
+    },
+    "sum": {
+     "first": "take",
+     "top": [
+      "take",
+      "tak",
+      "taken"
+     ],
+     "raw": "take"
+    },
+    "half": {
+     "first": "take",
+     "top": [
+      "take",
+      "give",
+      "gives"
+     ],
+     "raw": " take"
+    },
+    "bare": {
+     "first": "give",
+     "top": [
+      "give",
+      "gives",
+      "gave"
+     ],
+     "raw": " give"
+    }
+   },
+   {
+    "x": "take",
+    "a": "give",
+    "b": "took",
+    "y": "gave",
+    "first": {
+     "first": "give",
+     "top": [
+      "give",
+      "drop",
+      "not"
+     ],
+     "raw": " give"
+    },
+    "reverseFirst": {
+     "first": "take",
+     "top": [
+      "take",
+      "took",
+      "takes"
+     ],
+     "raw": " take"
+    },
+    "chain": {
+     "first": "give",
+     "top": [
+      "give",
+      "gives",
+      "gave"
+     ],
+     "raw": " give"
+    },
+    "reverse": {
+     "first": "give",
+     "top": [
+      "give",
+      "drop",
+      "not"
+     ],
+     "raw": " give"
+    },
+    "sum": {
+     "first": "remove",
+     "top": [
+      "remove",
+      "take",
+      "put"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "take",
+     "top": [
+      "take",
+      "put",
+      "get"
+     ],
+     "raw": " take"
+    },
+    "bare": {
+     "first": "take",
+     "top": [
+      "take",
+      "the",
+      "takes"
+     ],
+     "raw": " take"
+    }
+   },
+   {
+    "x": "buy",
+    "a": "sell",
+    "b": "bought",
+    "y": "sold",
+    "first": {
+     "first": "sell",
+     "top": [
+      "sell",
+      "return",
+      "sold"
+     ],
+     "raw": " sell"
+    },
+    "reverseFirst": {
+     "first": "bought",
+     "top": [
+      "bought",
+      "buy",
+      "sell"
+     ],
+     "raw": " bought"
+    },
+    "chain": {
+     "first": "sell",
+     "top": [
+      "sell",
+      "sold",
+      "sells"
+     ],
+     "raw": " sell"
+    },
+    "reverse": {
+     "first": "sold",
+     "top": [
+      "sold",
+      "returned",
+      "sell"
+     ],
+     "raw": " sold"
+    },
+    "sum": {
+     "first": "sell",
+     "top": [
+      "sell",
+      "sells",
+      "sold"
+     ],
+     "raw": "-s"
+    },
+    "half": {
+     "first": "sell",
+     "top": [
+      "sell",
+      "sold",
+      "sale"
+     ],
+     "raw": " sell"
+    },
+    "bare": {
+     "first": "sell",
+     "top": [
+      "sell",
+      "buy",
+      "wait"
+     ],
+     "raw": " sell"
+    }
+   },
+   {
+    "x": "sell",
+    "a": "buy",
+    "b": "sold",
+    "y": "bought",
+    "first": {
+     "first": "buy",
+     "top": [
+      "buy",
+      "purchase",
+      "sell"
+     ],
+     "raw": " buy"
+    },
+    "reverseFirst": {
+     "first": "sell",
+     "top": [
+      "sell",
+      "sold",
+      "sells"
+     ],
+     "raw": " sell"
+    },
+    "chain": {
+     "first": "bought",
+     "top": [
+      "bought",
+      "buy",
+      "sell"
+     ],
+     "raw": " bought"
+    },
+    "reverse": {
+     "first": "buy",
+     "top": [
+      "buy",
+      "purchase",
+      "sell"
+     ],
+     "raw": " buy"
+    },
+    "sum": {
+     "first": "buy",
+     "top": [
+      "buy",
+      "buying",
+      "buys"
+     ],
+     "raw": " buy"
+    },
+    "half": {
+     "first": "buy",
+     "top": [
+      "buy",
+      "sell",
+      "but"
+     ],
+     "raw": " buy"
+    },
+    "bare": {
+     "first": "buy",
+     "top": [
+      "buy",
+      "sell",
+      "the"
+     ],
+     "raw": " buy"
+    }
+   },
+   {
+    "x": "push",
+    "a": "pull",
+    "b": "pushed",
+    "y": "pulled",
+    "first": {
+     "first": "pull",
+     "top": [
+      "pull",
+      "pop",
+      "add"
+     ],
+     "raw": " pull"
+    },
+    "reverseFirst": {
+     "first": "push",
+     "top": [
+      "push",
+      "add",
+      "pus"
+     ],
+     "raw": " push"
+    },
+    "chain": {
+     "first": "pull",
+     "top": [
+      "pull",
+      "pulled",
+      "pulls"
+     ],
+     "raw": " pull"
+    },
+    "reverse": {
+     "first": "pull",
+     "top": [
+      "pull",
+      "pop",
+      "add"
+     ],
+     "raw": " pull"
+    },
+    "sum": {
+     "first": "pop",
+     "top": [
+      "pop",
+      "pull",
+      "etc"
+     ],
+     "raw": " pop"
+    },
+    "half": {
+     "first": "pull",
+     "top": [
+      "pull",
+      "pop",
+      "add"
+     ],
+     "raw": " pull"
+    },
+    "bare": {
+     "first": "add",
+     "top": [
+      "add",
+      "stack",
+      "push"
+     ],
+     "raw": " O"
+    }
+   },
+   {
+    "x": "open",
+    "a": "close",
+    "b": "opened",
+    "y": "closed",
+    "first": {
+     "first": "close",
+     "top": [
+      "close",
+      "closed",
+      "shut"
+     ],
+     "raw": " close"
+    },
+    "reverseFirst": {
+     "first": "close",
+     "top": [
+      "close",
+      "open",
+      "closed"
+     ],
+     "raw": " close"
+    },
+    "chain": {
+     "first": "close",
+     "top": [
+      "close",
+      "closes",
+      "closed"
+     ],
+     "raw": " close"
+    },
+    "reverse": {
+     "first": "open",
+     "top": [
+      "open",
+      "cancel",
+      "opened"
+     ],
+     "raw": " open"
+    },
+    "sum": {
+     "first": "close",
+     "top": [
+      "close",
+      "shut",
+      "closed"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "close",
+     "top": [
+      "close",
+      "closed",
+      "shut"
+     ],
+     "raw": " close"
+    },
+    "bare": {
+     "first": "close",
+     "top": [
+      "close",
+      "open",
+      "closed"
+     ],
+     "raw": " close"
+    }
+   },
+   {
+    "x": "come",
+    "a": "leave",
+    "b": "came",
+    "y": "left",
+    "first": {
+     "first": "what",
+     "top": [
+      "what",
+      "gone",
+      "goes"
+     ],
+     "raw": " go"
+    },
+    "reverseFirst": {
+     "first": "comes",
+     "top": [
+      "comes",
+      "come",
+      "goes"
+     ],
+     "raw": " comes"
+    },
+    "chain": {
+     "first": "what",
+     "top": [
+      "what",
+      "why",
+      "which"
+     ],
+     "raw": " what"
+    },
+    "reverse": {
+     "first": "goes",
+     "top": [
+      "goes",
+      "comes",
+      "what"
+     ],
+     "raw": " goes"
+    },
+    "sum": {
+     "first": "gone",
+     "top": [
+      "gone",
+      "comeback",
+      "come"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "goes",
+     "top": [
+      "goes",
+      "what",
+      "comes"
+     ],
+     "raw": " goes"
+    },
+    "bare": {
+     "first": "come",
+     "top": [
+      "come",
+      "comes",
+      "the"
+     ],
+     "raw": " come"
+    }
+   },
+   {
+    "x": "accept",
+    "a": "reject",
+    "b": "accepted",
+    "y": "rejected",
+    "first": {
+     "first": "reject",
+     "top": [
+      "reject",
+      "deny",
+      "refuse"
+     ],
+     "raw": " reject"
+    },
+    "reverseFirst": {
+     "first": "accept",
+     "top": [
+      "accept",
+      "accepted",
+      "acceptable"
+     ],
+     "raw": " accept"
+    },
+    "chain": {
+     "first": "reject",
+     "top": [
+      "reject",
+      "accept",
+      "rejected"
+     ],
+     "raw": " reject"
+    },
+    "reverse": {
+     "first": "reject",
+     "top": [
+      "reject",
+      "deny",
+      "refuse"
+     ],
+     "raw": " reject"
+    },
+    "sum": {
+     "first": "reject",
+     "top": [
+      "reject",
+      "refuse",
+      "dismiss"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "reject",
+     "top": [
+      "reject",
+      "accept",
+      "refuse"
+     ],
+     "raw": " reject"
+    },
+    "bare": {
+     "first": "accept",
+     "top": [
+      "accept",
+      "reject",
+      "the"
+     ],
+     "raw": " accept"
+    }
+   },
+   {
+    "x": "build",
+    "a": "destroy",
+    "b": "built",
+    "y": "destroyed",
+    "first": {
+     "first": "deploy",
+     "top": [
+      "deploy",
+      "run",
+      "rebuild"
+     ],
+     "raw": " deploy"
+    },
+    "reverseFirst": {
+     "first": "build",
+     "top": [
+      "build",
+      "rebuild",
+      "built"
+     ],
+     "raw": " build"
+    },
+    "chain": {
+     "first": "deploy",
+     "top": [
+      "deploy",
+      "dep",
+      "deployment"
+     ],
+     "raw": " deploy"
+    },
+    "reverse": {
+     "first": "deploy",
+     "top": [
+      "deploy",
+      "run",
+      "rebuild"
+     ],
+     "raw": " deploy"
+    },
+    "sum": {
+     "first": "fix",
+     "top": [
+      "fix",
+      "destroy",
+      "rebuild"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "build",
+     "top": [
+      "build",
+      "rebuild",
+      "compile"
+     ],
+     "raw": " build"
+    },
+    "bare": {
+     "first": "build",
+     "top": [
+      "build",
+      "run",
+      "compile"
+     ],
+     "raw": " build"
+    }
+   },
+   {
+    "x": "remember",
+    "a": "forget",
+    "b": "remembered",
+    "y": "forgot",
+    "first": {
+     "first": "forget",
+     "top": [
+      "forget",
+      "think",
+      "forgot"
+     ],
+     "raw": " forget"
+    },
+    "reverseFirst": {
+     "first": "remember",
+     "top": [
+      "remember",
+      "remind",
+      "you"
+     ],
+     "raw": " remember"
+    },
+    "chain": {
+     "first": "forget",
+     "top": [
+      "forget",
+      "remember",
+      "for"
+     ],
+     "raw": " forget"
+    },
+    "reverse": {
+     "first": "forget",
+     "top": [
+      "forget",
+      "think",
+      "forgot"
+     ],
+     "raw": " forget"
+    },
+    "sum": {
+     "first": "remember",
+     "top": [
+      "remember",
+      "forget",
+      "remind"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "remember",
+     "top": [
+      "remember",
+      "think",
+      "recall"
+     ],
+     "raw": " remember"
+    },
+    "bare": {
+     "first": "the",
+     "top": [
+      "the",
+      "you",
+      "remember"
+     ],
+     "raw": " "
+    }
+   }
+  ],
+  "General + Plural": [
+   {
+    "x": "cat",
+    "a": "animal",
+    "b": "cats",
+    "y": "animals",
+    "first": {
+     "first": "cat",
+     "top": [
+      "cat",
+      "dog",
+      "etc"
+     ],
+     "raw": " ("
+    },
+    "reverseFirst": {
+     "first": "cat",
+     "top": [
+      "cat",
+      "cats",
+      "sat"
+     ],
+     "raw": " cat"
+    },
+    "chain": {
+     "first": "cat",
+     "top": [
+      "cat",
+      "cats",
+      "sat"
+     ],
+     "raw": " cat"
+    },
+    "reverse": {
+     "first": "cat",
+     "top": [
+      "cat",
+      "dog",
+      "etc"
+     ],
+     "raw": " ("
+    },
+    "sum": {
+     "first": "etc",
+     "top": [
+      "etc",
+      "coconut",
+      "eget"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "cat",
+     "top": [
+      "cat",
+      "eat",
+      "etc"
+     ],
+     "raw": " cat"
+    },
+    "bare": {
+     "first": "cat",
+     "top": [
+      "cat",
+      "cats",
+      "the"
+     ],
+     "raw": " cat"
+    }
+   },
+   {
+    "x": "apple",
+    "a": "fruit",
+    "b": "apples",
+    "y": "fruits",
+    "first": {
+     "first": "fruit",
+     "top": [
+      "fruit",
+      "apple",
+      "orange"
+     ],
+     "raw": " fruit"
+    },
+    "reverseFirst": {
+     "first": "apple",
+     "top": [
+      "apple",
+      "orange",
+      "banana"
+     ],
+     "raw": " apple"
+    },
+    "chain": {
+     "first": "fruit",
+     "top": [
+      "fruit",
+      "fruits",
+      "apple"
+     ],
+     "raw": " fruit"
+    },
+    "reverse": {
+     "first": "fruit",
+     "top": [
+      "fruit",
+      "apple",
+      "orange"
+     ],
+     "raw": " fruit"
+    },
+    "sum": {
+     "first": "pear",
+     "top": [
+      "pear",
+      "peach",
+      "orange"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "apple",
+     "top": [
+      "apple",
+      "orange",
+      "banana"
+     ],
+     "raw": " apple"
+    },
+    "bare": {
+     "first": "apple",
+     "top": [
+      "apple",
+      "banana",
+      "orange"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "car",
+    "a": "vehicle",
+    "b": "cars",
+    "y": "vehicles",
+    "first": {
+     "first": "vehicle",
+     "top": [
+      "vehicle",
+      "truck",
+      "bus"
+     ],
+     "raw": " vehicle"
+    },
+    "reverseFirst": {
+     "first": "car",
+     "top": [
+      "car",
+      "caravan",
+      "care"
+     ],
+     "raw": " car"
+    },
+    "chain": {
+     "first": "vehicle",
+     "top": [
+      "vehicle",
+      "car",
+      "vehicles"
+     ],
+     "raw": " vehicle"
+    },
+    "reverse": {
+     "first": "vehicle",
+     "top": [
+      "vehicle",
+      "truck",
+      "bus"
+     ],
+     "raw": " vehicle"
+    },
+    "sum": {
+     "first": "etc",
+     "top": [
+      "etc",
+      "truck",
+      "train"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "car",
+     "top": [
+      "car",
+      "vehicle",
+      "bus"
+     ],
+     "raw": " car"
+    },
+    "bare": {
+     "first": "car",
+     "top": [
+      "car",
+      "the",
+      "new"
+     ],
+     "raw": " car"
+    }
+   },
+   {
+    "x": "wolf",
+    "a": "animal",
+    "b": "wolves",
+    "y": "animals",
+    "first": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "dog",
+      "wolf"
+     ],
+     "raw": " animal"
+    },
+    "reverseFirst": {
+     "first": "wolf",
+     "top": [
+      "wolf",
+      "wolves",
+      "wool"
+     ],
+     "raw": " wolf"
+    },
+    "chain": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "bird",
+      "animals"
+     ],
+     "raw": " animal"
+    },
+    "reverse": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "dog",
+      "wolf"
+     ],
+     "raw": " animal"
+    },
+    "sum": {
+     "first": "elephant",
+     "top": [
+      "elephant",
+      "etc",
+      "cougar"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "wolf",
+     "top": [
+      "wolf",
+      "lion",
+      "owl"
+     ],
+     "raw": " wolf"
+    },
+    "bare": {
+     "first": "wolf",
+     "top": [
+      "wolf",
+      "dog",
+      "the"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "bear",
+    "a": "animal",
+    "b": "bears",
+    "y": "animals",
+    "first": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "bear",
+      "tree"
+     ],
+     "raw": " animal"
+    },
+    "reverseFirst": {
+     "first": "bear",
+     "top": [
+      "bear",
+      "bare",
+      "bearer"
+     ],
+     "raw": " bear"
+    },
+    "chain": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "bird",
+      "animals"
+     ],
+     "raw": " animal"
+    },
+    "reverse": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "bear",
+      "tree"
+     ],
+     "raw": " animal"
+    },
+    "sum": {
+     "first": "etc",
+     "top": [
+      "etc",
+      "belly",
+      "dove"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "bear",
+     "top": [
+      "bear",
+      "bare",
+      "beast"
+     ],
+     "raw": " bear"
+    },
+    "bare": {
+     "first": "bear",
+     "top": [
+      "bear",
+      "cat",
+      "the"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "bike",
+    "a": "vehicle",
+    "b": "bikes",
+    "y": "vehicles",
+    "first": {
+     "first": "vehicle",
+     "top": [
+      "vehicle",
+      "car",
+      "cycle"
+     ],
+     "raw": " vehicle"
+    },
+    "reverseFirst": {
+     "first": "bike",
+     "top": [
+      "bike",
+      "bicycle",
+      "cycle"
+     ],
+     "raw": " bike"
+    },
+    "chain": {
+     "first": "vehicle",
+     "top": [
+      "vehicle",
+      "car",
+      "vehicles"
+     ],
+     "raw": " vehicle"
+    },
+    "reverse": {
+     "first": "vehicle",
+     "top": [
+      "vehicle",
+      "car",
+      "cycle"
+     ],
+     "raw": " vehicle"
+    },
+    "sum": {
+     "first": "car",
+     "top": [
+      "car",
+      "etc",
+      "boat"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "bike",
+     "top": [
+      "bike",
+      "car",
+      "cycle"
+     ],
+     "raw": " bike"
+    },
+    "bare": {
+     "first": "bike",
+     "top": [
+      "bike",
+      "car",
+      "ride"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "blue",
+    "a": "color",
+    "b": "blues",
+    "y": "colors",
+    "first": {
+     "first": "blue",
+     "top": [
+      "blue",
+      "color",
+      "green"
+     ],
+     "raw": " blue"
+    },
+    "reverseFirst": {
+     "first": "blue",
+     "top": [
+      "blue",
+      "green",
+      "sky"
+     ],
+     "raw": " blue"
+    },
+    "chain": {
+     "first": "blue",
+     "top": [
+      "blue",
+      "green",
+      "sky"
+     ],
+     "raw": " blue"
+    },
+    "reverse": {
+     "first": "blue",
+     "top": [
+      "blue",
+      "color",
+      "green"
+     ],
+     "raw": " blue"
+    },
+    "sum": {
+     "first": "green",
+     "top": [
+      "green",
+      "etc",
+      "brown"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "blue",
+     "top": [
+      "blue",
+      "green",
+      "etc"
+     ],
+     "raw": " blue"
+    },
+    "bare": {
+     "first": "red",
+     "top": [
+      "red",
+      "green",
+      "blue"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "lion",
+    "a": "animal",
+    "b": "lions",
+    "y": "animals",
+    "first": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "cat",
+      "tiger"
+     ],
+     "raw": " animal"
+    },
+    "reverseFirst": {
+     "first": "lion",
+     "top": [
+      "lion",
+      "leopard",
+      "tiger"
+     ],
+     "raw": " lion"
+    },
+    "chain": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "bird",
+      "animals"
+     ],
+     "raw": " animal"
+    },
+    "reverse": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "cat",
+      "tiger"
+     ],
+     "raw": " animal"
+    },
+    "sum": {
+     "first": "eagle",
+     "top": [
+      "eagle",
+      "elephant",
+      "leopard"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "lion",
+     "top": [
+      "lion",
+      "tiger",
+      "animal"
+     ],
+     "raw": " lion"
+    },
+    "bare": {
+     "first": "lion",
+     "top": [
+      "lion",
+      "cat",
+      "tiger"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "bus",
+    "a": "vehicle",
+    "b": "buses",
+    "y": "vehicles",
+    "first": {
+     "first": "line",
+     "top": [
+      "line",
+      "route",
+      "transport"
+     ],
+     "raw": " ..."
+    },
+    "reverseFirst": {
+     "first": "bus",
+     "top": [
+      "bus",
+      "bust",
+      "buses"
+     ],
+     "raw": " bus"
+    },
+    "chain": {
+     "first": "line",
+     "top": [
+      "line",
+      "lined",
+      "linen"
+     ],
+     "raw": " line"
+    },
+    "reverse": {
+     "first": "line",
+     "top": [
+      "line",
+      "route",
+      "transport"
+     ],
+     "raw": " ..."
+    },
+    "sum": {
+     "first": "etc",
+     "top": [
+      "etc",
+      "tram",
+      "brigade"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "bus",
+     "top": [
+      "bus",
+      "etc",
+      "line"
+     ],
+     "raw": " bus"
+    },
+    "bare": {
+     "first": "bus",
+     "top": [
+      "bus",
+      "add",
+      "the"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "orange",
+    "a": "fruit",
+    "b": "oranges",
+    "y": "fruits",
+    "first": {
+     "first": "orange",
+     "top": [
+      "orange",
+      "fruit",
+      "red"
+     ],
+     "raw": " orange"
+    },
+    "reverseFirst": {
+     "first": "orange",
+     "top": [
+      "orange",
+      "yellow",
+      "orang"
+     ],
+     "raw": " orange"
+    },
+    "chain": {
+     "first": "orange",
+     "top": [
+      "orange",
+      "yellow",
+      "orang"
+     ],
+     "raw": " orange"
+    },
+    "reverse": {
+     "first": "orange",
+     "top": [
+      "orange",
+      "fruit",
+      "red"
+     ],
+     "raw": " orange"
+    },
+    "sum": {
+     "first": "pineapple",
+     "top": [
+      "pineapple",
+      "mango",
+      "berry"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "orange",
+     "top": [
+      "orange",
+      "yellow",
+      "red"
+     ],
+     "raw": " orange"
+    },
+    "bare": {
+     "first": "orange",
+     "top": [
+      "orange",
+      "red",
+      "yellow"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "boat",
+    "a": "vehicle",
+    "b": "boats",
+    "y": "vehicles",
+    "first": {
+     "first": "ship",
+     "top": [
+      "ship",
+      "vessel",
+      "vehicle"
+     ],
+     "raw": " ship"
+    },
+    "reverseFirst": {
+     "first": "boat",
+     "top": [
+      "boat",
+      "yacht",
+      "ship"
+     ],
+     "raw": " boat"
+    },
+    "chain": {
+     "first": "ship",
+     "top": [
+      "ship",
+      "boat",
+      "vessel"
+     ],
+     "raw": " ship"
+    },
+    "reverse": {
+     "first": "ship",
+     "top": [
+      "ship",
+      "vessel",
+      "vehicle"
+     ],
+     "raw": " ship"
+    },
+    "sum": {
+     "first": "ship",
+     "top": [
+      "ship",
+      "car",
+      "boat"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "boat",
+     "top": [
+      "boat",
+      "ship",
+      "yacht"
+     ],
+     "raw": " boat"
+    },
+    "bare": {
+     "first": "boat",
+     "top": [
+      "boat",
+      "ship",
+      "the"
+     ],
+     "raw": " "
+    }
+   },
+   {
+    "x": "horse",
+    "a": "animal",
+    "b": "horses",
+    "y": "animals",
+    "first": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "horse",
+      "beast"
+     ],
+     "raw": " animal"
+    },
+    "reverseFirst": {
+     "first": "horse",
+     "top": [
+      "horse",
+      "hipp",
+      "hors"
+     ],
+     "raw": " horse"
+    },
+    "chain": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "bird",
+      "animals"
+     ],
+     "raw": " animal"
+    },
+    "reverse": {
+     "first": "animal",
+     "top": [
+      "animal",
+      "horse",
+      "beast"
+     ],
+     "raw": " animal"
+    },
+    "sum": {
+     "first": "wagon",
+     "top": [
+      "wagon",
+      "camel",
+      "etc"
+     ],
+     "raw": "..."
+    },
+    "half": {
+     "first": "horse",
+     "top": [
+      "horse",
+      "hipp",
+      "animal"
+     ],
+     "raw": " horse"
+    },
+    "bare": {
+     "first": "horse",
+     "top": [
+      "horse",
+      "cow",
+      "cat"
+     ],
+     "raw": " "
+    }
+   }
+  ]
+ },
+ "more": {
+  "French": [
+   {
+    "x": "day",
+    "key": "jour",
+    "first": "day",
+    "top": [
+     "day",
+     "jour",
+     "days"
+    ],
+    "raw": " day"
+   },
+   {
+    "x": "night",
+    "key": "nuit",
+    "first": "night",
+    "top": [
+     "night",
+     "evening",
+     "nighttime"
+    ],
+    "raw": " night"
+   },
+   {
+    "x": "friend",
+    "key": "ami",
+    "first": "friend",
+    "top": [
+     "friend",
+     "amigo",
+     "vriend"
+    ],
+    "raw": " friend"
+   },
+   {
+    "x": "green",
+    "key": "vert",
+    "first": "green",
+    "top": [
+     "green",
+     "grass",
+     "blue"
+    ],
+    "raw": " green"
+   },
+   {
+    "x": "name",
+    "key": "nom",
+    "first": "name",
+    "top": [
+     "name",
+     "title",
+     "surname"
+    ],
+    "raw": " name"
+   },
+   {
+    "x": "world",
+    "key": "monde",
+    "first": "world",
+    "top": [
+     "world",
+     "earth",
+     "universe"
+    ],
+    "raw": " world"
+   },
+   {
+    "x": "life",
+    "key": "vie",
+    "first": "life",
+    "top": [
+     "life",
+     "lif",
+     "lifespan"
+    ],
+    "raw": " life"
+   },
+   {
+    "x": "man",
+    "key": "homme",
+    "first": "man",
+    "top": [
+     "man",
+     "person",
+     "male"
+    ],
+    "raw": " man"
+   }
+  ],
+  "Specific": [
+   {
+    "x": "country",
+    "key": null,
+    "first": "country",
+    "top": [
+     "country",
+     "usa",
+     "united"
+    ],
+    "raw": " United"
+   },
+   {
+    "x": "city",
+    "key": null,
+    "first": "school",
+    "top": [
+     "school",
+     "population",
+     "town"
+    ],
+    "raw": " New"
+   },
+   {
+    "x": "sport",
+    "key": null,
+    "first": "soccer",
+    "top": [
+     "soccer",
+     "football",
+     "baseball"
+    ],
+    "raw": " soccer"
+   },
+   {
+    "x": "food",
+    "key": null,
+    "first": "pizza",
+    "top": [
+     "pizza",
+     "apple",
+     "sandwich"
+    ],
+    "raw": " pizza"
+   },
+   {
+    "x": "language",
+    "key": null,
+    "first": "code",
+    "top": [
+     "code",
+     "programming",
+     "english"
+    ],
+    "raw": " English"
+   },
+   {
+    "x": "planet",
+    "key": null,
+    "first": "earth",
+    "top": [
+     "earth",
+     "galaxy",
+     "moon"
+    ],
+    "raw": " earth"
+   },
+   {
+    "x": "metal",
+    "key": null,
+    "first": "iron",
+    "top": [
+     "iron",
+     "gold",
+     "steel"
+    ],
+    "raw": " iron"
+   },
+   {
+    "x": "tool",
+    "key": null,
+    "first": "calculator",
+    "top": [
+     "calculator",
+     "google",
+     "compass"
+    ],
+    "raw": " calculator"
+   }
+  ]
+ },
+ "examples": {
+  "Opposite": [
+   [
+    "old",
+    "new"
+   ],
+   [
+    "night",
+    "day"
+   ],
+   [
+    "dark",
+    "bright"
+   ],
+   [
+    "hot",
+    "cold"
+   ],
+   [
+    "dry",
+    "wet"
+   ],
+   [
+    "early",
+    "late"
+   ],
+   [
+    "young",
+    "elderly"
+   ],
+   [
+    "white",
+    "black"
+   ]
+  ],
+  "Plural": [
+   [
+    "cat",
+    "cats"
+   ],
+   [
+    "dog",
+    "dogs"
+   ],
+   [
+    "book",
+    "books"
+   ],
+   [
+    "game",
+    "games"
+   ],
+   [
+    "tree",
+    "trees"
+   ],
+   [
+    "pen",
+    "pens"
+   ],
+   [
+    "hand",
+    "hands"
+   ],
+   [
+    "key",
+    "keys"
+   ]
+  ],
+  "Past": [
+   [
+    "look",
+    "looked"
+   ],
+   [
+    "play",
+    "played"
+   ],
+   [
+    "write",
+    "wrote"
+   ],
+   [
+    "run",
+    "ran"
+   ],
+   [
+    "walk",
+    "walked"
+   ],
+   [
+    "eat",
+    "ate"
+   ],
+   [
+    "see",
+    "saw"
+   ],
+   [
+    "work",
+    "worked"
+   ]
+  ],
+  "French": [
+   [
+    "house",
+    "maison"
+   ],
+   [
+    "cat",
+    "chat"
+   ],
+   [
+    "dog",
+    "chien"
+   ],
+   [
+    "book",
+    "livre"
+   ],
+   [
+    "water",
+    "eau"
+   ],
+   [
+    "red",
+    "rouge"
+   ],
+   [
+    "black",
+    "noir"
+   ],
+   [
+    "white",
+    "blanc"
+   ]
+  ],
+  "General": [
+   [
+    "dog",
+    "animal"
+   ],
+   [
+    "banana",
+    "fruit"
+   ],
+   [
+    "truck",
+    "vehicle"
+   ],
+   [
+    "guitar",
+    "instrument"
+   ],
+   [
+    "rose",
+    "flower"
+   ],
+   [
+    "oak",
+    "tree"
+   ],
+   [
+    "shark",
+    "fish"
+   ],
+   [
+    "red",
+    "color"
+   ]
+  ],
+  "Specific": [
+   [
+    "animal",
+    "dog"
+   ],
+   [
+    "fruit",
+    "banana"
+   ],
+   [
+    "vehicle",
+    "truck"
+   ],
+   [
+    "instrument",
+    "guitar"
+   ],
+   [
+    "flower",
+    "rose"
+   ],
+   [
+    "tree",
+    "oak"
+   ],
+   [
+    "fish",
+    "shark"
+   ],
+   [
+    "color",
+    "red"
+   ]
+  ]
+ }
+}

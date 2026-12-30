@@ -10,6 +10,17 @@ Open [index.html](index.html) locally with the files beside it. The sliders repl
 
 The observation came from Antti Luode's golden, ancient, coastal lighthouse in [PaintBySlidingConcepts2](https://github.com/anttiluode/PaintBySlidingConcepts2). The old blend clamps at the endpoints. Its separate word knob accepts negatives. We kept both routes visible, including a new, genuinely unclamped blend.
 
+## Experiment 04 · Is attention an EQ?
+
+[Open the ten-band EQ and composition lab](signal.html) · [Measurements and methods](SIGNALS.md) · [Initial plan](EQ_PLAN.md)
+
+Select any of 448 heads in Qwen3-1.7B. Change the input from a story to the same shuffled tokens or a repeated word. The scope replays the output of the measured attention matrix applied to a test tone in one hypothetical value channel. It isolates token mixing. These curves are not end-to-end frequency responses of a whole transformer.
+
+**Try L19H4 at 64 cycles.** It sends nearly the whole alternating wave to a constant level by attending to the first token. L0H3 preserves most of the wave. L4H1 smooths it. The distinction between total output and output at the original frequency is why the EQ analogy is useful and incomplete. The results do not support a simple claim that upper layers restore fine detail.
+
+**Compose operations** tests six Qwen3-4B signals. With the original settings, two decoded calls solved only 1 of 36 mixed-task chains. Selecting each task’s settings separately on development words raised that to 30/36. The follow-up was informed by the first failure. In one pass with the selected signals, only opposite plus past had hits (6/12, including win → lost and buy → sold). This small result does not establish how the model arrived at the answer. All three other one-pass combinations scored zero.
+
+
 ## Experiment 03 · Can one signal retrieve an opposite?
 
 [Open the interactive lab](opposite.html) · [Interpretation and controls](OP_SUMMARY.md) · [Every test answer](OPPOSITE_RESULTS.md) · [Claude's overnight audit](OP_AUDIT_RESULTS.md)

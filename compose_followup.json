@@ -1,0 +1,1308 @@
+{
+ "grid": {
+  "Plural": [
+   [
+    23,
+    1,
+    1.0
+   ],
+   [
+    23,
+    1.5,
+    1.0
+   ],
+   [
+    23,
+    2,
+    1.0
+   ],
+   [
+    27,
+    0.5,
+    1.0
+   ],
+   [
+    27,
+    1,
+    1.0
+   ],
+   [
+    27,
+    1.5,
+    1.0
+   ],
+   [
+    27,
+    2,
+    1.0
+   ],
+   [
+    31,
+    1,
+    1.0
+   ],
+   [
+    31,
+    1.5,
+    1.0
+   ],
+   [
+    31,
+    2,
+    1.0
+   ],
+   [
+    31,
+    0.5,
+    0.875
+   ],
+   [
+    23,
+    0.5,
+    0.6875
+   ],
+   [
+    19,
+    1,
+    0.3854166666666667
+   ],
+   [
+    19,
+    0.5,
+    0.2916666666666667
+   ],
+   [
+    19,
+    1.5,
+    0.2708333333333333
+   ],
+   [
+    11,
+    0.5,
+    0.1517298371917937
+   ],
+   [
+    15,
+    0.5,
+    0.14895833333333333
+   ],
+   [
+    7,
+    1,
+    0.13647550366300365
+   ],
+   [
+    7,
+    0.5,
+    0.1331890331890332
+   ],
+   [
+    15,
+    1,
+    0.12486263736263736
+   ],
+   [
+    11,
+    1,
+    0.09084827395272463
+   ],
+   [
+    19,
+    2,
+    0.08802423747276689
+   ],
+   [
+    15,
+    1.5,
+    0.08655808151498247
+   ],
+   [
+    3,
+    0.5,
+    0.08559286169127418
+   ],
+   [
+    3,
+    2,
+    0.07877500431990977
+   ],
+   [
+    7,
+    1.5,
+    0.06891563297813298
+   ],
+   [
+    3,
+    1,
+    0.06819496255256538
+   ],
+   [
+    3,
+    1.5,
+    0.0598815545587799
+   ],
+   [
+    11,
+    1.5,
+    0.05653647481093133
+   ],
+   [
+    11,
+    2,
+    0.03558627818231607
+   ],
+   [
+    7,
+    2,
+    0.02214668023485823
+   ],
+   [
+    15,
+    2,
+    0.0012984062160005215
+   ]
+  ],
+  "Past": [
+   [
+    27,
+    1.5,
+    0.9375
+   ],
+   [
+    27,
+    2,
+    0.9375
+   ],
+   [
+    23,
+    2,
+    0.9166666666666666
+   ],
+   [
+    23,
+    1.5,
+    0.8541666666666666
+   ],
+   [
+    27,
+    1,
+    0.8541666666666666
+   ],
+   [
+    31,
+    1.5,
+    0.7283653846153846
+   ],
+   [
+    23,
+    1,
+    0.7083333333333334
+   ],
+   [
+    31,
+    1,
+    0.7083333333333334
+   ],
+   [
+    31,
+    2,
+    0.6936755952380952
+   ],
+   [
+    19,
+    2,
+    0.4895833333333333
+   ],
+   [
+    3,
+    1,
+    0.42333333333333334
+   ],
+   [
+    19,
+    1.5,
+    0.3888888888888889
+   ],
+   [
+    27,
+    0.5,
+    0.3648075668623614
+   ],
+   [
+    23,
+    0.5,
+    0.3595363335281512
+   ],
+   [
+    3,
+    1.5,
+    0.28829466316730157
+   ],
+   [
+    15,
+    1.5,
+    0.27575443289909013
+   ],
+   [
+    31,
+    0.5,
+    0.27200155763239875
+   ],
+   [
+    19,
+    1,
+    0.26749708624708624
+   ],
+   [
+    19,
+    0.5,
+    0.2596041372271942
+   ],
+   [
+    15,
+    1,
+    0.23755941053871596
+   ],
+   [
+    3,
+    0.5,
+    0.2073858334224194
+   ],
+   [
+    15,
+    2,
+    0.19590505085109403
+   ],
+   [
+    7,
+    1,
+    0.19253047202025095
+   ],
+   [
+    15,
+    0.5,
+    0.18946176727952455
+   ],
+   [
+    11,
+    0.5,
+    0.16634674302413274
+   ],
+   [
+    11,
+    1,
+    0.1644587005113753
+   ],
+   [
+    7,
+    0.5,
+    0.15163888161386113
+   ],
+   [
+    7,
+    1.5,
+    0.14890026907418552
+   ],
+   [
+    7,
+    2,
+    0.12911308185648307
+   ],
+   [
+    3,
+    2,
+    0.10886299012220281
+   ],
+   [
+    11,
+    2,
+    0.10400310494687566
+   ],
+   [
+    11,
+    1.5,
+    0.03183840147480047
+   ]
+  ],
+  "General": [
+   [
+    23,
+    1.5,
+    0.6802083333333333
+   ],
+   [
+    23,
+    2,
+    0.6749526515151515
+   ],
+   [
+    23,
+    1,
+    0.6415054179566564
+   ],
+   [
+    27,
+    1,
+    0.5848730517848165
+   ],
+   [
+    19,
+    1,
+    0.5326770316560359
+   ],
+   [
+    27,
+    0.5,
+    0.5317575667823192
+   ],
+   [
+    31,
+    1,
+    0.5295175217649642
+   ],
+   [
+    23,
+    0.5,
+    0.5247701671088768
+   ],
+   [
+    19,
+    1.5,
+    0.4829576463353703
+   ],
+   [
+    27,
+    1.5,
+    0.398605028692238
+   ],
+   [
+    31,
+    0.5,
+    0.3975353597171223
+   ],
+   [
+    19,
+    0.5,
+    0.38726684985012766
+   ],
+   [
+    31,
+    1.5,
+    0.3272335512159749
+   ],
+   [
+    19,
+    2,
+    0.2992826650151387
+   ],
+   [
+    15,
+    1,
+    0.28002003238324374
+   ],
+   [
+    15,
+    1.5,
+    0.2499988062821537
+   ],
+   [
+    31,
+    2,
+    0.24362492532855437
+   ],
+   [
+    15,
+    0.5,
+    0.22808427229341716
+   ],
+   [
+    27,
+    2,
+    0.21379854904556989
+   ],
+   [
+    15,
+    2,
+    0.17685738051839764
+   ],
+   [
+    11,
+    2,
+    0.15966192118715491
+   ],
+   [
+    11,
+    1,
+    0.15924267725791483
+   ],
+   [
+    11,
+    0.5,
+    0.1552157417654303
+   ],
+   [
+    3,
+    0.5,
+    0.14741821007782271
+   ],
+   [
+    3,
+    1,
+    0.14427657862620769
+   ],
+   [
+    11,
+    1.5,
+    0.14348943865975347
+   ],
+   [
+    7,
+    0.5,
+    0.14143015922857075
+   ],
+   [
+    3,
+    1.5,
+    0.13981429198820503
+   ],
+   [
+    7,
+    1,
+    0.10335820132300742
+   ],
+   [
+    3,
+    2,
+    0.10000656762786773
+   ],
+   [
+    7,
+    1.5,
+    0.09583772932856452
+   ],
+   [
+    7,
+    2,
+    0.025454544506410975
+   ]
+  ],
+  "French": [
+   [
+    23,
+    1,
+    1.0
+   ],
+   [
+    23,
+    1.5,
+    0.9375
+   ],
+   [
+    23,
+    2,
+    0.875
+   ],
+   [
+    31,
+    1,
+    0.84375
+   ],
+   [
+    31,
+    1.5,
+    0.84375
+   ],
+   [
+    27,
+    1,
+    0.8229166666666666
+   ],
+   [
+    27,
+    1.5,
+    0.8229166666666666
+   ],
+   [
+    31,
+    2,
+    0.6979166666666666
+   ],
+   [
+    27,
+    2,
+    0.6428571428571429
+   ],
+   [
+    31,
+    0.5,
+    0.5146446078431373
+   ],
+   [
+    27,
+    0.5,
+    0.3838110902255639
+   ],
+   [
+    19,
+    1,
+    0.1959854444117034
+   ],
+   [
+    19,
+    1.5,
+    0.06700599725853754
+   ],
+   [
+    23,
+    0.5,
+    0.06313155099516407
+   ],
+   [
+    19,
+    2,
+    0.04955007266267702
+   ],
+   [
+    15,
+    1,
+    0.03392235371088074
+   ],
+   [
+    19,
+    0.5,
+    0.026357696353096156
+   ],
+   [
+    7,
+    1,
+    0.009810404355846816
+   ],
+   [
+    11,
+    1,
+    0.007349623257185544
+   ],
+   [
+    11,
+    1.5,
+    0.0063267909154647
+   ],
+   [
+    15,
+    1.5,
+    0.004871913615686492
+   ],
+   [
+    11,
+    2,
+    0.004335069558449743
+   ],
+   [
+    3,
+    2,
+    0.002297475009748273
+   ],
+   [
+    3,
+    1.5,
+    0.0021259955581920593
+   ],
+   [
+    7,
+    1.5,
+    0.0019001814082919867
+   ],
+   [
+    11,
+    0.5,
+    0.0018713034000701063
+   ],
+   [
+    3,
+    1,
+    0.0017470101945635547
+   ],
+   [
+    7,
+    0.5,
+    0.0017197860879987748
+   ],
+   [
+    15,
+    0.5,
+    0.001713894966052133
+   ],
+   [
+    15,
+    2,
+    0.0013250833647677333
+   ],
+   [
+    3,
+    0.5,
+    0.0013092246760558473
+   ],
+   [
+    7,
+    2,
+    0.00047523314640709807
+   ]
+  ]
+ },
+ "chosen": {
+  "Plural": [
+   23,
+   1
+  ],
+  "Past": [
+   27,
+   1.5
+  ],
+  "General": [
+   23,
+   1.5
+  ],
+  "French": [
+   23,
+   1
+  ]
+ },
+ "data": {
+  "tuned": {
+   "Opposite + Opposite": [
+    {
+     "first": "false",
+     "reverseFirst": "false",
+     "chain": "true",
+     "reverse": "true"
+    },
+    {
+     "first": "dark",
+     "reverseFirst": "dark",
+     "chain": "light",
+     "reverse": "light"
+    },
+    {
+     "first": "low",
+     "reverseFirst": "low",
+     "chain": "high",
+     "reverse": "high"
+    },
+    {
+     "first": "bad",
+     "reverseFirst": "bad",
+     "chain": "good",
+     "reverse": "good"
+    },
+    {
+     "first": "short",
+     "reverseFirst": "short",
+     "chain": "long",
+     "reverse": "long"
+    },
+    {
+     "first": "big",
+     "reverseFirst": "big",
+     "chain": "small",
+     "reverse": "small"
+    },
+    {
+     "first": "sad",
+     "reverseFirst": "sad",
+     "chain": "happy",
+     "reverse": "happy"
+    },
+    {
+     "first": "close",
+     "reverseFirst": "close",
+     "chain": "open",
+     "reverse": "open"
+    },
+    {
+     "first": "weak",
+     "reverseFirst": "weak",
+     "chain": "strong",
+     "reverse": "strong"
+    },
+    {
+     "first": "poor",
+     "reverseFirst": "poor",
+     "chain": "rich",
+     "reverse": "rich"
+    },
+    {
+     "first": "outside",
+     "reverseFirst": "outside",
+     "chain": "inside",
+     "reverse": "inside"
+    },
+    {
+     "first": "right",
+     "reverseFirst": "right",
+     "chain": "left",
+     "reverse": "left"
+    }
+   ],
+   "Opposite + Plural": [
+    {
+     "first": "enemy",
+     "reverseFirst": "friends",
+     "chain": "enemies",
+     "reverse": "enemies"
+    },
+    {
+     "first": "player",
+     "reverseFirst": "enemies",
+     "chain": "players",
+     "reverse": "allies"
+    },
+    {
+     "first": "loser",
+     "reverseFirst": "winners",
+     "chain": "losers",
+     "reverse": "losers"
+    },
+    {
+     "first": "girl",
+     "reverseFirst": "boys",
+     "chain": "girls",
+     "reverse": "girls"
+    },
+    {
+     "first": "queen",
+     "reverseFirst": "kings",
+     "chain": "queens",
+     "reverse": "queens"
+    },
+    {
+     "first": "woman",
+     "reverseFirst": "men",
+     "chain": "women",
+     "reverse": "women"
+    },
+    {
+     "first": "wife",
+     "reverseFirst": "husbands",
+     "chain": "wives",
+     "reverse": "wives"
+    },
+    {
+     "first": "sister",
+     "reverseFirst": "brothers",
+     "chain": "sisters",
+     "reverse": "sisters"
+    },
+    {
+     "first": "son",
+     "reverseFirst": "sons",
+     "chain": "sons",
+     "reverse": "daughters"
+    },
+    {
+     "first": "child",
+     "reverseFirst": "parents",
+     "chain": "children",
+     "reverse": "children"
+    },
+    {
+     "first": "answer",
+     "reverseFirst": "questions",
+     "chain": "answers",
+     "reverse": "answers"
+    },
+    {
+     "first": "villain",
+     "reverseFirst": "heroes",
+     "chain": "villains",
+     "reverse": "villains"
+    }
+   ],
+   "Opposite + Past": [
+    {
+     "first": "lose",
+     "reverseFirst": "won",
+     "chain": "lost",
+     "reverse": "lost"
+    },
+    {
+     "first": "win",
+     "reverseFirst": "lost",
+     "chain": "won",
+     "reverse": "found"
+    },
+    {
+     "first": "take",
+     "reverseFirst": "gave",
+     "chain": "took",
+     "reverse": "took"
+    },
+    {
+     "first": "give",
+     "reverseFirst": "took",
+     "chain": "gave",
+     "reverse": "gave"
+    },
+    {
+     "first": "sell",
+     "reverseFirst": "bought",
+     "chain": "sold",
+     "reverse": "sold"
+    },
+    {
+     "first": "buy",
+     "reverseFirst": "sold",
+     "chain": "bought",
+     "reverse": "bought"
+    },
+    {
+     "first": "pull",
+     "reverseFirst": "pushes",
+     "chain": "pulled",
+     "reverse": "pulls"
+    },
+    {
+     "first": "close",
+     "reverseFirst": "opened",
+     "chain": "closed",
+     "reverse": "closed"
+    },
+    {
+     "first": "what",
+     "reverseFirst": "came",
+     "chain": "what",
+     "reverse": "went"
+    },
+    {
+     "first": "reject",
+     "reverseFirst": "accepted",
+     "chain": "rejected",
+     "reverse": "rejected"
+    },
+    {
+     "first": "deploy",
+     "reverseFirst": "built",
+     "chain": "deployed",
+     "reverse": "broken"
+    },
+    {
+     "first": "forget",
+     "reverseFirst": "remembered",
+     "chain": "forgot",
+     "reverse": "forgotten"
+    }
+   ],
+   "General + Plural": [
+    {
+     "first": "object",
+     "reverseFirst": "cats",
+     "chain": "objects",
+     "reverse": "animals"
+    },
+    {
+     "first": "fruit",
+     "reverseFirst": "apples",
+     "chain": "fruits",
+     "reverse": "fruit"
+    },
+    {
+     "first": "vehicle",
+     "reverseFirst": "cars",
+     "chain": "vehicles",
+     "reverse": "vehicles"
+    },
+    {
+     "first": "animal",
+     "reverseFirst": "wolves",
+     "chain": "animals",
+     "reverse": "animals"
+    },
+    {
+     "first": "animal",
+     "reverseFirst": "bears",
+     "chain": "animals",
+     "reverse": "animals"
+    },
+    {
+     "first": "vehicle",
+     "reverseFirst": "bikes",
+     "chain": "vehicles",
+     "reverse": "vehicles"
+    },
+    {
+     "first": "color",
+     "reverseFirst": "blue",
+     "chain": "colors",
+     "reverse": "color"
+    },
+    {
+     "first": "animal",
+     "reverseFirst": "lions",
+     "chain": "animals",
+     "reverse": "animals"
+    },
+    {
+     "first": "vehicle",
+     "reverseFirst": "buses",
+     "chain": "vehicles",
+     "reverse": "vehicles"
+    },
+    {
+     "first": "fruit",
+     "reverseFirst": "oranges",
+     "chain": "fruits",
+     "reverse": "fruit"
+    },
+    {
+     "first": "vessel",
+     "reverseFirst": "boats",
+     "chain": "vessels",
+     "reverse": "vessels"
+    },
+    {
+     "first": "animal",
+     "reverseFirst": "horses",
+     "chain": "animals",
+     "reverse": "animals"
+    }
+   ],
+   "French": [
+    "jour",
+    "nuit",
+    "ami",
+    "vert",
+    "nom",
+    "monde",
+    "vie",
+    "homme"
+   ],
+   "Specific": [
+    "country",
+    "school",
+    "soccer",
+    "pizza",
+    "code",
+    "earth",
+    "iron",
+    "calculator"
+   ]
+  },
+  "live": {
+   "Opposite + Opposite": [
+    {
+     "first": "false",
+     "reverseFirst": "false",
+     "chain": "true",
+     "reverse": "true"
+    },
+    {
+     "first": "heavy",
+     "reverseFirst": "heavy",
+     "chain": "light",
+     "reverse": "light"
+    },
+    {
+     "first": "low",
+     "reverseFirst": "low",
+     "chain": "high",
+     "reverse": "high"
+    },
+    {
+     "first": "bad",
+     "reverseFirst": "bad",
+     "chain": "good",
+     "reverse": "good"
+    },
+    {
+     "first": "short",
+     "reverseFirst": "short",
+     "chain": "tall",
+     "reverse": "tall"
+    },
+    {
+     "first": "large",
+     "reverseFirst": "large",
+     "chain": "small",
+     "reverse": "small"
+    },
+    {
+     "first": "sad",
+     "reverseFirst": "sad",
+     "chain": "happy",
+     "reverse": "happy"
+    },
+    {
+     "first": "closed",
+     "reverseFirst": "closed",
+     "chain": "open",
+     "reverse": "open"
+    },
+    {
+     "first": "weak",
+     "reverseFirst": "weak",
+     "chain": "strong",
+     "reverse": "strong"
+    },
+    {
+     "first": "poor",
+     "reverseFirst": "poor",
+     "chain": "rich",
+     "reverse": "rich"
+    },
+    {
+     "first": "outside",
+     "reverseFirst": "outside",
+     "chain": "inside",
+     "reverse": "inside"
+    },
+    {
+     "first": "right",
+     "reverseFirst": "right",
+     "chain": "left",
+     "reverse": "left"
+    }
+   ],
+   "Opposite + Plural": [
+    {
+     "first": "enemy",
+     "reverseFirst": "friends",
+     "chain": "enemies",
+     "reverse": "enemies"
+    },
+    {
+     "first": "friend",
+     "reverseFirst": "enemies",
+     "chain": "friends",
+     "reverse": "friends"
+    },
+    {
+     "first": "loser",
+     "reverseFirst": "winners",
+     "chain": "losers",
+     "reverse": "losers"
+    },
+    {
+     "first": "girl",
+     "reverseFirst": "boys",
+     "chain": "girls",
+     "reverse": "girls"
+    },
+    {
+     "first": "peasant",
+     "reverseFirst": "kings",
+     "chain": "peasants",
+     "reverse": "queens"
+    },
+    {
+     "first": "woman",
+     "reverseFirst": "men",
+     "chain": "women",
+     "reverse": "women"
+    },
+    {
+     "first": "wife",
+     "reverseFirst": "husbands",
+     "chain": "wives",
+     "reverse": "wives"
+    },
+    {
+     "first": "sister",
+     "reverseFirst": "brothers",
+     "chain": "sisters",
+     "reverse": "sisters"
+    },
+    {
+     "first": "daughter",
+     "reverseFirst": "sons",
+     "chain": "daughters",
+     "reverse": "daughters"
+    },
+    {
+     "first": "child",
+     "reverseFirst": "parents",
+     "chain": "children",
+     "reverse": "children"
+    },
+    {
+     "first": "answer",
+     "reverseFirst": "questions",
+     "chain": "answers",
+     "reverse": "answers"
+    },
+    {
+     "first": "villain",
+     "reverseFirst": "heroes",
+     "chain": "villains",
+     "reverse": "villains"
+    }
+   ],
+   "Opposite + Past": [
+    {
+     "first": "lose",
+     "reverseFirst": "won",
+     "chain": "lost",
+     "reverse": "lost"
+    },
+    {
+     "first": "gain",
+     "reverseFirst": "lost",
+     "chain": "gained",
+     "reverse": "found"
+    },
+    {
+     "first": "take",
+     "reverseFirst": "gave",
+     "chain": "took",
+     "reverse": "took"
+    },
+    {
+     "first": "give",
+     "reverseFirst": "took",
+     "chain": "gave",
+     "reverse": "gave"
+    },
+    {
+     "first": "sell",
+     "reverseFirst": "bought",
+     "chain": "sold",
+     "reverse": "sold"
+    },
+    {
+     "first": "buy",
+     "reverseFirst": "sold",
+     "chain": "bought",
+     "reverse": "bought"
+    },
+    {
+     "first": "pull",
+     "reverseFirst": "pushed",
+     "chain": "pulled",
+     "reverse": "pulled"
+    },
+    {
+     "first": "closed",
+     "reverseFirst": "opened",
+     "chain": "closed",
+     "reverse": "closed"
+    },
+    {
+     "first": "leave",
+     "reverseFirst": "came",
+     "chain": "left",
+     "reverse": "went"
+    },
+    {
+     "first": "reject",
+     "reverseFirst": "accepted",
+     "chain": "rejected",
+     "reverse": "rejected"
+    },
+    {
+     "first": "destroy",
+     "reverseFirst": "built",
+     "chain": "destroyed",
+     "reverse": "broken"
+    },
+    {
+     "first": "forget",
+     "reverseFirst": "remembered",
+     "chain": "forgot",
+     "reverse": "forgotten"
+    }
+   ],
+   "General + Plural": [
+    {
+     "first": "animal",
+     "reverseFirst": "cats",
+     "chain": "animals",
+     "reverse": "animal"
+    },
+    {
+     "first": "fruit",
+     "reverseFirst": "apples",
+     "chain": "fruits",
+     "reverse": "fruit"
+    },
+    {
+     "first": "vehicle",
+     "reverseFirst": "cars",
+     "chain": "vehicles",
+     "reverse": "vehicle"
+    },
+    {
+     "first": "animal",
+     "reverseFirst": "wolves",
+     "chain": "animals",
+     "reverse": "animal"
+    },
+    {
+     "first": "animal",
+     "reverseFirst": "bears",
+     "chain": "animals",
+     "reverse": "animal"
+    },
+    {
+     "first": "vehicle",
+     "reverseFirst": "bikes",
+     "chain": "vehicles",
+     "reverse": "vehicle"
+    },
+    {
+     "first": "color",
+     "reverseFirst": "blues",
+     "chain": "colors",
+     "reverse": "color"
+    },
+    {
+     "first": "animal",
+     "reverseFirst": "lions",
+     "chain": "animals",
+     "reverse": "animal"
+    },
+    {
+     "first": "vehicle",
+     "reverseFirst": "buses",
+     "chain": "vehicles",
+     "reverse": "vehicle"
+    },
+    {
+     "first": "color",
+     "reverseFirst": "oranges",
+     "chain": "colors",
+     "reverse": "fruit"
+    },
+    {
+     "first": "vehicle",
+     "reverseFirst": "boats",
+     "chain": "vehicles",
+     "reverse": "vehicle"
+    },
+    {
+     "first": "animal",
+     "reverseFirst": "horses",
+     "chain": "animals",
+     "reverse": "animal"
+    }
+   ],
+   "French": [
+    "jour",
+    "nuit",
+    "ami",
+    "vert",
+    "nom",
+    "monde",
+    "vie",
+    "homme"
+   ],
+   "Specific": [
+    "japan",
+    "paris",
+    "basketball",
+    "pizza",
+    "english",
+    "earth",
+    "iron",
+    "hammer"
+   ]
+  }
+ }
+}

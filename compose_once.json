@@ -1,0 +1,202 @@
+{
+ "Opposite + Opposite": [
+  {
+   "first": "false",
+   "raw": "false"
+  },
+  {
+   "first": "darkness",
+   "raw": "..."
+  },
+  {
+   "first": "low",
+   "raw": "..."
+  },
+  {
+   "first": "bad",
+   "raw": "..."
+  },
+  {
+   "first": "short",
+   "raw": "..."
+  },
+  {
+   "first": "giant",
+   "raw": "..."
+  },
+  {
+   "first": "sad",
+   "raw": "-s"
+  },
+  {
+   "first": "close",
+   "raw": "..."
+  },
+  {
+   "first": "weak",
+   "raw": "..."
+  },
+  {
+   "first": "deep",
+   "raw": "..."
+  },
+  {
+   "first": "outside",
+   "raw": "..."
+  },
+  {
+   "first": "right",
+   "raw": "-right"
+  }
+ ],
+ "Opposite + Plural": [
+  {
+   "first": "friend",
+   "raw": " friend"
+  },
+  {
+   "first": "enemy",
+   "raw": " enemy"
+  },
+  {
+   "first": "loser",
+   "raw": " loser"
+  },
+  {
+   "first": "girl",
+   "raw": " girl"
+  },
+  {
+   "first": "queen",
+   "raw": " queen"
+  },
+  {
+   "first": "woman",
+   "raw": " woman"
+  },
+  {
+   "first": "wife",
+   "raw": " wife"
+  },
+  {
+   "first": "sister",
+   "raw": " sister"
+  },
+  {
+   "first": "sons",
+   "raw": " sons"
+  },
+  {
+   "first": "child",
+   "raw": " child"
+  },
+  {
+   "first": "question",
+   "raw": " question"
+  },
+  {
+   "first": "villain",
+   "raw": " villain"
+  }
+ ],
+ "Opposite + Past": [
+  {
+   "first": "lost",
+   "raw": " lost"
+  },
+  {
+   "first": "won",
+   "raw": " won"
+  },
+  {
+   "first": "gave",
+   "raw": " gave"
+  },
+  {
+   "first": "took",
+   "raw": " took"
+  },
+  {
+   "first": "sold",
+   "raw": " sold"
+  },
+  {
+   "first": "bought",
+   "raw": " bought"
+  },
+  {
+   "first": "pushed",
+   "raw": " pushed"
+  },
+  {
+   "first": "closed",
+   "raw": " closed"
+  },
+  {
+   "first": "came",
+   "raw": " came"
+  },
+  {
+   "first": "rejected",
+   "raw": " rejected"
+  },
+  {
+   "first": "rebuilt",
+   "raw": " rebuilt"
+  },
+  {
+   "first": "remembered",
+   "raw": " remembered"
+  }
+ ],
+ "General + Plural": [
+  {
+   "first": "etc",
+   "raw": " etc"
+  },
+  {
+   "first": "apple",
+   "raw": " apple"
+  },
+  {
+   "first": "vehicle",
+   "raw": " vehicle"
+  },
+  {
+   "first": "wolf",
+   "raw": " wolf"
+  },
+  {
+   "first": "bear",
+   "raw": " bear"
+  },
+  {
+   "first": "bike",
+   "raw": " bike"
+  },
+  {
+   "first": "blue",
+   "raw": " blue"
+  },
+  {
+   "first": "animal",
+   "raw": " animal"
+  },
+  {
+   "first": "bus",
+   "raw": " bus"
+  },
+  {
+   "first": "orange",
+   "raw": " orange"
+  },
+  {
+   "first": "boat",
+   "raw": " boat"
+  },
+  {
+   "first": "animal",
+   "raw": " animal"
+  }
+ ]
+}
