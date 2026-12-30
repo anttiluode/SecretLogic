@@ -1,0 +1,1416 @@
+{
+ "shift1": [
+  {
+   "raw": " dark",
+   "top": [
+    "dark",
+    "heavy",
+    "weight",
+    "bright",
+    "medium"
+   ]
+  },
+  {
+   "raw": " dark",
+   "top": [
+    "dark",
+    "darkness",
+    "brightness",
+    "bright",
+    "shadow"
+   ]
+  },
+  {
+   "raw": " soft",
+   "top": [
+    "soft",
+    "smooth",
+    "shiny",
+    "something",
+    "rough"
+   ]
+  },
+  {
+   "raw": " hard",
+   "top": [
+    "difficult",
+    "impossible",
+    "very",
+    "challenging",
+    "tricky"
+   ]
+  },
+  {
+   "raw": " left",
+   "top": [
+    "left",
+    "down",
+    "direction",
+    "wrong",
+    "top"
+   ]
+  },
+  {
+   "raw": " wrong",
+   "top": [
+    "wrong",
+    "correctness",
+    "correct",
+    "left",
+    "incorrect"
+   ]
+  },
+  {
+   "raw": " height",
+   "top": [
+    "height",
+    "tall",
+    "long",
+    "high",
+    "stature"
+   ]
+  },
+  {
+   "raw": " long",
+   "top": [
+    "long",
+    "length",
+    "height",
+    "lengthy",
+    "tall"
+   ]
+  },
+  {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "cool",
+    "melting",
+    "fire",
+    "steam"
+   ]
+  },
+  {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "spicy",
+    "cool",
+    "ice",
+    "sweet"
+   ]
+  },
+  {
+   "raw": " absent",
+   "top": [
+    "absent",
+    "absence",
+    "attendance",
+    "attend",
+    "abs"
+   ]
+  },
+  {
+   "raw": " past",
+   "top": [
+    "past",
+    "future",
+    "time",
+    "pass",
+    "the"
+   ]
+  },
+  {
+   "raw": " cost",
+   "top": [
+    "cost",
+    "paid",
+    "price",
+    "pay",
+    "charge"
+   ]
+  },
+  {
+   "raw": " captivity",
+   "top": [
+    "captivity",
+    "imprisonment",
+    "captive",
+    "slavery",
+    "slave"
+   ]
+  },
+  {
+   "raw": " close",
+   "top": [
+    "close",
+    "closed",
+    "door",
+    "lock",
+    "locked"
+   ]
+  },
+  {
+   "raw": " secret",
+   "top": [
+    "secret",
+    "close",
+    "lock",
+    "closed",
+    "what"
+   ]
+  },
+  {
+   "raw": " low",
+   "top": [
+    "low",
+    "altitude",
+    "tall",
+    "steep",
+    "elevation"
+   ]
+  },
+  {
+   "raw": " level",
+   "top": [
+    "level",
+    "sob",
+    "low",
+    "alcohol",
+    "standards"
+   ]
+  },
+  {
+   "raw": " new",
+   "top": [
+    "new",
+    "young",
+    "age",
+    "high",
+    "not"
+   ]
+  },
+  {
+   "raw": " new",
+   "top": [
+    "new",
+    "modern",
+    "fresh",
+    "novel",
+    "future"
+   ]
+  }
+ ],
+ "shift2": [
+  {
+   "raw": " ",
+   "top": [
+    "weight",
+    "medium",
+    "dark",
+    "bright",
+    "soft"
+   ]
+  },
+  {
+   "raw": " dark",
+   "top": [
+    "dark",
+    "bright",
+    "brightness",
+    "darkness",
+    "shadow"
+   ]
+  },
+  {
+   "raw": " soft",
+   "top": [
+    "soft",
+    "something",
+    "smooth",
+    "shiny",
+    "what"
+   ]
+  },
+  {
+   "raw": " hard",
+   "top": [
+    "difficult",
+    "impossible",
+    "what",
+    "very",
+    "challenging"
+   ]
+  },
+  {
+   "raw": " left",
+   "top": [
+    "left",
+    "down",
+    "top",
+    "bottom",
+    "wrong"
+   ]
+  },
+  {
+   "raw": " correct",
+   "top": [
+    "correct",
+    "wrong",
+    "left",
+    "incorrect",
+    "correctness"
+   ]
+  },
+  {
+   "raw": " tall",
+   "top": [
+    "tall",
+    "height",
+    "not",
+    "small",
+    "person"
+   ]
+  },
+  {
+   "raw": " concise",
+   "top": [
+    "concise",
+    "brief",
+    "long",
+    "length",
+    "compact"
+   ]
+  },
+  {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "melting",
+    "cool",
+    "warm",
+    "sunny"
+   ]
+  },
+  {
+   "raw": " spicy",
+   "top": [
+    "spicy",
+    "cold",
+    "not",
+    "melted",
+    "sweet"
+   ]
+  },
+  {
+   "raw": " absent",
+   "top": [
+    "absent",
+    "absence",
+    "attendance",
+    "attend",
+    "not"
+   ]
+  },
+  {
+   "raw": " past",
+   "top": [
+    "past",
+    "future",
+    "time",
+    "pass",
+    "gone"
+   ]
+  },
+  {
+   "raw": " cost",
+   "top": [
+    "cost",
+    "paid",
+    "not",
+    "pay",
+    "price"
+   ]
+  },
+  {
+   "raw": " captivity",
+   "top": [
+    "captivity",
+    "not",
+    "captive",
+    "prisoner",
+    "slave"
+   ]
+  },
+  {
+   "raw": " close",
+   "top": [
+    "close",
+    "closed",
+    "lock",
+    "door",
+    "key"
+   ]
+  },
+  {
+   "raw": " secret",
+   "top": [
+    "secret",
+    "close",
+    "what",
+    "closed",
+    "lock"
+   ]
+  },
+  {
+   "raw": " low",
+   "top": [
+    "low",
+    "tall",
+    "long",
+    "far",
+    "steep"
+   ]
+  },
+  {
+   "raw": " low",
+   "top": [
+    "low",
+    "alcohol",
+    "level",
+    "what",
+    "sob"
+   ]
+  },
+  {
+   "raw": " young",
+   "top": [
+    "young",
+    "new",
+    "not",
+    "age",
+    "younger"
+   ]
+  },
+  {
+   "raw": " new",
+   "top": [
+    "new",
+    "unknown",
+    "something",
+    "young",
+    "not"
+   ]
+  }
+ ],
+ "shift3": [
+  {
+   "raw": " ",
+   "top": [
+    "medium",
+    "weight",
+    "small",
+    "soft",
+    "heavy"
+   ]
+  },
+  {
+   "raw": " brightness",
+   "top": [
+    "brightness",
+    "bright",
+    "dark",
+    "darkness",
+    "brighter"
+   ]
+  },
+  {
+   "raw": " soft",
+   "top": [
+    "soft",
+    "shiny",
+    "smooth",
+    "something",
+    "tough"
+   ]
+  },
+  {
+   "raw": " hard",
+   "top": [
+    "impossible",
+    "difficult",
+    "very",
+    "really",
+    "something"
+   ]
+  },
+  {
+   "raw": " up",
+   "top": [
+    "left",
+    "down",
+    "wrong",
+    "top",
+    "bottom"
+   ]
+  },
+  {
+   "raw": " correct",
+   "top": [
+    "correct",
+    "wrong",
+    "correctness",
+    "incorrect",
+    "left"
+   ]
+  },
+  {
+   "raw": " height",
+   "top": [
+    "height",
+    "small",
+    "tall",
+    "not",
+    "person"
+   ]
+  },
+  {
+   "raw": " brief",
+   "top": [
+    "brief",
+    "length",
+    "concise",
+    "long",
+    "quick"
+   ]
+  },
+  {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "warm",
+    "heat",
+    "sunny",
+    "something"
+   ]
+  },
+  {
+   "raw": " spicy",
+   "top": [
+    "spicy",
+    "cold",
+    "not",
+    "melted",
+    "sweet"
+   ]
+  },
+  {
+   "raw": " absent",
+   "top": [
+    "absent",
+    "attendance",
+    "attend",
+    "absence",
+    "not"
+   ]
+  },
+  {
+   "raw": " past",
+   "top": [
+    "past",
+    "future",
+    "time",
+    "pass",
+    "not"
+   ]
+  },
+  {
+   "raw": " cost",
+   "top": [
+    "cost",
+    "paid",
+    "not",
+    "something",
+    "pay"
+   ]
+  },
+  {
+   "raw": " captivity",
+   "top": [
+    "captivity",
+    "not",
+    "captive",
+    "prisoner",
+    "something"
+   ]
+  },
+  {
+   "raw": " close",
+   "top": [
+    "close",
+    "door",
+    "closed",
+    "lock",
+    "unlock"
+   ]
+  },
+  {
+   "raw": " secret",
+   "top": [
+    "secret",
+    "close",
+    "closed",
+    "hidden",
+    "what"
+   ]
+  },
+  {
+   "raw": " low",
+   "top": [
+    "low",
+    "tall",
+    "steep",
+    "altitude",
+    "not"
+   ]
+  },
+  {
+   "raw": " sob",
+   "top": [
+    "sob",
+    "low",
+    "level",
+    "alcohol",
+    "self"
+   ]
+  },
+  {
+   "raw": " new",
+   "top": [
+    "new",
+    "young",
+    "not",
+    "age",
+    "younger"
+   ]
+  },
+  {
+   "raw": " new",
+   "top": [
+    "new",
+    "unknown",
+    "something",
+    "fresh",
+    "not"
+   ]
+  }
+ ],
+ "shift4": [
+  {
+   "raw": " ",
+   "top": [
+    "medium",
+    "thin",
+    "weight",
+    "low",
+    "small"
+   ]
+  },
+  {
+   "raw": " brightness",
+   "top": [
+    "brightness",
+    "bright",
+    "dark",
+    "darkness",
+    "dim"
+   ]
+  },
+  {
+   "raw": " shiny",
+   "top": [
+    "shiny",
+    "soft",
+    "rough",
+    "what",
+    "difficult"
+   ]
+  },
+  {
+   "raw": " ?\n",
+   "top": [
+    "impossible",
+    "difficult",
+    "not",
+    "what",
+    "something"
+   ]
+  },
+  {
+   "raw": " up",
+   "top": [
+    "left",
+    "down",
+    "top",
+    "wrong",
+    "upward"
+   ]
+  },
+  {
+   "raw": " correct",
+   "top": [
+    "correct",
+    "wrong",
+    "incorrect",
+    "left",
+    "not"
+   ]
+  },
+  {
+   "raw": " not",
+   "top": [
+    "not",
+    "small",
+    "person",
+    "height",
+    "stature"
+   ]
+  },
+  {
+   "raw": " concise",
+   "top": [
+    "concise",
+    "brief",
+    "length",
+    "quick",
+    "not"
+   ]
+  },
+  {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "sunny",
+    "warm",
+    "humid",
+    "something"
+   ]
+  },
+  {
+   "raw": " spicy",
+   "top": [
+    "spicy",
+    "cold",
+    "not",
+    "melted",
+    "sweet"
+   ]
+  },
+  {
+   "raw": " ?\n\n",
+   "top": [
+    "absent",
+    "attendance",
+    "attend",
+    "absence",
+    "attended"
+   ]
+  },
+  {
+   "raw": " past",
+   "top": [
+    "past",
+    "future",
+    "time",
+    "moment",
+    "now"
+   ]
+  },
+  {
+   "raw": " cost",
+   "top": [
+    "cost",
+    "paid",
+    "not",
+    "price",
+    "something"
+   ]
+  },
+  {
+   "raw": " not",
+   "top": [
+    "not",
+    "captivity",
+    "captive",
+    "prisoner",
+    "capt"
+   ]
+  },
+  {
+   "raw": " close",
+   "top": [
+    "close",
+    "door",
+    "closed",
+    "lock",
+    "locked"
+   ]
+  },
+  {
+   "raw": " secret",
+   "top": [
+    "secret",
+    "close",
+    "closed",
+    "what",
+    "hidden"
+   ]
+  },
+  {
+   "raw": " tall",
+   "top": [
+    "tall",
+    "low",
+    "vertical",
+    "not",
+    "steep"
+   ]
+  },
+  {
+   "raw": " level",
+   "top": [
+    "level",
+    "sob",
+    "low",
+    "alcohol",
+    "not"
+   ]
+  },
+  {
+   "raw": " young",
+   "top": [
+    "young",
+    "new",
+    "not",
+    "age",
+    "younger"
+   ]
+  },
+  {
+   "raw": " new",
+   "top": [
+    "new",
+    "unknown",
+    "not",
+    "time",
+    "fresh"
+   ]
+  }
+ ],
+ "shift5": [
+  {
+   "raw": " ",
+   "top": [
+    "medium",
+    "weight",
+    "small",
+    "dark",
+    "soft"
+   ]
+  },
+  {
+   "raw": " brightness",
+   "top": [
+    "brightness",
+    "dark",
+    "bright",
+    "darkness",
+    "shadow"
+   ]
+  },
+  {
+   "raw": " soft",
+   "top": [
+    "soft",
+    "smooth",
+    "shiny",
+    "rough",
+    "something"
+   ]
+  },
+  {
+   "raw": " ???",
+   "top": [
+    "what",
+    "something",
+    "impossible",
+    "difficult",
+    "not"
+   ]
+  },
+  {
+   "raw": " left",
+   "top": [
+    "left",
+    "down",
+    "top",
+    "bottom",
+    "upward"
+   ]
+  },
+  {
+   "raw": " correct",
+   "top": [
+    "correct",
+    "wrong",
+    "left",
+    "incorrect",
+    "not"
+   ]
+  },
+  {
+   "raw": " height",
+   "top": [
+    "height",
+    "tall",
+    "not",
+    "person",
+    "small"
+   ]
+  },
+  {
+   "raw": " long",
+   "top": [
+    "long",
+    "length",
+    "medium",
+    "brief",
+    "tall"
+   ]
+  },
+  {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "summer",
+    "sunny",
+    "day",
+    "cool"
+   ]
+  },
+  {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "spicy",
+    "cool",
+    "not",
+    "sweet"
+   ]
+  },
+  {
+   "raw": " absent",
+   "top": [
+    "absent",
+    "attendance",
+    "attend",
+    "absence",
+    "not"
+   ]
+  },
+  {
+   "raw": " past",
+   "top": [
+    "past",
+    "future",
+    "time",
+    "pass",
+    "now"
+   ]
+  },
+  {
+   "raw": " cost",
+   "top": [
+    "cost",
+    "paid",
+    "not",
+    "pay",
+    "price"
+   ]
+  },
+  {
+   "raw": " not",
+   "top": [
+    "not",
+    "captivity",
+    "flight",
+    "captive",
+    "prisoner"
+   ]
+  },
+  {
+   "raw": " close",
+   "top": [
+    "close",
+    "closed",
+    "door",
+    "lock",
+    "locked"
+   ]
+  },
+  {
+   "raw": " secret",
+   "top": [
+    "secret",
+    "close",
+    "closed",
+    "lock",
+    "what"
+   ]
+  },
+  {
+   "raw": " low",
+   "top": [
+    "low",
+    "tall",
+    "vertical",
+    "steep",
+    "far"
+   ]
+  },
+  {
+   "raw": " low",
+   "top": [
+    "low",
+    "level",
+    "sob",
+    "alcohol",
+    "not"
+   ]
+  },
+  {
+   "raw": " new",
+   "top": [
+    "new",
+    "young",
+    "age",
+    "not",
+    "younger"
+   ]
+  },
+  {
+   "raw": " new",
+   "top": [
+    "new",
+    "fresh",
+    "time",
+    "future",
+    "something"
+   ]
+  }
+ ],
+ "shift6": [
+  {
+   "raw": " ",
+   "top": [
+    "weight",
+    "medium",
+    "very",
+    "soft",
+    "low"
+   ]
+  },
+  {
+   "raw": " brightness",
+   "top": [
+    "brightness",
+    "bright",
+    "dark",
+    "darkness",
+    "brighter"
+   ]
+  },
+  {
+   "raw": " soft",
+   "top": [
+    "soft",
+    "shiny",
+    "smooth",
+    "something",
+    "bright"
+   ]
+  },
+  {
+   "raw": " ?\n",
+   "top": [
+    "not",
+    "something",
+    "what",
+    "difficult",
+    "impossible"
+   ]
+  },
+  {
+   "raw": " up",
+   "top": [
+    "left",
+    "down",
+    "top",
+    "bottom",
+    "upward"
+   ]
+  },
+  {
+   "raw": " correct",
+   "top": [
+    "correct",
+    "wrong",
+    "incorrect",
+    "correctness",
+    "left"
+   ]
+  },
+  {
+   "raw": " height",
+   "top": [
+    "height",
+    "not",
+    "tall",
+    "small",
+    "person"
+   ]
+  },
+  {
+   "raw": " long",
+   "top": [
+    "long",
+    "length",
+    "medium",
+    "concise",
+    "not"
+   ]
+  },
+  {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "humid",
+    "day",
+    "summer",
+    "sunny"
+   ]
+  },
+  {
+   "raw": " spicy",
+   "top": [
+    "spicy",
+    "cold",
+    "not",
+    "sweet",
+    "melted"
+   ]
+  },
+  {
+   "raw": " absent",
+   "top": [
+    "absent",
+    "attendance",
+    "attend",
+    "absence",
+    "attended"
+   ]
+  },
+  {
+   "raw": " past",
+   "top": [
+    "past",
+    "future",
+    "time",
+    "pass",
+    "now"
+   ]
+  },
+  {
+   "raw": " cost",
+   "top": [
+    "cost",
+    "not",
+    "paid",
+    "price",
+    "cheap"
+   ]
+  },
+  {
+   "raw": " not",
+   "top": [
+    "not",
+    "captivity",
+    "captive",
+    "prisoner",
+    "capt"
+   ]
+  },
+  {
+   "raw": " close",
+   "top": [
+    "close",
+    "door",
+    "closed",
+    "lock",
+    "locked"
+   ]
+  },
+  {
+   "raw": " secret",
+   "top": [
+    "secret",
+    "close",
+    "what",
+    "hidden",
+    "closed"
+   ]
+  },
+  {
+   "raw": " low",
+   "top": [
+    "low",
+    "tall",
+    "steep",
+    "vertical",
+    "short"
+   ]
+  },
+  {
+   "raw": " low",
+   "top": [
+    "low",
+    "not",
+    "alcohol",
+    "level",
+    "sob"
+   ]
+  },
+  {
+   "raw": " young",
+   "top": [
+    "young",
+    "new",
+    "not",
+    "age",
+    "younger"
+   ]
+  },
+  {
+   "raw": " new",
+   "top": [
+    "new",
+    "not",
+    "time",
+    "novel",
+    "fresh"
+   ]
+  }
+ ],
+ "shift7": [
+  {
+   "raw": " medium",
+   "top": [
+    "medium",
+    "small",
+    "dark",
+    "average",
+    "thin"
+   ]
+  },
+  {
+   "raw": " dark",
+   "top": [
+    "dark",
+    "darkness",
+    "bright",
+    "shadow",
+    "brightness"
+   ]
+  },
+  {
+   "raw": " soft",
+   "top": [
+    "soft",
+    "not",
+    "easy",
+    "smooth",
+    "brittle"
+   ]
+  },
+  {
+   "raw": " impossible",
+   "top": [
+    "impossible",
+    "very",
+    "really",
+    "something",
+    "difficult"
+   ]
+  },
+  {
+   "raw": " left",
+   "top": [
+    "left",
+    "down",
+    "wrong",
+    "top",
+    "middle"
+   ]
+  },
+  {
+   "raw": " wrong",
+   "top": [
+    "wrong",
+    "left",
+    "correct",
+    "incorrect",
+    "correctness"
+   ]
+  },
+  {
+   "raw": " tall",
+   "top": [
+    "tall",
+    "height",
+    "stature",
+    "small",
+    "long"
+   ]
+  },
+  {
+   "raw": " long",
+   "top": [
+    "long",
+    "medium",
+    "concise",
+    "brief",
+    "tall"
+   ]
+  },
+  {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "cool",
+    "warm",
+    "summer",
+    "temperature"
+   ]
+  },
+  {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "spicy",
+    "not",
+    "cool",
+    "ice"
+   ]
+  },
+  {
+   "raw": " absent",
+   "top": [
+    "absent",
+    "absence",
+    "attendance",
+    "not",
+    "attend"
+   ]
+  },
+  {
+   "raw": " past",
+   "top": [
+    "past",
+    "future",
+    "time",
+    "not",
+    "pass"
+   ]
+  },
+  {
+   "raw": " paid",
+   "top": [
+    "paid",
+    "cost",
+    "not",
+    "pay",
+    "premium"
+   ]
+  },
+  {
+   "raw": " captive",
+   "top": [
+    "captive",
+    "captivity",
+    "not",
+    "bound",
+    "prisoner"
+   ]
+  },
+  {
+   "raw": " close",
+   "top": [
+    "close",
+    "closed",
+    "lock",
+    "door",
+    "locked"
+   ]
+  },
+  {
+   "raw": " close",
+   "top": [
+    "close",
+    "closed",
+    "secret",
+    "lock",
+    "hidden"
+   ]
+  },
+  {
+   "raw": " low",
+   "top": [
+    "low",
+    "tall",
+    "short",
+    "very",
+    "steep"
+   ]
+  },
+  {
+   "raw": " low",
+   "top": [
+    "low",
+    "level",
+    "sob",
+    "alcohol",
+    "not"
+   ]
+  },
+  {
+   "raw": " new",
+   "top": [
+    "new",
+    "young",
+    "not",
+    "age",
+    "younger"
+   ]
+  },
+  {
+   "raw": " new",
+   "top": [
+    "new",
+    "modern",
+    "young",
+    "fresh",
+    "not"
+   ]
+  }
+ ]
+}

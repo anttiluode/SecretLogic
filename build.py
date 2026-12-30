@@ -38,4 +38,5 @@ html = html.replace(
 )
 html = html.replace('href="README.md"', 'href="SecretLogic/README.md"')
 html = html.replace('href="turn.html"', 'href="BorrowedTurn.html"')
+html = html.replace('href="opposite.html"', 'href="OppositeLab.html"')
 Path("../SecretLogic.html").write_text(html, encoding="utf-8")

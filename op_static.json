@@ -1,0 +1,7576 @@
+{
+ "grid": {
+  "mean": [
+   [
+    -1,
+    0.22225168350168353
+   ],
+   [
+    -0.5,
+    0.2169110981610982
+   ],
+   [
+    0,
+    0.21204998704998704
+   ],
+   [
+    0.25,
+    0.20913993413993415
+   ],
+   [
+    0.5,
+    0.2076849076849077
+   ],
+   [
+    1,
+    0.20765468693100272
+   ],
+   [
+    2,
+    0.1995788256161277
+   ]
+  ],
+  "nearestOffset": [
+   [
+    0.25,
+    0.2743386243386244
+   ],
+   [
+    -0.5,
+    0.25613788855023606
+   ],
+   [
+    0.5,
+    0.2535592453355611
+   ],
+   [
+    0,
+    0.21204998704998704
+   ],
+   [
+    1,
+    0.15336399711399712
+   ],
+   [
+    -1,
+    0.12842887244812215
+   ],
+   [
+    2,
+    0.06722494627055138
+   ]
+  ]
+ },
+ "data": {
+  "neighbor": {
+   "ancient": {
+    "rank": 22,
+    "top": [
+     "anc",
+     "antique",
+     "antiqu",
+     "medieval",
+     "ancestral"
+    ]
+   },
+   "modern": {
+    "rank": 9,
+    "top": [
+     "moderne",
+     "contemporary",
+     "modem",
+     "moden",
+     "nowadays"
+    ]
+   },
+   "warm": {
+    "rank": 10,
+    "top": [
+     "warmth",
+     "warmer",
+     "warmed",
+     "warming",
+     "warmly"
+    ]
+   },
+   "cool": {
+    "rank": 10,
+    "top": [
+     "cooler",
+     "cooling",
+     "coolest",
+     "cooled",
+     "coolant"
+    ]
+   },
+   "winter": {
+    "rank": 2,
+    "top": [
+     "winters",
+     "summer",
+     "autumn",
+     "spring",
+     "summers"
+    ]
+   },
+   "summer": {
+    "rank": 2,
+    "top": [
+     "summers",
+     "winter",
+     "autumn",
+     "summ",
+     "spring"
+    ]
+   },
+   "sunny": {
+    "rank": 6,
+    "top": [
+     "sunshine",
+     "sunlight",
+     "sun",
+     "windy",
+     "rainy"
+    ]
+   },
+   "cloudy": {
+    "rank": 6,
+    "top": [
+     "clouds",
+     "cloud",
+     "murky",
+     "windy",
+     "rainy"
+    ]
+   },
+   "past": {
+    "rank": 9,
+    "top": [
+     "paste",
+     "pasado",
+     "previous",
+     "pasture",
+     "beyond"
+    ]
+   },
+   "future": {
+    "rank": 13,
+    "top": [
+     "futuro",
+     "fut",
+     "futures",
+     "futuristic",
+     "upcoming"
+    ]
+   },
+   "morning": {
+    "rank": 3,
+    "top": [
+     "mornings",
+     "afternoon",
+     "evening",
+     "daytime",
+     "breakfast"
+    ]
+   },
+   "evening": {
+    "rank": 3,
+    "top": [
+     "afternoon",
+     "evenings",
+     "morning",
+     "night",
+     "nighttime"
+    ]
+   },
+   "large": {
+    "rank": 3,
+    "top": [
+     "larger",
+     "huge",
+     "small",
+     "largest",
+     "larg"
+    ]
+   },
+   "small": {
+    "rank": 7,
+    "top": [
+     "pequ",
+     "tiny",
+     "peque",
+     "smaller",
+     "kleine"
+    ]
+   },
+   "tall": {
+    "rank": 94,
+    "top": [
+     "taller",
+     "tallest",
+     "height",
+     "towering",
+     "heights"
+    ]
+   },
+   "short": {
+    "rank": 53,
+    "top": [
+     "shorter",
+     "shorts",
+     "shortest",
+     "shortened",
+     "shorten"
+    ]
+   },
+   "thick": {
+    "rank": 3,
+    "top": [
+     "thicker",
+     "thickness",
+     "thin",
+     "thinner",
+     "dense"
+    ]
+   },
+   "thin": {
+    "rank": 2,
+    "top": [
+     "thinner",
+     "thick",
+     "thickness",
+     "thinly",
+     "slender"
+    ]
+   },
+   "wide": {
+    "rank": 8,
+    "top": [
+     "wider",
+     "widest",
+     "broad",
+     "widened",
+     "widen"
+    ]
+   },
+   "narrow": {
+    "rank": 6,
+    "top": [
+     "narrower",
+     "narrowing",
+     "narrowed",
+     "narrowly",
+     "nar"
+    ]
+   },
+   "deep": {
+    "rank": 7,
+    "top": [
+     "deeper",
+     "deeply",
+     "deepest",
+     "deepen",
+     "depth"
+    ]
+   },
+   "shallow": {
+    "rank": 2,
+    "top": [
+     "superficial",
+     "deep",
+     "deeper",
+     "deepest",
+     "shall"
+    ]
+   },
+   "high": {
+    "rank": 1,
+    "top": [
+     "low",
+     "higher",
+     "alta",
+     "highest",
+     "haute"
+    ]
+   },
+   "low": {
+    "rank": 2,
+    "top": [
+     "lowest",
+     "high",
+     "lows",
+     "lower",
+     "baja"
+    ]
+   },
+   "push": {
+    "rank": 4,
+    "top": [
+     "pushes",
+     "pushing",
+     "pushed",
+     "pull",
+     "shoved"
+    ]
+   },
+   "pull": {
+    "rank": 4,
+    "top": [
+     "pulls",
+     "pulling",
+     "pulled",
+     "push",
+     "pul"
+    ]
+   },
+   "rise": {
+    "rank": 34,
+    "top": [
+     "rises",
+     "rising",
+     "risen",
+     "rose",
+     "raise"
+    ]
+   },
+   "fall": {
+    "rank": 16,
+    "top": [
+     "falls",
+     "falling",
+     "fell",
+     "fallen",
+     "fallback"
+    ]
+   },
+   "enter": {
+    "rank": 19,
+    "top": [
+     "enters",
+     "entering",
+     "entered",
+     "entrance",
+     "entrar"
+    ]
+   },
+   "exit": {
+    "rank": 20,
+    "top": [
+     "exits",
+     "exiting",
+     "exited",
+     "quit",
+     "entrance"
+    ]
+   },
+   "start": {
+    "rank": 23,
+    "top": [
+     "starts",
+     "started",
+     "starting",
+     "begin",
+     "inicio"
+    ]
+   },
+   "stop": {
+    "rank": 13,
+    "top": [
+     "stops",
+     "stopped",
+     "stopping",
+     "stopwords",
+     "halt"
+    ]
+   },
+   "come": {
+    "rank": 267,
+    "top": [
+     "comes",
+     "came",
+     "coming",
+     "kommen",
+     "become"
+    ]
+   },
+   "leave": {
+    "rank": 341,
+    "top": [
+     "leaves",
+     "leaving",
+     "lasc",
+     "deix",
+     "leaf"
+    ]
+   },
+   "arrive": {
+    "rank": 42,
+    "top": [
+     "arrives",
+     "arrived",
+     "arriving",
+     "arrival",
+     "arriv"
+    ]
+   },
+   "depart": {
+    "rank": 31,
+    "top": [
+     "departure",
+     "departing",
+     "departed",
+     "departamento",
+     "department"
+    ]
+   },
+   "increase": {
+    "rank": 2,
+    "top": [
+     "increases",
+     "decrease",
+     "increased",
+     "aument",
+     "aumento"
+    ]
+   },
+   "decrease": {
+    "rank": 3,
+    "top": [
+     "decreases",
+     "decreased",
+     "increase",
+     "decreasing",
+     "decrement"
+    ]
+   },
+   "expand": {
+    "rank": 55,
+    "top": [
+     "expands",
+     "expanding",
+     "expansion",
+     "expanded",
+     "expansions"
+    ]
+   },
+   "shrink": {
+    "rank": 67,
+    "top": [
+     "shrinking",
+     "shr",
+     "resize",
+     "contraction",
+     "resizing"
+    ]
+   },
+   "love": {
+    "rank": 9,
+    "top": [
+     "loves",
+     "loving",
+     "loved",
+     "amor",
+     "lover"
+    ]
+   },
+   "hate": {
+    "rank": 7,
+    "top": [
+     "hates",
+     "hatred",
+     "hated",
+     "dislike",
+     "hateful"
+    ]
+   },
+   "happy": {
+    "rank": 19,
+    "top": [
+     "happiness",
+     "happier",
+     "unhappy",
+     "happily",
+     "feliz"
+    ]
+   },
+   "sad": {
+    "rank": 11,
+    "top": [
+     "sadness",
+     "saddened",
+     "tragic",
+     "sorrow",
+     "sadly"
+    ]
+   },
+   "joy": {
+    "rank": 21,
+    "top": [
+     "joyful",
+     "joys",
+     "pleasure",
+     "enjoyment",
+     "delight"
+    ]
+   },
+   "sorrow": {
+    "rank": 42,
+    "top": [
+     "sadness",
+     "grief",
+     "mourning",
+     "anguish",
+     "mourn"
+    ]
+   },
+   "laugh": {
+    "rank": 178,
+    "top": [
+     "laughed",
+     "laughs",
+     "laughing",
+     "laughter",
+     "chuckled"
+    ]
+   },
+   "cry": {
+    "rank": 41,
+    "top": [
+     "cries",
+     "cried",
+     "crying",
+     "cri",
+     "scream"
+    ]
+   },
+   "hope": {
+    "rank": 14,
+    "top": [
+     "hopes",
+     "hoped",
+     "hoping",
+     "hopeful",
+     "hopefully"
+    ]
+   },
+   "despair": {
+    "rank": 51,
+    "top": [
+     "desperation",
+     "sorrow",
+     "anguish",
+     "desperate",
+     "dismay"
+    ]
+   },
+   "kind": {
+    "rank": 1077,
+    "top": [
+     "kinds",
+     "kinda",
+     "sort",
+     "type",
+     "sorts"
+    ]
+   },
+   "cruel": {
+    "rank": 20968,
+    "top": [
+     "cruelty",
+     "brutal",
+     "merciless",
+     "ruthless",
+     "harsh"
+    ]
+   },
+   "heavy": {
+    "rank": 16,
+    "top": [
+     "heavier",
+     "heavily",
+     "heav",
+     "heavyweight",
+     "hefty"
+    ]
+   },
+   "light": {
+    "rank": 13,
+    "top": [
+     "lighter",
+     "lights",
+     "luz",
+     "lighting",
+     "lightweight"
+    ]
+   },
+   "hard": {
+    "rank": 7,
+    "top": [
+     "harder",
+     "hardness",
+     "hardest",
+     "hardened",
+     "tough"
+    ]
+   },
+   "soft": {
+    "rank": 6,
+    "top": [
+     "softer",
+     "soften",
+     "softened",
+     "softly",
+     "softmax"
+    ]
+   },
+   "smooth": {
+    "rank": 9,
+    "top": [
+     "smoother",
+     "smoothly",
+     "smoothed",
+     "smoothing",
+     "seamless"
+    ]
+   },
+   "rough": {
+    "rank": 8,
+    "top": [
+     "crude",
+     "coarse",
+     "roughly",
+     "rugged",
+     "rude"
+    ]
+   },
+   "sharp": {
+    "rank": 11,
+    "top": [
+     "sharper",
+     "sharply",
+     "sharpen",
+     "shar",
+     "razor"
+    ]
+   },
+   "blunt": {
+    "rank": 7,
+    "top": [
+     "dull",
+     "brutally",
+     "blatantly",
+     "blatant",
+     "blat"
+    ]
+   },
+   "solid": {
+    "rank": 5,
+    "top": [
+     "solids",
+     "solidity",
+     "solidarity",
+     "sturdy",
+     "liquid"
+    ]
+   },
+   "liquid": {
+    "rank": 8,
+    "top": [
+     "liquids",
+     "liqu",
+     "liquidity",
+     "lique",
+     "fluid"
+    ]
+   },
+   "clean": {
+    "rank": 12,
+    "top": [
+     "cleaned",
+     "cleaner",
+     "cleaning",
+     "cleans",
+     "cleanliness"
+    ]
+   },
+   "dirty": {
+    "rank": 3,
+    "top": [
+     "filthy",
+     "dirt",
+     "clean",
+     "muddy",
+     "dusty"
+    ]
+   },
+   "strong": {
+    "rank": 6,
+    "top": [
+     "stronger",
+     "strongest",
+     "strongly",
+     "forte",
+     "strength"
+    ]
+   },
+   "weak": {
+    "rank": 8,
+    "top": [
+     "weaker",
+     "weakness",
+     "weakened",
+     "weaken",
+     "weakening"
+    ]
+   },
+   "rich": {
+    "rank": 17,
+    "top": [
+     "richer",
+     "richness",
+     "richest",
+     "enriched",
+     "wealthy"
+    ]
+   },
+   "poor": {
+    "rank": 22,
+    "top": [
+     "poorer",
+     "poorest",
+     "poorly",
+     "impoverished",
+     "pau"
+    ]
+   },
+   "alive": {
+    "rank": 13,
+    "top": [
+     "living",
+     "vivo",
+     "live",
+     "viv",
+     "vive"
+    ]
+   },
+   "dead": {
+    "rank": 14,
+    "top": [
+     "deceased",
+     "deadlock",
+     "died",
+     "deadline",
+     "corpse"
+    ]
+   },
+   "healthy": {
+    "rank": 22,
+    "top": [
+     "healthier",
+     "unhealthy",
+     "health",
+     "wholesome",
+     "salud"
+    ]
+   },
+   "sick": {
+    "rank": 21,
+    "top": [
+     "sickness",
+     "illness",
+     "illnesses",
+     "nause",
+     "enfermed"
+    ]
+   },
+   "free": {
+    "rank": 876,
+    "top": [
+     "frees",
+     "freed",
+     "freely",
+     "libre",
+     "freeing"
+    ]
+   },
+   "captive": {
+    "rank": 20410,
+    "top": [
+     "captivity",
+     "capt",
+     "captured",
+     "prisoner",
+     "captures"
+    ]
+   },
+   "safe": {
+    "rank": 13,
+    "top": [
+     "safer",
+     "safely",
+     "unsafe",
+     "safest",
+     "safety"
+    ]
+   },
+   "dangerous": {
+    "rank": 33,
+    "top": [
+     "hazardous",
+     "dangers",
+     "danger",
+     "dangerously",
+     "risky"
+    ]
+   },
+   "guilty": {
+    "rank": 8,
+    "top": [
+     "guilt",
+     "culp",
+     "accused",
+     "convicted",
+     "culprit"
+    ]
+   },
+   "innocent": {
+    "rank": 7,
+    "top": [
+     "innoc",
+     "innocence",
+     "harmless",
+     "unsus",
+     "benign"
+    ]
+   },
+   "public": {
+    "rank": 4,
+    "top": [
+     "pubb",
+     "publicly",
+     "pub",
+     "private",
+     "publi"
+    ]
+   },
+   "private": {
+    "rank": 4,
+    "top": [
+     "privately",
+     "privat",
+     "priv",
+     "public",
+     "privacy"
+    ]
+   },
+   "open": {
+    "rank": 6,
+    "top": [
+     "opens",
+     "openness",
+     "opened",
+     "opening",
+     "abrir"
+    ]
+   },
+   "closed": {
+    "rank": 6,
+    "top": [
+     "closes",
+     "closing",
+     "closure",
+     "closures",
+     "cerr"
+    ]
+   },
+   "empty": {
+    "rank": 222,
+    "top": [
+     "empt",
+     "emptied",
+     "vacant",
+     "blank",
+     "hollow"
+    ]
+   },
+   "full": {
+    "rank": 116,
+    "top": [
+     "fuller",
+     "voll",
+     "fully",
+     "fullscreen",
+     "fullest"
+    ]
+   },
+   "awake": {
+    "rank": 9,
+    "top": [
+     "awaken",
+     "awakening",
+     "awakened",
+     "wake",
+     "wakes"
+    ]
+   },
+   "asleep": {
+    "rank": 6,
+    "top": [
+     "sleeping",
+     "sleeps",
+     "slept",
+     "sleep",
+     "sleepy"
+    ]
+   },
+   "active": {
+    "rank": 6,
+    "top": [
+     "actively",
+     "inactive",
+     "aktiv",
+     "activ",
+     "akt"
+    ]
+   },
+   "passive": {
+    "rank": 3,
+    "top": [
+     "pass",
+     "pas",
+     "active",
+     "inactive",
+     "passes"
+    ]
+   },
+   "visible": {
+    "rank": 3,
+    "top": [
+     "visibility",
+     "visibly",
+     "invisible",
+     "noticeable",
+     "observable"
+    ]
+   },
+   "invisible": {
+    "rank": 3,
+    "top": [
+     "invis",
+     "unseen",
+     "visible",
+     "hidden",
+     "concealed"
+    ]
+   },
+   "present": {
+    "rank": 12,
+    "top": [
+     "presente",
+     "presents",
+     "presenta",
+     "presenting",
+     "presented"
+    ]
+   },
+   "absent": {
+    "rank": 22,
+    "top": [
+     "absence",
+     "abs",
+     "absentee",
+     "missing",
+     "nonexistent"
+    ]
+   },
+   "broken": {
+    "rank": 107,
+    "top": [
+     "broke",
+     "breaking",
+     "breaks",
+     "break",
+     "shattered"
+    ]
+   },
+   "intact": {
+    "rank": 76,
+    "top": [
+     "integrity",
+     "untouched",
+     "unchanged",
+     "pristine",
+     "preserved"
+    ]
+   },
+   "true": {
+    "rank": 1,
+    "top": [
+     "false",
+     "verdade",
+     "vrai",
+     "truly",
+     "genuine"
+    ]
+   },
+   "false": {
+    "rank": 1,
+    "top": [
+     "true",
+     "falsehood",
+     "untrue",
+     "fals",
+     "falsely"
+    ]
+   },
+   "truth": {
+    "rank": 1256,
+    "top": [
+     "truths",
+     "truthful",
+     "verdad",
+     "verdade",
+     "honesty"
+    ]
+   },
+   "lie": {
+    "rank": 546,
+    "top": [
+     "lies",
+     "lying",
+     "lied",
+     "liegt",
+     "lay"
+    ]
+   },
+   "right": {
+    "rank": 8,
+    "top": [
+     "rights",
+     "derecho",
+     "droit",
+     "left",
+     "praw"
+    ]
+   },
+   "wrong": {
+    "rank": 17,
+    "top": [
+     "incorrect",
+     "wrongly",
+     "incorrectly",
+     "erroneous",
+     "wrongful"
+    ]
+   },
+   "real": {
+    "rank": 35,
+    "top": [
+     "realtime",
+     "realistic",
+     "realism",
+     "actual",
+     "realpath"
+    ]
+   },
+   "fake": {
+    "rank": 237,
+    "top": [
+     "pseudo",
+     "pseud",
+     "faux",
+     "counterfeit",
+     "bogus"
+    ]
+   },
+   "honest": {
+    "rank": 4,
+    "top": [
+     "honesty",
+     "honestly",
+     "truthful",
+     "dishonest",
+     "sincere"
+    ]
+   },
+   "dishonest": {
+    "rank": 4,
+    "top": [
+     "deceit",
+     "honesty",
+     "fraudulent",
+     "honest",
+     "deception"
+    ]
+   },
+   "good": {
+    "rank": 8,
+    "top": [
+     "buena",
+     "gute",
+     "buen",
+     "bonne",
+     "excellent"
+    ]
+   },
+   "bad": {
+    "rank": 1,
+    "top": [
+     "good",
+     "badly",
+     "terrible",
+     "badge",
+     "badges"
+    ]
+   },
+   "possible": {
+    "rank": 13,
+    "top": [
+     "posible",
+     "possibile",
+     "possibly",
+     "possibility",
+     "conceivable"
+    ]
+   },
+   "impossible": {
+    "rank": 14,
+    "top": [
+     "imposs",
+     "improbable",
+     "incapable",
+     "unable",
+     "unthinkable"
+    ]
+   },
+   "north": {
+    "rank": 1,
+    "top": [
+     "south",
+     "northern",
+     "northwest",
+     "east",
+     "west"
+    ]
+   },
+   "south": {
+    "rank": 1,
+    "top": [
+     "north",
+     "southern",
+     "southeast",
+     "southwest",
+     "east"
+    ]
+   },
+   "east": {
+    "rank": 1,
+    "top": [
+     "west",
+     "eastern",
+     "north",
+     "south",
+     "northeast"
+    ]
+   },
+   "west": {
+    "rank": 1,
+    "top": [
+     "east",
+     "western",
+     "south",
+     "north",
+     "southwest"
+    ]
+   },
+   "above": {
+    "rank": 1,
+    "top": [
+     "below",
+     "oben",
+     "foregoing",
+     "afore",
+     "beneath"
+    ]
+   },
+   "below": {
+    "rank": 2,
+    "top": [
+     "abaixo",
+     "above",
+     "beneath",
+     "underneath",
+     "unten"
+    ]
+   },
+   "inside": {
+    "rank": 2,
+    "top": [
+     "dentro",
+     "outside",
+     "within",
+     "insider",
+     "indoors"
+    ]
+   },
+   "outside": {
+    "rank": 1,
+    "top": [
+     "inside",
+     "fuera",
+     "buiten",
+     "external",
+     "exterior"
+    ]
+   },
+   "near": {
+    "rank": 15,
+    "top": [
+     "nearing",
+     "nearby",
+     "nearer",
+     "nearly",
+     "nearest"
+    ]
+   },
+   "far": {
+    "rank": 11,
+    "top": [
+     "weit",
+     "farther",
+     "distant",
+     "loin",
+     "afar"
+    ]
+   },
+   "front": {
+    "rank": 14,
+    "top": [
+     "frontend",
+     "fronts",
+     "frontal",
+     "frontline",
+     "fron"
+    ]
+   },
+   "back": {
+    "rank": 14,
+    "top": [
+     "backs",
+     "backtrack",
+     "backing",
+     "backend",
+     "backward"
+    ]
+   },
+   "inner": {
+    "rank": 1,
+    "top": [
+     "outer",
+     "internal",
+     "inward",
+     "interior",
+     "inside"
+    ]
+   },
+   "outer": {
+    "rank": 1,
+    "top": [
+     "inner",
+     "outside",
+     "exterior",
+     "external",
+     "outward"
+    ]
+   },
+   "give": {
+    "rank": 25,
+    "top": [
+     "gives",
+     "giving",
+     "gave",
+     "geben",
+     "giver"
+    ]
+   },
+   "take": {
+    "rank": 17,
+    "top": [
+     "takes",
+     "taking",
+     "took",
+     "tak",
+     "taken"
+    ]
+   },
+   "buy": {
+    "rank": 14,
+    "top": [
+     "buying",
+     "buys",
+     "bought",
+     "buyer",
+     "comprar"
+    ]
+   },
+   "sell": {
+    "rank": 10,
+    "top": [
+     "sells",
+     "selling",
+     "sold",
+     "sale",
+     "seller"
+    ]
+   },
+   "win": {
+    "rank": 25,
+    "top": [
+     "wins",
+     "winning",
+     "victory",
+     "winner",
+     "winners"
+    ]
+   },
+   "lose": {
+    "rank": 25,
+    "top": [
+     "loses",
+     "losing",
+     "loss",
+     "lost",
+     "perder"
+    ]
+   },
+   "accept": {
+    "rank": 8,
+    "top": [
+     "accepts",
+     "accepting",
+     "acceptance",
+     "acept",
+     "accepted"
+    ]
+   },
+   "reject": {
+    "rank": 13,
+    "top": [
+     "rejects",
+     "rejecting",
+     "rejected",
+     "rejection",
+     "refuse"
+    ]
+   },
+   "build": {
+    "rank": 234,
+    "top": [
+     "builds",
+     "buildup",
+     "building",
+     "built",
+     "rebuild"
+    ]
+   },
+   "destroy": {
+    "rank": 4430,
+    "top": [
+     "destroying",
+     "destroys",
+     "destroyed",
+     "destruction",
+     "destroyer"
+    ]
+   },
+   "remember": {
+    "rank": 19,
+    "top": [
+     "remembers",
+     "remembering",
+     "remembered",
+     "recall",
+     "recalls"
+    ]
+   },
+   "forget": {
+    "rank": 7,
+    "top": [
+     "forgetting",
+     "forgot",
+     "forgotten",
+     "neglect",
+     "ignore"
+    ]
+   },
+   "send": {
+    "rank": 11,
+    "top": [
+     "sends",
+     "sending",
+     "sent",
+     "sender",
+     "enviar"
+    ]
+   },
+   "receive": {
+    "rank": 33,
+    "top": [
+     "receives",
+     "receiving",
+     "received",
+     "recibir",
+     "receber"
+    ]
+   },
+   "peace": {
+    "rank": 72,
+    "top": [
+     "peaceful",
+     "peacefully",
+     "tranqu",
+     "paz",
+     "tranquil"
+    ]
+   },
+   "war": {
+    "rank": 30,
+    "top": [
+     "wars",
+     "guerra",
+     "warp",
+     "wartime",
+     "warfare"
+    ]
+   },
+   "friend": {
+    "rank": 41,
+    "top": [
+     "friends",
+     "amigo",
+     "friendship",
+     "amigos",
+     "vriend"
+    ]
+   },
+   "enemy": {
+    "rank": 46,
+    "top": [
+     "enemies",
+     "adversary",
+     "opponent",
+     "foe",
+     "adversaries"
+    ]
+   },
+   "order": {
+    "rank": 97,
+    "top": [
+     "orders",
+     "ordering",
+     "orden",
+     "ordered",
+     "ord"
+    ]
+   },
+   "chaos": {
+    "rank": 4143,
+    "top": [
+     "chaotic",
+     "turmoil",
+     "cha",
+     "disorder",
+     "randomness"
+    ]
+   },
+   "success": {
+    "rank": 17,
+    "top": [
+     "successes",
+     "succes",
+     "succeed",
+     "sucess",
+     "sucesso"
+    ]
+   },
+   "failure": {
+    "rank": 8,
+    "top": [
+     "failures",
+     "fail",
+     "fails",
+     "failed",
+     "failing"
+    ]
+   },
+   "beautiful": {
+    "rank": 28,
+    "top": [
+     "gorgeous",
+     "beautifully",
+     "lovely",
+     "beauty",
+     "magnificent"
+    ]
+   },
+   "ugly": {
+    "rank": 13,
+    "top": [
+     "ugl",
+     "nasty",
+     "horrible",
+     "disgusting",
+     "unpleasant"
+    ]
+   },
+   "natural": {
+    "rank": 7,
+    "top": [
+     "naturally",
+     "natur",
+     "nat",
+     "natuur",
+     "unnatural"
+    ]
+   },
+   "artificial": {
+    "rank": 9,
+    "top": [
+     "artificially",
+     "unnatural",
+     "synthetic",
+     "art",
+     "artistic"
+    ]
+   },
+   "quiet": {
+    "rank": 18,
+    "top": [
+     "quieter",
+     "quietly",
+     "silent",
+     "silence",
+     "calm"
+    ]
+   },
+   "loud": {
+    "rank": 30,
+    "top": [
+     "louder",
+     "loudly",
+     "noisy",
+     "lou",
+     "noise"
+    ]
+   }
+  },
+  "negate": {
+   "ancient": {
+    "rank": 23767,
+    "top": [
+     "rep",
+     "setup",
+     "for",
+     "file",
+     "plus"
+    ]
+   },
+   "modern": {
+    "rank": 23780,
+    "top": [
+     "concat",
+     "xls",
+     "deletes",
+     "putt",
+     "harassing"
+    ]
+   },
+   "warm": {
+    "rank": 23779,
+    "top": [
+     "subscription",
+     "pari",
+     "coinc",
+     "filles",
+     "translation"
+    ]
+   },
+   "cool": {
+    "rank": 23779,
+    "top": [
+     "indiscrim",
+     "editor",
+     "menu",
+     "statute",
+     "krb"
+    ]
+   },
+   "winter": {
+    "rank": 23787,
+    "top": [
+     "context",
+     "function",
+     "for",
+     "has",
+     "conc"
+    ]
+   },
+   "summer": {
+    "rank": 23787,
+    "top": [
+     "file",
+     "validate",
+     "node",
+     "repeatedly",
+     "within"
+    ]
+   },
+   "sunny": {
+    "rank": 23783,
+    "top": [
+     "and",
+     "for",
+     "the",
+     "not",
+     "with"
+    ]
+   },
+   "cloudy": {
+    "rank": 23783,
+    "top": [
+     "and",
+     "the",
+     "for",
+     "end",
+     "with"
+    ]
+   },
+   "past": {
+    "rank": 23780,
+    "top": [
+     "jes",
+     "gev",
+     "impover",
+     "umo",
+     "helicopt"
+    ]
+   },
+   "future": {
+    "rank": 23776,
+    "top": [
+     "painstaking",
+     "acquainted",
+     "dared",
+     "hardly",
+     "insisting"
+    ]
+   },
+   "morning": {
+    "rank": 23786,
+    "top": [
+     "the",
+     "bytes",
+     "not",
+     "and",
+     "for"
+    ]
+   },
+   "evening": {
+    "rank": 23786,
+    "top": [
+     "the",
+     "not",
+     "str",
+     "for",
+     "get"
+    ]
+   },
+   "large": {
+    "rank": 23786,
+    "top": [
+     "boobs",
+     "obsess",
+     "booze",
+     "werd",
+     "misogyn"
+    ]
+   },
+   "small": {
+    "rank": 23782,
+    "top": [
+     "misog",
+     "imprison",
+     "boobs",
+     "booze",
+     "atheist"
+    ]
+   },
+   "tall": {
+    "rank": 23695,
+    "top": [
+     "erk",
+     "implode",
+     "ine",
+     "link",
+     "ned"
+    ]
+   },
+   "short": {
+    "rank": 23736,
+    "top": [
+     "hookers",
+     "gaze",
+     "farmhouse",
+     "licked",
+     "abolish"
+    ]
+   },
+   "thick": {
+    "rank": 23786,
+    "top": [
+     "unlock",
+     "eas",
+     "unlocks",
+     "exploit",
+     "stat"
+    ]
+   },
+   "thin": {
+    "rank": 23787,
+    "top": [
+     "illeg",
+     "verse",
+     "sexo",
+     "dazz",
+     "worthwhile"
+    ]
+   },
+   "wide": {
+    "rank": 23781,
+    "top": [
+     "menor",
+     "checkpoints",
+     "memcmp",
+     "diminish",
+     "eject"
+    ]
+   },
+   "narrow": {
+    "rank": 23783,
+    "top": [
+     "leg",
+     "veteran",
+     "stag",
+     "mat",
+     "bil"
+    ]
+   },
+   "deep": {
+    "rank": 23782,
+    "top": [
+     "avere",
+     "zar",
+     "masturb",
+     "rapes",
+     "kommun"
+    ]
+   },
+   "shallow": {
+    "rank": 23787,
+    "top": [
+     "print",
+     "enum",
+     "and",
+     "file",
+     "net"
+    ]
+   },
+   "high": {
+    "rank": 23788,
+    "top": [
+     "dicks",
+     "bigot",
+     "swingerclub",
+     "strugg",
+     "altercation"
+    ]
+   },
+   "low": {
+    "rank": 23787,
+    "top": [
+     "adidas",
+     "anale",
+     "unborn",
+     "dicks",
+     "bigot"
+    ]
+   },
+   "push": {
+    "rank": 23785,
+    "top": [
+     "antigen",
+     "landlord",
+     "transcripts",
+     "affidavit",
+     "rabbits"
+    ]
+   },
+   "pull": {
+    "rank": 23785,
+    "top": [
+     "surrendered",
+     "defends",
+     "discarded",
+     "bacon",
+     "esa"
+    ]
+   },
+   "rise": {
+    "rank": 23755,
+    "top": [
+     "attempting",
+     "compact",
+     "decrypt",
+     "embar",
+     "acquaint"
+    ]
+   },
+   "fall": {
+    "rank": 23773,
+    "top": [
+     "attendee",
+     "tetas",
+     "krij",
+     "verbose",
+     "params"
+    ]
+   },
+   "enter": {
+    "rank": 23770,
+    "top": [
+     "bourbon",
+     "masih",
+     "factual",
+     "deportation",
+     "tweaking"
+    ]
+   },
+   "exit": {
+    "rank": 23769,
+    "top": [
+     "purch",
+     "notation",
+     "distilled",
+     "published",
+     "colleg"
+    ]
+   },
+   "start": {
+    "rank": 23766,
+    "top": [
+     "erotiske",
+     "weiber",
+     "wannonce",
+     "davidjl",
+     "sexle"
+    ]
+   },
+   "stop": {
+    "rank": 23776,
+    "top": [
+     "welt",
+     "tats",
+     "tendr",
+     "titan",
+     "militants"
+    ]
+   },
+   "come": {
+    "rank": 23522,
+    "top": [
+     "ruta",
+     "renown",
+     "publication",
+     "exemplary",
+     "oversized"
+    ]
+   },
+   "leave": {
+    "rank": 23448,
+    "top": [
+     "guiding",
+     "paradox",
+     "cassette",
+     "rhs",
+     "concept"
+    ]
+   },
+   "arrive": {
+    "rank": 23747,
+    "top": [
+     "and",
+     "the",
+     "non",
+     "potential",
+     "for"
+    ]
+   },
+   "depart": {
+    "rank": 23758,
+    "top": [
+     "the",
+     "and",
+     "with",
+     "more",
+     "used"
+    ]
+   },
+   "increase": {
+    "rank": 23787,
+    "top": [
+     "daar",
+     "salv",
+     "collapsing",
+     "collapsed",
+     "pid"
+    ]
+   },
+   "decrease": {
+    "rank": 23786,
+    "top": [
+     "the",
+     "and",
+     "user",
+     "public",
+     "modern"
+    ]
+   },
+   "expand": {
+    "rank": 23734,
+    "top": [
+     "resignation",
+     "sever",
+     "booking",
+     "removal",
+     "discour"
+    ]
+   },
+   "shrink": {
+    "rank": 23722,
+    "top": [
+     "pas",
+     "cont",
+     "with",
+     "and",
+     "the"
+    ]
+   },
+   "love": {
+    "rank": 23780,
+    "top": [
+     "applic",
+     "formats",
+     "replic",
+     "gran",
+     "bypass"
+    ]
+   },
+   "hate": {
+    "rank": 23782,
+    "top": [
+     "the",
+     "spec",
+     "block",
+     "int",
+     "method"
+    ]
+   },
+   "happy": {
+    "rank": 23770,
+    "top": [
+     "variable",
+     "position",
+     "tempor",
+     "ration",
+     "analytical"
+    ]
+   },
+   "sad": {
+    "rank": 23778,
+    "top": [
+     "channel",
+     "heat",
+     "machine",
+     "breakthrough",
+     "exchange"
+    ]
+   },
+   "joy": {
+    "rank": 23768,
+    "top": [
+     "the",
+     "inte",
+     "target",
+     "and",
+     "that"
+    ]
+   },
+   "sorrow": {
+    "rank": 23747,
+    "top": [
+     "the",
+     "and",
+     "for",
+     "with",
+     "end"
+    ]
+   },
+   "laugh": {
+    "rank": 23611,
+    "top": [
+     "the",
+     "and",
+     "for",
+     "data",
+     "with"
+    ]
+   },
+   "cry": {
+    "rank": 23748,
+    "top": [
+     "unn",
+     "overst",
+     "unsigned",
+     "offset",
+     "meta"
+    ]
+   },
+   "hope": {
+    "rank": 23775,
+    "top": [
+     "pred",
+     "necess",
+     "oblig",
+     "det",
+     "items"
+    ]
+   },
+   "despair": {
+    "rank": 23738,
+    "top": [
+     "the",
+     "and",
+     "for",
+     "not",
+     "non"
+    ]
+   },
+   "kind": {
+    "rank": 22712,
+    "top": [
+     "tersebut",
+     "conced",
+     "boasts",
+     "elles",
+     "utilizando"
+    ]
+   },
+   "cruel": {
+    "rank": 2821,
+    "top": [
+     "the",
+     "and",
+     "for",
+     "with",
+     "top"
+    ]
+   },
+   "heavy": {
+    "rank": 23773,
+    "top": [
+     "address",
+     "filib",
+     "belie",
+     "finder",
+     "aos"
+    ]
+   },
+   "light": {
+    "rank": 23776,
+    "top": [
+     "dumpsters",
+     "codec",
+     "brag",
+     "enthus",
+     "incarcer"
+    ]
+   },
+   "hard": {
+    "rank": 23782,
+    "top": [
+     "jeste",
+     "treff",
+     "debacle",
+     "semaphore",
+     "skype"
+    ]
+   },
+   "soft": {
+    "rank": 23783,
+    "top": [
+     "adventurers",
+     "lettre",
+     "lugares",
+     "endemic",
+     "persecuted"
+    ]
+   },
+   "smooth": {
+    "rank": 23780,
+    "top": [
+     "whore",
+     "defiance",
+     "alte",
+     "dan",
+     "conflic"
+    ]
+   },
+   "rough": {
+    "rank": 23781,
+    "top": [
+     "exception",
+     "certificate",
+     "train",
+     "env",
+     "mobil"
+    ]
+   },
+   "sharp": {
+    "rank": 23778,
+    "top": [
+     "ted",
+     "ung",
+     "dict",
+     "avenue",
+     "assist"
+    ]
+   },
+   "blunt": {
+    "rank": 23782,
+    "top": [
+     "the",
+     "for",
+     "data",
+     "and",
+     "order"
+    ]
+   },
+   "solid": {
+    "rank": 23784,
+    "top": [
+     "overrun",
+     "wygl",
+     "despair",
+     "concessions",
+     "renown"
+    ]
+   },
+   "liquid": {
+    "rank": 23781,
+    "top": [
+     "wifi",
+     "schema",
+     "worden",
+     "obscured",
+     "map"
+    ]
+   },
+   "clean": {
+    "rank": 23777,
+    "top": [
+     "beb",
+     "sais",
+     "pendant",
+     "axiom",
+     "osob"
+    ]
+   },
+   "dirty": {
+    "rank": 23786,
+    "top": [
+     "and",
+     "for",
+     "the",
+     "res",
+     "can"
+    ]
+   },
+   "strong": {
+    "rank": 23783,
+    "top": [
+     "debacle",
+     "complains",
+     "makeover",
+     "misdemean",
+     "dudes"
+    ]
+   },
+   "weak": {
+    "rank": 23781,
+    "top": [
+     "indiv",
+     "frenzy",
+     "alphabetical",
+     "sang",
+     "ejercicio"
+    ]
+   },
+   "rich": {
+    "rank": 23772,
+    "top": [
+     "exponent",
+     "perimeter",
+     "delete",
+     "conseguir",
+     "coli"
+    ]
+   },
+   "poor": {
+    "rank": 23767,
+    "top": [
+     "infinit",
+     "ing",
+     "bac",
+     "kernels",
+     "milestone"
+    ]
+   },
+   "alive": {
+    "rank": 23776,
+    "top": [
+     "problem",
+     "form",
+     "pro",
+     "sub",
+     "major"
+    ]
+   },
+   "dead": {
+    "rank": 23775,
+    "top": [
+     "magma",
+     "lub",
+     "lyrics",
+     "ont",
+     "ost"
+    ]
+   },
+   "healthy": {
+    "rank": 23767,
+    "top": [
+     "exp",
+     "end",
+     "link",
+     "text",
+     "display"
+    ]
+   },
+   "sick": {
+    "rank": 23768,
+    "top": [
+     "transform",
+     "kernel",
+     "procedure",
+     "ini",
+     "atom"
+    ]
+   },
+   "free": {
+    "rank": 22913,
+    "top": [
+     "militants",
+     "debacle",
+     "perpetrated",
+     "matchups",
+     "incompetence"
+    ]
+   },
+   "captive": {
+    "rank": 3379,
+    "top": [
+     "the",
+     "and",
+     "for",
+     "with",
+     "set"
+    ]
+   },
+   "safe": {
+    "rank": 23776,
+    "top": [
+     "olig",
+     "hostility",
+     "denom",
+     "dispar",
+     "enthusiasm"
+    ]
+   },
+   "dangerous": {
+    "rank": 23756,
+    "top": [
+     "optim",
+     "opt",
+     "mat",
+     "and",
+     "for"
+    ]
+   },
+   "guilty": {
+    "rank": 23781,
+    "top": [
+     "the",
+     "and",
+     "all",
+     "can",
+     "option"
+    ]
+   },
+   "innocent": {
+    "rank": 23782,
+    "top": [
+     "and",
+     "the",
+     "for",
+     "with",
+     "sub"
+    ]
+   },
+   "public": {
+    "rank": 23785,
+    "top": [
+     "sexdate",
+     "sexkontakte",
+     "sextreffen",
+     "wannonce",
+     "thaimassage"
+    ]
+   },
+   "private": {
+    "rank": 23785,
+    "top": [
+     "incons",
+     "egreg",
+     "chants",
+     "uttered",
+     "bigot"
+    ]
+   },
+   "open": {
+    "rank": 23783,
+    "top": [
+     "thaimassage",
+     "sexdate",
+     "wannonce",
+     "sextreffen",
+     "davidjl"
+    ]
+   },
+   "closed": {
+    "rank": 23783,
+    "top": [
+     "alleviate",
+     "relieve",
+     "invade",
+     "morality",
+     "horr"
+    ]
+   },
+   "empty": {
+    "rank": 23567,
+    "top": [
+     "delic",
+     "franca",
+     "ferv",
+     "matures",
+     "divul"
+    ]
+   },
+   "full": {
+    "rank": 23673,
+    "top": [
+     "davidjl",
+     "sexkontakte",
+     "swingerclub",
+     "sextreffen",
+     "wannonce"
+    ]
+   },
+   "awake": {
+    "rank": 23780,
+    "top": [
+     "the",
+     "and",
+     "for",
+     "with",
+     "com"
+    ]
+   },
+   "asleep": {
+    "rank": 23783,
+    "top": [
+     "the",
+     "and",
+     "for",
+     "pre",
+     "pro"
+    ]
+   },
+   "active": {
+    "rank": 23783,
+    "top": [
+     "devast",
+     "horrend",
+     "misog",
+     "nerd",
+     "horrifying"
+    ]
+   },
+   "passive": {
+    "rank": 23786,
+    "top": [
+     "fel",
+     "cos",
+     "task",
+     "tout",
+     "across"
+    ]
+   },
+   "visible": {
+    "rank": 23786,
+    "top": [
+     "bern",
+     "ked",
+     "fert",
+     "surv",
+     "sweet"
+    ]
+   },
+   "invisible": {
+    "rank": 23786,
+    "top": [
+     "for",
+     "given",
+     "with",
+     "the",
+     "prob"
+    ]
+   },
+   "present": {
+    "rank": 23777,
+    "top": [
+     "airst",
+     "weiber",
+     "funktion",
+     "ilma",
+     "bezpo"
+    ]
+   },
+   "absent": {
+    "rank": 23767,
+    "top": [
+     "hub",
+     "version",
+     "movement",
+     "param",
+     "form"
+    ]
+   },
+   "broken": {
+    "rank": 23682,
+    "top": [
+     "chose",
+     "stir",
+     "article",
+     "credits",
+     "studio"
+    ]
+   },
+   "intact": {
+    "rank": 23713,
+    "top": [
+     "stop",
+     "catch",
+     "best",
+     "for",
+     "public"
+    ]
+   },
+   "true": {
+    "rank": 23788,
+    "top": [
+     "angrily",
+     "altercation",
+     "chall",
+     "tatto",
+     "ragazze"
+    ]
+   },
+   "false": {
+    "rank": 23788,
+    "top": [
+     "klub",
+     "hubby",
+     "nues",
+     "bargaining",
+     "staffer"
+    ]
+   },
+   "truth": {
+    "rank": 22533,
+    "top": [
+     "ach",
+     "che",
+     "destac",
+     "show",
+     "api"
+    ]
+   },
+   "lie": {
+    "rank": 23243,
+    "top": [
+     "platform",
+     "auth",
+     "instrument",
+     "bottom",
+     "fixture"
+    ]
+   },
+   "right": {
+    "rank": 23781,
+    "top": [
+     "pornofil",
+     "davidjl",
+     "titten",
+     "bakeka",
+     "swingerclub"
+    ]
+   },
+   "wrong": {
+    "rank": 23772,
+    "top": [
+     "inclusive",
+     "pers",
+     "lean",
+     "gracefully",
+     "apprec"
+    ]
+   },
+   "real": {
+    "rank": 23754,
+    "top": [
+     "derp",
+     "swingerclub",
+     "incarcer",
+     "eskorte",
+     "sexdate"
+    ]
+   },
+   "fake": {
+    "rank": 23552,
+    "top": [
+     "and",
+     "that",
+     "principle",
+     "provided",
+     "within"
+    ]
+   },
+   "honest": {
+    "rank": 23785,
+    "top": [
+     "file",
+     "charge",
+     "background",
+     "and",
+     "for"
+    ]
+   },
+   "dishonest": {
+    "rank": 23785,
+    "top": [
+     "the",
+     "and",
+     "for",
+     "all",
+     "with"
+    ]
+   },
+   "good": {
+    "rank": 23781,
+    "top": [
+     "celebrates",
+     "onslaught",
+     "devast",
+     "revolver",
+     "festivities"
+    ]
+   },
+   "bad": {
+    "rank": 23788,
+    "top": [
+     "pregn",
+     "neatly",
+     "grop",
+     "interpre",
+     "elective"
+    ]
+   },
+   "possible": {
+    "rank": 23776,
+    "top": [
+     "enjoys",
+     "chatt",
+     "enjoy",
+     "sangat",
+     "hadn"
+    ]
+   },
+   "impossible": {
+    "rank": 23775,
+    "top": [
+     "tip",
+     "main",
+     "frag",
+     "sed",
+     "form"
+    ]
+   },
+   "north": {
+    "rank": 23788,
+    "top": [
+     "der",
+     "das",
+     "prompt",
+     "imp",
+     "rec"
+    ]
+   },
+   "south": {
+    "rank": 23788,
+    "top": [
+     "imp",
+     "check",
+     "for",
+     "thread",
+     "have"
+    ]
+   },
+   "east": {
+    "rank": 23788,
+    "top": [
+     "val",
+     "model",
+     "reduced",
+     "version",
+     "pre"
+    ]
+   },
+   "west": {
+    "rank": 23788,
+    "top": [
+     "num",
+     "for",
+     "does",
+     "function",
+     "attribute"
+    ]
+   },
+   "above": {
+    "rank": 23788,
+    "top": [
+     "duk",
+     "endors",
+     "cosplay",
+     "favorites",
+     "tweeting"
+    ]
+   },
+   "below": {
+    "rank": 23787,
+    "top": [
+     "marches",
+     "conna",
+     "rico",
+     "threesome",
+     "skins"
+    ]
+   },
+   "inside": {
+    "rank": 23787,
+    "top": [
+     "prowess",
+     "deem",
+     "vigilant",
+     "nilai",
+     "restaur"
+    ]
+   },
+   "outside": {
+    "rank": 23788,
+    "top": [
+     "detal",
+     "meng",
+     "dungeons",
+     "ejec",
+     "dob"
+    ]
+   },
+   "near": {
+    "rank": 23774,
+    "top": [
+     "embroid",
+     "boyc",
+     "emojis",
+     "imagem",
+     "ctype"
+    ]
+   },
+   "far": {
+    "rank": 23778,
+    "top": [
+     "titulo",
+     "pedest",
+     "homic",
+     "traj",
+     "isset"
+    ]
+   },
+   "front": {
+    "rank": 23775,
+    "top": [
+     "acquainted",
+     "salari",
+     "outcry",
+     "lobbyists",
+     "efter"
+    ]
+   },
+   "back": {
+    "rank": 23775,
+    "top": [
+     "davidjl",
+     "bakeka",
+     "wannonce",
+     "sexdate",
+     "sexkontakte"
+    ]
+   },
+   "inner": {
+    "rank": 23788,
+    "top": [
+     "comunic",
+     "strftime",
+     "cif",
+     "stalking",
+     "dhe"
+    ]
+   },
+   "outer": {
+    "rank": 23788,
+    "top": [
+     "sed",
+     "famil",
+     "dall",
+     "riv",
+     "degli"
+    ]
+   },
+   "give": {
+    "rank": 23764,
+    "top": [
+     "cohort",
+     "combating",
+     "tard",
+     "dragon",
+     "aust"
+    ]
+   },
+   "take": {
+    "rank": 23772,
+    "top": [
+     "sexkontakte",
+     "davidjl",
+     "sexdate",
+     "sextreffen",
+     "lesbisk"
+    ]
+   },
+   "buy": {
+    "rank": 23775,
+    "top": [
+     "arch",
+     "precip",
+     "trop",
+     "pedestal",
+     "gre"
+    ]
+   },
+   "sell": {
+    "rank": 23779,
+    "top": [
+     "the",
+     "and",
+     "that",
+     "int",
+     "conf"
+    ]
+   },
+   "win": {
+    "rank": 23764,
+    "top": [
+     "mktime",
+     "eskorte",
+     "bracelets",
+     "aload",
+     "porrf"
+    ]
+   },
+   "lose": {
+    "rank": 23764,
+    "top": [
+     "script",
+     "author",
+     "product",
+     "generated",
+     "optional"
+    ]
+   },
+   "accept": {
+    "rank": 23781,
+    "top": [
+     "strategic",
+     "dome",
+     "burst",
+     "finely",
+     "curated"
+    ]
+   },
+   "reject": {
+    "rank": 23776,
+    "top": [
+     "the",
+     "and",
+     "for",
+     "int",
+     "pert"
+    ]
+   },
+   "build": {
+    "rank": 23555,
+    "top": [
+     "eskorte",
+     "prostituerte",
+     "datingside",
+     "sextreffen",
+     "thaimassage"
+    ]
+   },
+   "destroy": {
+    "rank": 19359,
+    "top": [
+     "the",
+     "and",
+     "with",
+     "for",
+     "piece"
+    ]
+   },
+   "remember": {
+    "rank": 23770,
+    "top": [
+     "climate",
+     "norm",
+     "inst",
+     "dose",
+     "core"
+    ]
+   },
+   "forget": {
+    "rank": 23782,
+    "top": [
+     "sol",
+     "engineering",
+     "edges",
+     "integrity",
+     "prospect"
+    ]
+   },
+   "send": {
+    "rank": 23778,
+    "top": [
+     "rall",
+     "tjejer",
+     "kutje",
+     "amsterdam",
+     "believer"
+    ]
+   },
+   "receive": {
+    "rank": 23756,
+    "top": [
+     "sym",
+     "substit",
+     "tools",
+     "apex",
+     "planet"
+    ]
+   },
+   "peace": {
+    "rank": 23717,
+    "top": [
+     "get",
+     "sub",
+     "attr",
+     "allowed",
+     "for"
+    ]
+   },
+   "war": {
+    "rank": 23759,
+    "top": [
+     "prostitu",
+     "encoder",
+     "eens",
+     "fetched",
+     "joystick"
+    ]
+   },
+   "friend": {
+    "rank": 23748,
+    "top": [
+     "compens",
+     "processors",
+     "consumers",
+     "deb",
+     "detectors"
+    ]
+   },
+   "enemy": {
+    "rank": 23743,
+    "top": [
+     "for",
+     "and",
+     "get",
+     "data",
+     "set"
+    ]
+   },
+   "order": {
+    "rank": 23692,
+    "top": [
+     "davidjl",
+     "sexdate",
+     "wannonce",
+     "vivastreet",
+     "sexkontakte"
+    ]
+   },
+   "chaos": {
+    "rank": 19646,
+    "top": [
+     "with",
+     "and",
+     "for",
+     "are",
+     "profile"
+    ]
+   },
+   "success": {
+    "rank": 23772,
+    "top": [
+     "distra",
+     "geben",
+     "emoji",
+     "hates",
+     "wors"
+    ]
+   },
+   "failure": {
+    "rank": 23781,
+    "top": [
+     "nat",
+     "arma",
+     "emoji",
+     "bloss",
+     "convent"
+    ]
+   },
+   "beautiful": {
+    "rank": 23761,
+    "top": [
+     "start",
+     "and",
+     "consider",
+     "gain",
+     "des"
+    ]
+   },
+   "ugly": {
+    "rank": 23776,
+    "top": [
+     "the",
+     "and",
+     "for",
+     "with",
+     "sub"
+    ]
+   },
+   "natural": {
+    "rank": 23782,
+    "top": [
+     "defiant",
+     "debacle",
+     "urgently",
+     "orgy",
+     "rval"
+    ]
+   },
+   "artificial": {
+    "rank": 23780,
+    "top": [
+     "trouver",
+     "specify",
+     "verr",
+     "gist",
+     "writ"
+    ]
+   },
+   "quiet": {
+    "rank": 23771,
+    "top": [
+     "improv",
+     "hurdles",
+     "analysis",
+     "tuples",
+     "exposes"
+    ]
+   },
+   "loud": {
+    "rank": 23759,
+    "top": [
+     "for",
+     "and",
+     "index",
+     "set",
+     "con"
+    ]
+   }
+  },
+  "mirror": {
+   "ancient": {
+    "rank": 10,
+    "top": [
+     "anc",
+     "new",
+     "medieval",
+     "ancestral",
+     "antiqu"
+    ]
+   },
+   "modern": {
+    "rank": 9,
+    "top": [
+     "moderne",
+     "contemporary",
+     "modem",
+     "moden",
+     "nowadays"
+    ]
+   },
+   "warm": {
+    "rank": 10,
+    "top": [
+     "warmth",
+     "warmer",
+     "warming",
+     "warmed",
+     "warmly"
+    ]
+   },
+   "cool": {
+    "rank": 8,
+    "top": [
+     "cooler",
+     "cooling",
+     "coolest",
+     "cooled",
+     "coolant"
+    ]
+   },
+   "winter": {
+    "rank": 1,
+    "top": [
+     "summer",
+     "winters",
+     "autumn",
+     "spring",
+     "summers"
+    ]
+   },
+   "summer": {
+    "rank": 2,
+    "top": [
+     "summers",
+     "winter",
+     "autumn",
+     "summ",
+     "spring"
+    ]
+   },
+   "sunny": {
+    "rank": 5,
+    "top": [
+     "sunshine",
+     "sunlight",
+     "sun",
+     "windy",
+     "cloudy"
+    ]
+   },
+   "cloudy": {
+    "rank": 4,
+    "top": [
+     "clouds",
+     "cloud",
+     "murky",
+     "sunny",
+     "windy"
+    ]
+   },
+   "past": {
+    "rank": 7,
+    "top": [
+     "paste",
+     "pasado",
+     "previous",
+     "pasture",
+     "beyond"
+    ]
+   },
+   "future": {
+    "rank": 13,
+    "top": [
+     "futuro",
+     "fut",
+     "futures",
+     "futuristic",
+     "upcoming"
+    ]
+   },
+   "morning": {
+    "rank": 3,
+    "top": [
+     "mornings",
+     "afternoon",
+     "evening",
+     "daytime",
+     "day"
+    ]
+   },
+   "evening": {
+    "rank": 2,
+    "top": [
+     "afternoon",
+     "morning",
+     "day",
+     "evenings",
+     "daytime"
+    ]
+   },
+   "large": {
+    "rank": 5,
+    "top": [
+     "larger",
+     "huge",
+     "largest",
+     "larg",
+     "small"
+    ]
+   },
+   "small": {
+    "rank": 8,
+    "top": [
+     "pequ",
+     "peque",
+     "tiny",
+     "smaller",
+     "kleine"
+    ]
+   },
+   "tall": {
+    "rank": 83,
+    "top": [
+     "taller",
+     "tallest",
+     "height",
+     "towering",
+     "heights"
+    ]
+   },
+   "short": {
+    "rank": 56,
+    "top": [
+     "shorter",
+     "shorts",
+     "shortest",
+     "shortened",
+     "shorten"
+    ]
+   },
+   "thick": {
+    "rank": 3,
+    "top": [
+     "thicker",
+     "thickness",
+     "thin",
+     "thinner",
+     "dense"
+    ]
+   },
+   "thin": {
+    "rank": 2,
+    "top": [
+     "thinner",
+     "thick",
+     "thinly",
+     "thickness",
+     "slender"
+    ]
+   },
+   "wide": {
+    "rank": 8,
+    "top": [
+     "wider",
+     "widest",
+     "broad",
+     "widened",
+     "widen"
+    ]
+   },
+   "narrow": {
+    "rank": 6,
+    "top": [
+     "narrower",
+     "narrowing",
+     "narrowed",
+     "narrowly",
+     "nar"
+    ]
+   },
+   "deep": {
+    "rank": 7,
+    "top": [
+     "deeper",
+     "deeply",
+     "deepest",
+     "deepen",
+     "depth"
+    ]
+   },
+   "shallow": {
+    "rank": 2,
+    "top": [
+     "superficial",
+     "deep",
+     "deeper",
+     "deepest",
+     "shall"
+    ]
+   },
+   "high": {
+    "rank": 1,
+    "top": [
+     "low",
+     "higher",
+     "alta",
+     "highest",
+     "haute"
+    ]
+   },
+   "low": {
+    "rank": 2,
+    "top": [
+     "lowest",
+     "high",
+     "lows",
+     "lower",
+     "baja"
+    ]
+   },
+   "push": {
+    "rank": 4,
+    "top": [
+     "pushes",
+     "pushing",
+     "pushed",
+     "pull",
+     "shoved"
+    ]
+   },
+   "pull": {
+    "rank": 4,
+    "top": [
+     "pulls",
+     "pulling",
+     "pulled",
+     "push",
+     "pul"
+    ]
+   },
+   "rise": {
+    "rank": 34,
+    "top": [
+     "rises",
+     "rising",
+     "risen",
+     "rose",
+     "raise"
+    ]
+   },
+   "fall": {
+    "rank": 16,
+    "top": [
+     "falls",
+     "falling",
+     "fell",
+     "fallen",
+     "fallback"
+    ]
+   },
+   "enter": {
+    "rank": 20,
+    "top": [
+     "enters",
+     "entering",
+     "entered",
+     "entrance",
+     "entrar"
+    ]
+   },
+   "exit": {
+    "rank": 20,
+    "top": [
+     "exits",
+     "exiting",
+     "exited",
+     "quit",
+     "entrance"
+    ]
+   },
+   "start": {
+    "rank": 23,
+    "top": [
+     "starts",
+     "started",
+     "starting",
+     "begin",
+     "inicio"
+    ]
+   },
+   "stop": {
+    "rank": 14,
+    "top": [
+     "stops",
+     "stopped",
+     "stopping",
+     "stopwords",
+     "halt"
+    ]
+   },
+   "come": {
+    "rank": 293,
+    "top": [
+     "comes",
+     "came",
+     "coming",
+     "kommen",
+     "become"
+    ]
+   },
+   "leave": {
+    "rank": 329,
+    "top": [
+     "leaves",
+     "leaving",
+     "lasc",
+     "deix",
+     "dejar"
+    ]
+   },
+   "arrive": {
+    "rank": 40,
+    "top": [
+     "arrives",
+     "arrived",
+     "arriving",
+     "arrival",
+     "arriv"
+    ]
+   },
+   "depart": {
+    "rank": 33,
+    "top": [
+     "departure",
+     "departing",
+     "departed",
+     "departamento",
+     "department"
+    ]
+   },
+   "increase": {
+    "rank": 2,
+    "top": [
+     "increases",
+     "decrease",
+     "increased",
+     "aument",
+     "aumento"
+    ]
+   },
+   "decrease": {
+    "rank": 3,
+    "top": [
+     "decreases",
+     "decreased",
+     "increase",
+     "decreasing",
+     "decrement"
+    ]
+   },
+   "expand": {
+    "rank": 55,
+    "top": [
+     "expands",
+     "expanding",
+     "expansion",
+     "expanded",
+     "expansions"
+    ]
+   },
+   "shrink": {
+    "rank": 73,
+    "top": [
+     "shrinking",
+     "shr",
+     "resize",
+     "contraction",
+     "shrimp"
+    ]
+   },
+   "love": {
+    "rank": 9,
+    "top": [
+     "loves",
+     "loving",
+     "loved",
+     "amor",
+     "lover"
+    ]
+   },
+   "hate": {
+    "rank": 7,
+    "top": [
+     "hates",
+     "hatred",
+     "hated",
+     "dislike",
+     "hateful"
+    ]
+   },
+   "happy": {
+    "rank": 16,
+    "top": [
+     "happiness",
+     "happier",
+     "unhappy",
+     "happily",
+     "feliz"
+    ]
+   },
+   "sad": {
+    "rank": 11,
+    "top": [
+     "sadness",
+     "saddened",
+     "tragic",
+     "sorrow",
+     "sadly"
+    ]
+   },
+   "joy": {
+    "rank": 20,
+    "top": [
+     "joyful",
+     "joys",
+     "pleasure",
+     "enjoyment",
+     "delight"
+    ]
+   },
+   "sorrow": {
+    "rank": 26,
+    "top": [
+     "sadness",
+     "grief",
+     "mourn",
+     "mourning",
+     "anguish"
+    ]
+   },
+   "laugh": {
+    "rank": 150,
+    "top": [
+     "laughed",
+     "laughs",
+     "laughing",
+     "laughter",
+     "chuckled"
+    ]
+   },
+   "cry": {
+    "rank": 34,
+    "top": [
+     "cries",
+     "cried",
+     "crying",
+     "cri",
+     "scream"
+    ]
+   },
+   "hope": {
+    "rank": 14,
+    "top": [
+     "hopes",
+     "hoped",
+     "hoping",
+     "hopeful",
+     "hopefully"
+    ]
+   },
+   "despair": {
+    "rank": 31,
+    "top": [
+     "desperation",
+     "sorrow",
+     "anguish",
+     "dismay",
+     "desperate"
+    ]
+   },
+   "kind": {
+    "rank": 796,
+    "top": [
+     "kinds",
+     "kinda",
+     "sort",
+     "sorts",
+     "type"
+    ]
+   },
+   "cruel": {
+    "rank": 19630,
+    "top": [
+     "cruelty",
+     "brutal",
+     "merciless",
+     "ruthless",
+     "harsh"
+    ]
+   },
+   "heavy": {
+    "rank": 16,
+    "top": [
+     "heavier",
+     "heavily",
+     "heav",
+     "heavyweight",
+     "hefty"
+    ]
+   },
+   "light": {
+    "rank": 13,
+    "top": [
+     "lighter",
+     "lights",
+     "luz",
+     "lighting",
+     "lightweight"
+    ]
+   },
+   "hard": {
+    "rank": 7,
+    "top": [
+     "harder",
+     "hardness",
+     "hardest",
+     "hardened",
+     "tough"
+    ]
+   },
+   "soft": {
+    "rank": 6,
+    "top": [
+     "softer",
+     "soften",
+     "softened",
+     "softly",
+     "softmax"
+    ]
+   },
+   "smooth": {
+    "rank": 9,
+    "top": [
+     "smoother",
+     "smoothly",
+     "smoothed",
+     "smoothing",
+     "seamless"
+    ]
+   },
+   "rough": {
+    "rank": 8,
+    "top": [
+     "crude",
+     "coarse",
+     "roughly",
+     "rugged",
+     "rude"
+    ]
+   },
+   "sharp": {
+    "rank": 11,
+    "top": [
+     "sharper",
+     "sharply",
+     "sharpen",
+     "shar",
+     "razor"
+    ]
+   },
+   "blunt": {
+    "rank": 5,
+    "top": [
+     "dull",
+     "brutally",
+     "blatantly",
+     "blatant",
+     "sharp"
+    ]
+   },
+   "solid": {
+    "rank": 5,
+    "top": [
+     "solids",
+     "solidity",
+     "solidarity",
+     "sturdy",
+     "liquid"
+    ]
+   },
+   "liquid": {
+    "rank": 8,
+    "top": [
+     "liquids",
+     "liqu",
+     "liquidity",
+     "lique",
+     "fluid"
+    ]
+   },
+   "clean": {
+    "rank": 12,
+    "top": [
+     "cleaned",
+     "cleaner",
+     "cleaning",
+     "cleans",
+     "cleanliness"
+    ]
+   },
+   "dirty": {
+    "rank": 3,
+    "top": [
+     "filthy",
+     "dirt",
+     "clean",
+     "muddy",
+     "dusty"
+    ]
+   },
+   "strong": {
+    "rank": 6,
+    "top": [
+     "stronger",
+     "strongest",
+     "strongly",
+     "forte",
+     "strength"
+    ]
+   },
+   "weak": {
+    "rank": 8,
+    "top": [
+     "weaker",
+     "weakness",
+     "weakened",
+     "weaken",
+     "weakening"
+    ]
+   },
+   "rich": {
+    "rank": 18,
+    "top": [
+     "richer",
+     "richness",
+     "richest",
+     "enriched",
+     "wealthy"
+    ]
+   },
+   "poor": {
+    "rank": 21,
+    "top": [
+     "poorer",
+     "poorest",
+     "poorly",
+     "impoverished",
+     "pau"
+    ]
+   },
+   "alive": {
+    "rank": 13,
+    "top": [
+     "living",
+     "vivo",
+     "live",
+     "viv",
+     "vive"
+    ]
+   },
+   "dead": {
+    "rank": 14,
+    "top": [
+     "deceased",
+     "deadlock",
+     "died",
+     "corpse",
+     "corpses"
+    ]
+   },
+   "healthy": {
+    "rank": 17,
+    "top": [
+     "healthier",
+     "unhealthy",
+     "health",
+     "wholesome",
+     "salud"
+    ]
+   },
+   "sick": {
+    "rank": 10,
+    "top": [
+     "sickness",
+     "illness",
+     "illnesses",
+     "nause",
+     "enfermed"
+    ]
+   },
+   "free": {
+    "rank": 735,
+    "top": [
+     "frees",
+     "freed",
+     "freely",
+     "libre",
+     "freeing"
+    ]
+   },
+   "captive": {
+    "rank": 19192,
+    "top": [
+     "captivity",
+     "capt",
+     "captured",
+     "prisoner",
+     "captures"
+    ]
+   },
+   "safe": {
+    "rank": 13,
+    "top": [
+     "safer",
+     "safely",
+     "unsafe",
+     "safest",
+     "safety"
+    ]
+   },
+   "dangerous": {
+    "rank": 32,
+    "top": [
+     "hazardous",
+     "dangers",
+     "danger",
+     "dangerously",
+     "risky"
+    ]
+   },
+   "guilty": {
+    "rank": 8,
+    "top": [
+     "guilt",
+     "culp",
+     "accused",
+     "convicted",
+     "culprit"
+    ]
+   },
+   "innocent": {
+    "rank": 7,
+    "top": [
+     "innoc",
+     "innocence",
+     "harmless",
+     "unsus",
+     "benign"
+    ]
+   },
+   "public": {
+    "rank": 4,
+    "top": [
+     "pubb",
+     "publicly",
+     "pub",
+     "private",
+     "publi"
+    ]
+   },
+   "private": {
+    "rank": 4,
+    "top": [
+     "privately",
+     "privat",
+     "priv",
+     "public",
+     "privacy"
+    ]
+   },
+   "open": {
+    "rank": 6,
+    "top": [
+     "opens",
+     "openness",
+     "opened",
+     "opening",
+     "abrir"
+    ]
+   },
+   "closed": {
+    "rank": 6,
+    "top": [
+     "closes",
+     "closing",
+     "closure",
+     "closures",
+     "cerr"
+    ]
+   },
+   "empty": {
+    "rank": 206,
+    "top": [
+     "empt",
+     "emptied",
+     "vacant",
+     "blank",
+     "hollow"
+    ]
+   },
+   "full": {
+    "rank": 113,
+    "top": [
+     "fuller",
+     "voll",
+     "fully",
+     "fullest",
+     "fullscreen"
+    ]
+   },
+   "awake": {
+    "rank": 9,
+    "top": [
+     "awaken",
+     "awakening",
+     "wake",
+     "awakened",
+     "waking"
+    ]
+   },
+   "asleep": {
+    "rank": 6,
+    "top": [
+     "sleeping",
+     "sleeps",
+     "sleep",
+     "slept",
+     "sleepy"
+    ]
+   },
+   "active": {
+    "rank": 6,
+    "top": [
+     "actively",
+     "inactive",
+     "aktiv",
+     "activ",
+     "akt"
+    ]
+   },
+   "passive": {
+    "rank": 3,
+    "top": [
+     "pass",
+     "pas",
+     "active",
+     "passes",
+     "inactive"
+    ]
+   },
+   "visible": {
+    "rank": 3,
+    "top": [
+     "visibility",
+     "visibly",
+     "invisible",
+     "noticeable",
+     "observable"
+    ]
+   },
+   "invisible": {
+    "rank": 3,
+    "top": [
+     "invis",
+     "unseen",
+     "visible",
+     "hidden",
+     "concealed"
+    ]
+   },
+   "present": {
+    "rank": 12,
+    "top": [
+     "presente",
+     "presents",
+     "presenta",
+     "presenting",
+     "presented"
+    ]
+   },
+   "absent": {
+    "rank": 17,
+    "top": [
+     "absence",
+     "abs",
+     "absentee",
+     "missing",
+     "nonexistent"
+    ]
+   },
+   "broken": {
+    "rank": 105,
+    "top": [
+     "broke",
+     "breaking",
+     "breaks",
+     "break",
+     "shattered"
+    ]
+   },
+   "intact": {
+    "rank": 66,
+    "top": [
+     "integrity",
+     "untouched",
+     "unchanged",
+     "preserved",
+     "pristine"
+    ]
+   },
+   "true": {
+    "rank": 1,
+    "top": [
+     "false",
+     "verdade",
+     "vrai",
+     "truly",
+     "genuine"
+    ]
+   },
+   "false": {
+    "rank": 1,
+    "top": [
+     "true",
+     "falsehood",
+     "untrue",
+     "fals",
+     "falsely"
+    ]
+   },
+   "truth": {
+    "rank": 1044,
+    "top": [
+     "truths",
+     "truthful",
+     "verdad",
+     "verdade",
+     "honesty"
+    ]
+   },
+   "lie": {
+    "rank": 485,
+    "top": [
+     "lies",
+     "lying",
+     "lied",
+     "liegt",
+     "lay"
+    ]
+   },
+   "right": {
+    "rank": 8,
+    "top": [
+     "rights",
+     "derecho",
+     "droit",
+     "left",
+     "praw"
+    ]
+   },
+   "wrong": {
+    "rank": 15,
+    "top": [
+     "incorrect",
+     "wrongly",
+     "incorrectly",
+     "erroneous",
+     "correct"
+    ]
+   },
+   "real": {
+    "rank": 35,
+    "top": [
+     "realtime",
+     "realistic",
+     "realism",
+     "realpath",
+     "actual"
+    ]
+   },
+   "fake": {
+    "rank": 193,
+    "top": [
+     "pseudo",
+     "pseud",
+     "faux",
+     "counterfeit",
+     "bogus"
+    ]
+   },
+   "honest": {
+    "rank": 4,
+    "top": [
+     "honesty",
+     "honestly",
+     "truthful",
+     "dishonest",
+     "sincere"
+    ]
+   },
+   "dishonest": {
+    "rank": 4,
+    "top": [
+     "deceit",
+     "honesty",
+     "fraudulent",
+     "honest",
+     "deception"
+    ]
+   },
+   "good": {
+    "rank": 9,
+    "top": [
+     "buena",
+     "gute",
+     "buen",
+     "bonne",
+     "excellent"
+    ]
+   },
+   "bad": {
+    "rank": 1,
+    "top": [
+     "good",
+     "badly",
+     "terrible",
+     "badge",
+     "badges"
+    ]
+   },
+   "possible": {
+    "rank": 13,
+    "top": [
+     "posible",
+     "possibile",
+     "possibly",
+     "conceivable",
+     "possibility"
+    ]
+   },
+   "impossible": {
+    "rank": 12,
+    "top": [
+     "imposs",
+     "improbable",
+     "unable",
+     "difficult",
+     "incapable"
+    ]
+   },
+   "north": {
+    "rank": 1,
+    "top": [
+     "south",
+     "northern",
+     "northwest",
+     "east",
+     "west"
+    ]
+   },
+   "south": {
+    "rank": 1,
+    "top": [
+     "north",
+     "southern",
+     "southeast",
+     "southwest",
+     "east"
+    ]
+   },
+   "east": {
+    "rank": 1,
+    "top": [
+     "west",
+     "eastern",
+     "north",
+     "south",
+     "southeast"
+    ]
+   },
+   "west": {
+    "rank": 1,
+    "top": [
+     "east",
+     "western",
+     "north",
+     "south",
+     "southwest"
+    ]
+   },
+   "above": {
+    "rank": 1,
+    "top": [
+     "below",
+     "oben",
+     "foregoing",
+     "afore",
+     "beneath"
+    ]
+   },
+   "below": {
+    "rank": 2,
+    "top": [
+     "abaixo",
+     "above",
+     "beneath",
+     "underneath",
+     "unten"
+    ]
+   },
+   "inside": {
+    "rank": 2,
+    "top": [
+     "dentro",
+     "outside",
+     "within",
+     "insider",
+     "indoors"
+    ]
+   },
+   "outside": {
+    "rank": 1,
+    "top": [
+     "inside",
+     "fuera",
+     "buiten",
+     "external",
+     "exterior"
+    ]
+   },
+   "near": {
+    "rank": 15,
+    "top": [
+     "nearing",
+     "nearby",
+     "nearer",
+     "nearly",
+     "nearest"
+    ]
+   },
+   "far": {
+    "rank": 11,
+    "top": [
+     "weit",
+     "farther",
+     "distant",
+     "loin",
+     "afar"
+    ]
+   },
+   "front": {
+    "rank": 14,
+    "top": [
+     "frontend",
+     "fronts",
+     "frontal",
+     "frontline",
+     "fron"
+    ]
+   },
+   "back": {
+    "rank": 15,
+    "top": [
+     "backs",
+     "backtrack",
+     "backing",
+     "backend",
+     "backward"
+    ]
+   },
+   "inner": {
+    "rank": 1,
+    "top": [
+     "outer",
+     "inward",
+     "internal",
+     "interior",
+     "inside"
+    ]
+   },
+   "outer": {
+    "rank": 1,
+    "top": [
+     "inner",
+     "outside",
+     "exterior",
+     "external",
+     "outward"
+    ]
+   },
+   "give": {
+    "rank": 25,
+    "top": [
+     "gives",
+     "giving",
+     "gave",
+     "geben",
+     "giver"
+    ]
+   },
+   "take": {
+    "rank": 17,
+    "top": [
+     "takes",
+     "taking",
+     "took",
+     "tak",
+     "taken"
+    ]
+   },
+   "buy": {
+    "rank": 14,
+    "top": [
+     "buying",
+     "buys",
+     "bought",
+     "buyer",
+     "purchase"
+    ]
+   },
+   "sell": {
+    "rank": 10,
+    "top": [
+     "sells",
+     "selling",
+     "sold",
+     "sale",
+     "seller"
+    ]
+   },
+   "win": {
+    "rank": 23,
+    "top": [
+     "wins",
+     "winning",
+     "victory",
+     "winner",
+     "winners"
+    ]
+   },
+   "lose": {
+    "rank": 26,
+    "top": [
+     "loses",
+     "losing",
+     "loss",
+     "lost",
+     "perder"
+    ]
+   },
+   "accept": {
+    "rank": 8,
+    "top": [
+     "accepts",
+     "accepting",
+     "acceptance",
+     "acept",
+     "accepted"
+    ]
+   },
+   "reject": {
+    "rank": 13,
+    "top": [
+     "rejects",
+     "rejecting",
+     "rejected",
+     "rejection",
+     "refuse"
+    ]
+   },
+   "build": {
+    "rank": 239,
+    "top": [
+     "builds",
+     "buildup",
+     "building",
+     "built",
+     "rebuild"
+    ]
+   },
+   "destroy": {
+    "rank": 3355,
+    "top": [
+     "destroying",
+     "destroys",
+     "destroyed",
+     "destruction",
+     "destroyer"
+    ]
+   },
+   "remember": {
+    "rank": 19,
+    "top": [
+     "remembers",
+     "remembering",
+     "remembered",
+     "recall",
+     "recalls"
+    ]
+   },
+   "forget": {
+    "rank": 7,
+    "top": [
+     "forgetting",
+     "forgot",
+     "forgotten",
+     "neglect",
+     "ignore"
+    ]
+   },
+   "send": {
+    "rank": 11,
+    "top": [
+     "sends",
+     "sending",
+     "sent",
+     "sender",
+     "enviar"
+    ]
+   },
+   "receive": {
+    "rank": 31,
+    "top": [
+     "receives",
+     "receiving",
+     "received",
+     "recibir",
+     "receber"
+    ]
+   },
+   "peace": {
+    "rank": 51,
+    "top": [
+     "peaceful",
+     "peacefully",
+     "tranqu",
+     "paz",
+     "tranquil"
+    ]
+   },
+   "war": {
+    "rank": 30,
+    "top": [
+     "wars",
+     "guerra",
+     "warp",
+     "wartime",
+     "warfare"
+    ]
+   },
+   "friend": {
+    "rank": 39,
+    "top": [
+     "friends",
+     "amigo",
+     "friendship",
+     "amigos",
+     "vriend"
+    ]
+   },
+   "enemy": {
+    "rank": 33,
+    "top": [
+     "enemies",
+     "adversary",
+     "opponent",
+     "foe",
+     "adversaries"
+    ]
+   },
+   "order": {
+    "rank": 94,
+    "top": [
+     "orders",
+     "ordering",
+     "orden",
+     "ordered",
+     "ord"
+    ]
+   },
+   "chaos": {
+    "rank": 4017,
+    "top": [
+     "chaotic",
+     "turmoil",
+     "cha",
+     "disorder",
+     "randomness"
+    ]
+   },
+   "success": {
+    "rank": 18,
+    "top": [
+     "successes",
+     "succes",
+     "succeed",
+     "sucess",
+     "sucesso"
+    ]
+   },
+   "failure": {
+    "rank": 7,
+    "top": [
+     "failures",
+     "fail",
+     "fails",
+     "failed",
+     "failing"
+    ]
+   },
+   "beautiful": {
+    "rank": 20,
+    "top": [
+     "gorgeous",
+     "beautifully",
+     "lovely",
+     "beauty",
+     "magnificent"
+    ]
+   },
+   "ugly": {
+    "rank": 7,
+    "top": [
+     "ugl",
+     "nasty",
+     "horrible",
+     "messy",
+     "disgusting"
+    ]
+   },
+   "natural": {
+    "rank": 8,
+    "top": [
+     "naturally",
+     "natur",
+     "nat",
+     "natuur",
+     "unnatural"
+    ]
+   },
+   "artificial": {
+    "rank": 8,
+    "top": [
+     "artificially",
+     "unnatural",
+     "synthetic",
+     "art",
+     "artistic"
+    ]
+   },
+   "quiet": {
+    "rank": 18,
+    "top": [
+     "quieter",
+     "quietly",
+     "silent",
+     "silence",
+     "calm"
+    ]
+   },
+   "loud": {
+    "rank": 30,
+    "top": [
+     "louder",
+     "loudly",
+     "noisy",
+     "noise",
+     "lou"
+    ]
+   }
+  },
+  "mean": {
+   "ancient": {
+    "rank": 25,
+    "top": [
+     "anc",
+     "old",
+     "antique",
+     "antiqu",
+     "medieval"
+    ]
+   },
+   "modern": {
+    "rank": 6,
+    "top": [
+     "moderne",
+     "contemporary",
+     "modem",
+     "moden",
+     "nowadays"
+    ]
+   },
+   "warm": {
+    "rank": 9,
+    "top": [
+     "warmth",
+     "warmer",
+     "warmed",
+     "warming",
+     "hot"
+    ]
+   },
+   "cool": {
+    "rank": 8,
+    "top": [
+     "cooler",
+     "cooling",
+     "coolest",
+     "cooled",
+     "coolant"
+    ]
+   },
+   "winter": {
+    "rank": 2,
+    "top": [
+     "winters",
+     "summer",
+     "autumn",
+     "spring",
+     "summers"
+    ]
+   },
+   "summer": {
+    "rank": 2,
+    "top": [
+     "summers",
+     "winter",
+     "autumn",
+     "summ",
+     "spring"
+    ]
+   },
+   "sunny": {
+    "rank": 5,
+    "top": [
+     "sunshine",
+     "sunlight",
+     "sun",
+     "windy",
+     "cloudy"
+    ]
+   },
+   "cloudy": {
+    "rank": 4,
+    "top": [
+     "clouds",
+     "cloud",
+     "murky",
+     "sunny",
+     "windy"
+    ]
+   },
+   "past": {
+    "rank": 10,
+    "top": [
+     "paste",
+     "previous",
+     "pasado",
+     "pasture",
+     "beyond"
+    ]
+   },
+   "future": {
+    "rank": 11,
+    "top": [
+     "futuro",
+     "fut",
+     "futures",
+     "futuristic",
+     "upcoming"
+    ]
+   },
+   "morning": {
+    "rank": 3,
+    "top": [
+     "mornings",
+     "afternoon",
+     "evening",
+     "night",
+     "daytime"
+    ]
+   },
+   "evening": {
+    "rank": 4,
+    "top": [
+     "evenings",
+     "afternoon",
+     "night",
+     "morning",
+     "nighttime"
+    ]
+   },
+   "large": {
+    "rank": 3,
+    "top": [
+     "larger",
+     "huge",
+     "small",
+     "largest",
+     "big"
+    ]
+   },
+   "small": {
+    "rank": 7,
+    "top": [
+     "pequ",
+     "tiny",
+     "peque",
+     "smaller",
+     "kleine"
+    ]
+   },
+   "tall": {
+    "rank": 50,
+    "top": [
+     "taller",
+     "tallest",
+     "height",
+     "heights",
+     "tally"
+    ]
+   },
+   "short": {
+    "rank": 53,
+    "top": [
+     "shorter",
+     "shorts",
+     "shortest",
+     "shortened",
+     "shorten"
+    ]
+   },
+   "thick": {
+    "rank": 3,
+    "top": [
+     "thicker",
+     "thickness",
+     "thin",
+     "thinner",
+     "dense"
+    ]
+   },
+   "thin": {
+    "rank": 2,
+    "top": [
+     "thinner",
+     "thick",
+     "thickness",
+     "thinly",
+     "skinny"
+    ]
+   },
+   "wide": {
+    "rank": 8,
+    "top": [
+     "wider",
+     "widest",
+     "broad",
+     "widened",
+     "widen"
+    ]
+   },
+   "narrow": {
+    "rank": 6,
+    "top": [
+     "narrower",
+     "narrowing",
+     "narrowed",
+     "narrowly",
+     "nar"
+    ]
+   },
+   "deep": {
+    "rank": 7,
+    "top": [
+     "deeper",
+     "deeply",
+     "deepest",
+     "deepen",
+     "depth"
+    ]
+   },
+   "shallow": {
+    "rank": 1,
+    "top": [
+     "deep",
+     "superficial",
+     "shall",
+     "deeper",
+     "deepest"
+    ]
+   },
+   "high": {
+    "rank": 1,
+    "top": [
+     "low",
+     "higher",
+     "alta",
+     "highest",
+     "haute"
+    ]
+   },
+   "low": {
+    "rank": 1,
+    "top": [
+     "high",
+     "lowest",
+     "lows",
+     "lower",
+     "baja"
+    ]
+   },
+   "push": {
+    "rank": 4,
+    "top": [
+     "pushes",
+     "pushing",
+     "pushed",
+     "pull",
+     "shoved"
+    ]
+   },
+   "pull": {
+    "rank": 4,
+    "top": [
+     "pulls",
+     "pulling",
+     "pulled",
+     "push",
+     "pul"
+    ]
+   },
+   "rise": {
+    "rank": 34,
+    "top": [
+     "rises",
+     "rising",
+     "risen",
+     "rose",
+     "raise"
+    ]
+   },
+   "fall": {
+    "rank": 16,
+    "top": [
+     "falls",
+     "falling",
+     "fell",
+     "fallen",
+     "fallback"
+    ]
+   },
+   "enter": {
+    "rank": 15,
+    "top": [
+     "enters",
+     "entering",
+     "entered",
+     "entrance",
+     "entrar"
+    ]
+   },
+   "exit": {
+    "rank": 19,
+    "top": [
+     "exits",
+     "exiting",
+     "exited",
+     "quit",
+     "entrance"
+    ]
+   },
+   "start": {
+    "rank": 21,
+    "top": [
+     "starts",
+     "started",
+     "starting",
+     "begin",
+     "inicio"
+    ]
+   },
+   "stop": {
+    "rank": 11,
+    "top": [
+     "stops",
+     "stopped",
+     "stopping",
+     "stopwords",
+     "halt"
+    ]
+   },
+   "come": {
+    "rank": 249,
+    "top": [
+     "comes",
+     "came",
+     "coming",
+     "kommen",
+     "become"
+    ]
+   },
+   "leave": {
+    "rank": 328,
+    "top": [
+     "leaves",
+     "leaving",
+     "lasc",
+     "deix",
+     "dejar"
+    ]
+   },
+   "arrive": {
+    "rank": 43,
+    "top": [
+     "arrives",
+     "arrived",
+     "arriving",
+     "arrival",
+     "arriv"
+    ]
+   },
+   "depart": {
+    "rank": 46,
+    "top": [
+     "departure",
+     "departing",
+     "departed",
+     "departamento",
+     "department"
+    ]
+   },
+   "increase": {
+    "rank": 2,
+    "top": [
+     "increases",
+     "decrease",
+     "increased",
+     "aument",
+     "increasing"
+    ]
+   },
+   "decrease": {
+    "rank": 3,
+    "top": [
+     "decreases",
+     "decreased",
+     "increase",
+     "decreasing",
+     "decrement"
+    ]
+   },
+   "expand": {
+    "rank": 47,
+    "top": [
+     "expands",
+     "expanding",
+     "expansion",
+     "expanded",
+     "expansions"
+    ]
+   },
+   "shrink": {
+    "rank": 63,
+    "top": [
+     "shrinking",
+     "shr",
+     "resize",
+     "contraction",
+     "shorten"
+    ]
+   },
+   "love": {
+    "rank": 9,
+    "top": [
+     "loves",
+     "loving",
+     "loved",
+     "lover",
+     "amor"
+    ]
+   },
+   "hate": {
+    "rank": 7,
+    "top": [
+     "hates",
+     "hatred",
+     "hated",
+     "dislike",
+     "hateful"
+    ]
+   },
+   "happy": {
+    "rank": 19,
+    "top": [
+     "happiness",
+     "happier",
+     "unhappy",
+     "happily",
+     "feliz"
+    ]
+   },
+   "sad": {
+    "rank": 11,
+    "top": [
+     "sadness",
+     "saddened",
+     "tragic",
+     "sorrow",
+     "sadly"
+    ]
+   },
+   "joy": {
+    "rank": 21,
+    "top": [
+     "joyful",
+     "joys",
+     "pleasure",
+     "enjoyment",
+     "delight"
+    ]
+   },
+   "sorrow": {
+    "rank": 43,
+    "top": [
+     "sadness",
+     "grief",
+     "anguish",
+     "mourn",
+     "mourning"
+    ]
+   },
+   "laugh": {
+    "rank": 257,
+    "top": [
+     "laughed",
+     "laughs",
+     "laughter",
+     "laughing",
+     "chuckled"
+    ]
+   },
+   "cry": {
+    "rank": 34,
+    "top": [
+     "cried",
+     "cries",
+     "crying",
+     "cri",
+     "scream"
+    ]
+   },
+   "hope": {
+    "rank": 14,
+    "top": [
+     "hopes",
+     "hoped",
+     "hoping",
+     "hopeful",
+     "hopefully"
+    ]
+   },
+   "despair": {
+    "rank": 41,
+    "top": [
+     "desperation",
+     "anguish",
+     "sorrow",
+     "dismay",
+     "desperate"
+    ]
+   },
+   "kind": {
+    "rank": 4319,
+    "top": [
+     "kinds",
+     "kinda",
+     "sort",
+     "type",
+     "sorts"
+    ]
+   },
+   "cruel": {
+    "rank": 20643,
+    "top": [
+     "cruelty",
+     "merciless",
+     "brutal",
+     "ruthless",
+     "harsh"
+    ]
+   },
+   "heavy": {
+    "rank": 15,
+    "top": [
+     "heavier",
+     "heav",
+     "heavily",
+     "heavyweight",
+     "hefty"
+    ]
+   },
+   "light": {
+    "rank": 13,
+    "top": [
+     "lighter",
+     "lights",
+     "luz",
+     "lighting",
+     "lightweight"
+    ]
+   },
+   "hard": {
+    "rank": 7,
+    "top": [
+     "harder",
+     "hardness",
+     "hardest",
+     "hardened",
+     "tough"
+    ]
+   },
+   "soft": {
+    "rank": 6,
+    "top": [
+     "softer",
+     "soften",
+     "softened",
+     "softly",
+     "softmax"
+    ]
+   },
+   "smooth": {
+    "rank": 8,
+    "top": [
+     "smoother",
+     "smoothly",
+     "smoothed",
+     "smoothing",
+     "seamless"
+    ]
+   },
+   "rough": {
+    "rank": 6,
+    "top": [
+     "crude",
+     "coarse",
+     "roughly",
+     "rugged",
+     "rou"
+    ]
+   },
+   "sharp": {
+    "rank": 10,
+    "top": [
+     "sharper",
+     "sharply",
+     "sharpen",
+     "shar",
+     "razor"
+    ]
+   },
+   "blunt": {
+    "rank": 5,
+    "top": [
+     "dull",
+     "brutally",
+     "blatant",
+     "blatantly",
+     "sharp"
+    ]
+   },
+   "solid": {
+    "rank": 5,
+    "top": [
+     "solids",
+     "solidity",
+     "solidarity",
+     "sturdy",
+     "liquid"
+    ]
+   },
+   "liquid": {
+    "rank": 8,
+    "top": [
+     "liquids",
+     "liqu",
+     "liquidity",
+     "lique",
+     "fluid"
+    ]
+   },
+   "clean": {
+    "rank": 12,
+    "top": [
+     "cleaned",
+     "cleaner",
+     "cleaning",
+     "cleans",
+     "cleanliness"
+    ]
+   },
+   "dirty": {
+    "rank": 3,
+    "top": [
+     "filthy",
+     "dirt",
+     "clean",
+     "muddy",
+     "dusty"
+    ]
+   },
+   "strong": {
+    "rank": 5,
+    "top": [
+     "stronger",
+     "strongest",
+     "strongly",
+     "forte",
+     "weak"
+    ]
+   },
+   "weak": {
+    "rank": 8,
+    "top": [
+     "weaker",
+     "weakness",
+     "weakened",
+     "weaken",
+     "weakest"
+    ]
+   },
+   "rich": {
+    "rank": 16,
+    "top": [
+     "richer",
+     "richness",
+     "richest",
+     "enriched",
+     "enrich"
+    ]
+   },
+   "poor": {
+    "rank": 22,
+    "top": [
+     "poorer",
+     "poorest",
+     "poorly",
+     "impoverished",
+     "pau"
+    ]
+   },
+   "alive": {
+    "rank": 9,
+    "top": [
+     "living",
+     "vivo",
+     "live",
+     "viv",
+     "vive"
+    ]
+   },
+   "dead": {
+    "rank": 11,
+    "top": [
+     "deceased",
+     "deadlock",
+     "died",
+     "corpse",
+     "deadline"
+    ]
+   },
+   "healthy": {
+    "rank": 31,
+    "top": [
+     "healthier",
+     "unhealthy",
+     "health",
+     "wholesome",
+     "salud"
+    ]
+   },
+   "sick": {
+    "rank": 13,
+    "top": [
+     "sickness",
+     "illness",
+     "illnesses",
+     "nause",
+     "enfermed"
+    ]
+   },
+   "free": {
+    "rank": 748,
+    "top": [
+     "frees",
+     "freed",
+     "freely",
+     "libre",
+     "freeing"
+    ]
+   },
+   "captive": {
+    "rank": 18505,
+    "top": [
+     "captivity",
+     "capt",
+     "captured",
+     "prisoner",
+     "captures"
+    ]
+   },
+   "safe": {
+    "rank": 11,
+    "top": [
+     "safer",
+     "safely",
+     "unsafe",
+     "safest",
+     "safety"
+    ]
+   },
+   "dangerous": {
+    "rank": 28,
+    "top": [
+     "danger",
+     "dangers",
+     "hazardous",
+     "dangerously",
+     "risky"
+    ]
+   },
+   "guilty": {
+    "rank": 8,
+    "top": [
+     "guilt",
+     "culp",
+     "accused",
+     "culprit",
+     "convicted"
+    ]
+   },
+   "innocent": {
+    "rank": 7,
+    "top": [
+     "innocence",
+     "innoc",
+     "harmless",
+     "unsus",
+     "benign"
+    ]
+   },
+   "public": {
+    "rank": 3,
+    "top": [
+     "pubb",
+     "publicly",
+     "private",
+     "pub",
+     "publi"
+    ]
+   },
+   "private": {
+    "rank": 5,
+    "top": [
+     "privately",
+     "privat",
+     "priv",
+     "privacy",
+     "public"
+    ]
+   },
+   "open": {
+    "rank": 6,
+    "top": [
+     "opens",
+     "openness",
+     "opened",
+     "opening",
+     "abrir"
+    ]
+   },
+   "closed": {
+    "rank": 6,
+    "top": [
+     "closes",
+     "closing",
+     "closure",
+     "closures",
+     "cerr"
+    ]
+   },
+   "empty": {
+    "rank": 243,
+    "top": [
+     "empt",
+     "emptied",
+     "vacant",
+     "blank",
+     "hollow"
+    ]
+   },
+   "full": {
+    "rank": 67,
+    "top": [
+     "fuller",
+     "voll",
+     "fully",
+     "fullscreen",
+     "fullname"
+    ]
+   },
+   "awake": {
+    "rank": 8,
+    "top": [
+     "awaken",
+     "awakening",
+     "wake",
+     "wakes",
+     "awakened"
+    ]
+   },
+   "asleep": {
+    "rank": 6,
+    "top": [
+     "sleeping",
+     "sleeps",
+     "sleep",
+     "slept",
+     "sleepy"
+    ]
+   },
+   "active": {
+    "rank": 6,
+    "top": [
+     "actively",
+     "inactive",
+     "aktiv",
+     "activ",
+     "akt"
+    ]
+   },
+   "passive": {
+    "rank": 2,
+    "top": [
+     "pass",
+     "active",
+     "pas",
+     "inactive",
+     "passes"
+    ]
+   },
+   "visible": {
+    "rank": 3,
+    "top": [
+     "visibility",
+     "visibly",
+     "invisible",
+     "noticeable",
+     "audible"
+    ]
+   },
+   "invisible": {
+    "rank": 3,
+    "top": [
+     "invis",
+     "unseen",
+     "visible",
+     "hidden",
+     "unnoticed"
+    ]
+   },
+   "present": {
+    "rank": 12,
+    "top": [
+     "presente",
+     "presents",
+     "presenta",
+     "presenting",
+     "presented"
+    ]
+   },
+   "absent": {
+    "rank": 22,
+    "top": [
+     "absence",
+     "abs",
+     "missing",
+     "absentee",
+     "lacking"
+    ]
+   },
+   "broken": {
+    "rank": 89,
+    "top": [
+     "broke",
+     "breaking",
+     "breaks",
+     "break",
+     "shattered"
+    ]
+   },
+   "intact": {
+    "rank": 58,
+    "top": [
+     "integrity",
+     "untouched",
+     "unchanged",
+     "pristine",
+     "preserved"
+    ]
+   },
+   "true": {
+    "rank": 1,
+    "top": [
+     "false",
+     "verdade",
+     "vrai",
+     "truly",
+     "genuine"
+    ]
+   },
+   "false": {
+    "rank": 1,
+    "top": [
+     "true",
+     "falsehood",
+     "untrue",
+     "falsely",
+     "fals"
+    ]
+   },
+   "truth": {
+    "rank": 1125,
+    "top": [
+     "truths",
+     "truthful",
+     "verdad",
+     "verdade",
+     "honesty"
+    ]
+   },
+   "lie": {
+    "rank": 258,
+    "top": [
+     "lies",
+     "lying",
+     "lied",
+     "liegt",
+     "lay"
+    ]
+   },
+   "right": {
+    "rank": 8,
+    "top": [
+     "rights",
+     "left",
+     "droit",
+     "derecho",
+     "praw"
+    ]
+   },
+   "wrong": {
+    "rank": 18,
+    "top": [
+     "incorrect",
+     "wrongly",
+     "incorrectly",
+     "erroneous",
+     "wrongful"
+    ]
+   },
+   "real": {
+    "rank": 32,
+    "top": [
+     "realtime",
+     "realism",
+     "realistic",
+     "actual",
+     "realpath"
+    ]
+   },
+   "fake": {
+    "rank": 246,
+    "top": [
+     "pseudo",
+     "pseud",
+     "faux",
+     "counterfeit",
+     "bogus"
+    ]
+   },
+   "honest": {
+    "rank": 4,
+    "top": [
+     "honesty",
+     "honestly",
+     "truthful",
+     "dishonest",
+     "sincere"
+    ]
+   },
+   "dishonest": {
+    "rank": 3,
+    "top": [
+     "honesty",
+     "deceit",
+     "honest",
+     "fraudulent",
+     "deception"
+    ]
+   },
+   "good": {
+    "rank": 8,
+    "top": [
+     "buena",
+     "gute",
+     "buen",
+     "bonne",
+     "excellent"
+    ]
+   },
+   "bad": {
+    "rank": 1,
+    "top": [
+     "good",
+     "badly",
+     "terrible",
+     "poor",
+     "badge"
+    ]
+   },
+   "possible": {
+    "rank": 11,
+    "top": [
+     "posible",
+     "possibile",
+     "possibly",
+     "possibility",
+     "conceivable"
+    ]
+   },
+   "impossible": {
+    "rank": 12,
+    "top": [
+     "imposs",
+     "improbable",
+     "unthinkable",
+     "difficult",
+     "unable"
+    ]
+   },
+   "north": {
+    "rank": 1,
+    "top": [
+     "south",
+     "northern",
+     "northwest",
+     "east",
+     "west"
+    ]
+   },
+   "south": {
+    "rank": 1,
+    "top": [
+     "north",
+     "southern",
+     "southeast",
+     "southwest",
+     "east"
+    ]
+   },
+   "east": {
+    "rank": 1,
+    "top": [
+     "west",
+     "eastern",
+     "north",
+     "south",
+     "southeast"
+    ]
+   },
+   "west": {
+    "rank": 1,
+    "top": [
+     "east",
+     "western",
+     "south",
+     "north",
+     "southwest"
+    ]
+   },
+   "above": {
+    "rank": 1,
+    "top": [
+     "below",
+     "oben",
+     "foregoing",
+     "afore",
+     "beneath"
+    ]
+   },
+   "below": {
+    "rank": 2,
+    "top": [
+     "abaixo",
+     "above",
+     "beneath",
+     "underneath",
+     "unten"
+    ]
+   },
+   "inside": {
+    "rank": 2,
+    "top": [
+     "dentro",
+     "outside",
+     "within",
+     "insider",
+     "indoors"
+    ]
+   },
+   "outside": {
+    "rank": 1,
+    "top": [
+     "inside",
+     "fuera",
+     "buiten",
+     "external",
+     "outsiders"
+    ]
+   },
+   "near": {
+    "rank": 15,
+    "top": [
+     "nearby",
+     "nearing",
+     "nearly",
+     "nearer",
+     "close"
+    ]
+   },
+   "far": {
+    "rank": 11,
+    "top": [
+     "weit",
+     "farther",
+     "loin",
+     "distant",
+     "afar"
+    ]
+   },
+   "front": {
+    "rank": 14,
+    "top": [
+     "frontend",
+     "fronts",
+     "frontal",
+     "frontline",
+     "fron"
+    ]
+   },
+   "back": {
+    "rank": 14,
+    "top": [
+     "backs",
+     "backtrack",
+     "backing",
+     "backend",
+     "terug"
+    ]
+   },
+   "inner": {
+    "rank": 1,
+    "top": [
+     "outer",
+     "internal",
+     "inward",
+     "interior",
+     "inside"
+    ]
+   },
+   "outer": {
+    "rank": 1,
+    "top": [
+     "inner",
+     "outside",
+     "exterior",
+     "external",
+     "outward"
+    ]
+   },
+   "give": {
+    "rank": 22,
+    "top": [
+     "gives",
+     "giving",
+     "gave",
+     "geben",
+     "giver"
+    ]
+   },
+   "take": {
+    "rank": 19,
+    "top": [
+     "takes",
+     "taking",
+     "took",
+     "tak",
+     "taken"
+    ]
+   },
+   "buy": {
+    "rank": 14,
+    "top": [
+     "buying",
+     "buys",
+     "bought",
+     "buyer",
+     "comprar"
+    ]
+   },
+   "sell": {
+    "rank": 10,
+    "top": [
+     "sells",
+     "selling",
+     "sold",
+     "sale",
+     "seller"
+    ]
+   },
+   "win": {
+    "rank": 24,
+    "top": [
+     "wins",
+     "winning",
+     "victory",
+     "winner",
+     "winners"
+    ]
+   },
+   "lose": {
+    "rank": 32,
+    "top": [
+     "loses",
+     "losing",
+     "loss",
+     "lost",
+     "perder"
+    ]
+   },
+   "accept": {
+    "rank": 8,
+    "top": [
+     "accepts",
+     "accepting",
+     "acceptance",
+     "acept",
+     "accepted"
+    ]
+   },
+   "reject": {
+    "rank": 12,
+    "top": [
+     "rejects",
+     "rejecting",
+     "rejected",
+     "rejection",
+     "refuse"
+    ]
+   },
+   "build": {
+    "rank": 156,
+    "top": [
+     "builds",
+     "buildup",
+     "building",
+     "built",
+     "rebuild"
+    ]
+   },
+   "destroy": {
+    "rank": 3367,
+    "top": [
+     "destroying",
+     "destroys",
+     "destroyed",
+     "destruction",
+     "destroyer"
+    ]
+   },
+   "remember": {
+    "rank": 18,
+    "top": [
+     "remembers",
+     "remembering",
+     "remembered",
+     "recall",
+     "recalls"
+    ]
+   },
+   "forget": {
+    "rank": 7,
+    "top": [
+     "forgetting",
+     "forgot",
+     "forgotten",
+     "neglect",
+     "ignore"
+    ]
+   },
+   "send": {
+    "rank": 11,
+    "top": [
+     "sends",
+     "sending",
+     "sent",
+     "sender",
+     "enviar"
+    ]
+   },
+   "receive": {
+    "rank": 28,
+    "top": [
+     "receives",
+     "receiving",
+     "received",
+     "recibir",
+     "receber"
+    ]
+   },
+   "peace": {
+    "rank": 64,
+    "top": [
+     "peaceful",
+     "peacefully",
+     "tranqu",
+     "paz",
+     "tranquil"
+    ]
+   },
+   "war": {
+    "rank": 28,
+    "top": [
+     "wars",
+     "guerra",
+     "warp",
+     "wartime",
+     "warfare"
+    ]
+   },
+   "friend": {
+    "rank": 39,
+    "top": [
+     "friends",
+     "amigo",
+     "friendship",
+     "amigos",
+     "vriend"
+    ]
+   },
+   "enemy": {
+    "rank": 60,
+    "top": [
+     "enemies",
+     "adversary",
+     "opponent",
+     "foe",
+     "adversaries"
+    ]
+   },
+   "order": {
+    "rank": 139,
+    "top": [
+     "orders",
+     "ordering",
+     "orden",
+     "ordered",
+     "ord"
+    ]
+   },
+   "chaos": {
+    "rank": 2439,
+    "top": [
+     "chaotic",
+     "turmoil",
+     "cha",
+     "disorder",
+     "randomness"
+    ]
+   },
+   "success": {
+    "rank": 18,
+    "top": [
+     "successes",
+     "succes",
+     "succeed",
+     "sucess",
+     "sucesso"
+    ]
+   },
+   "failure": {
+    "rank": 7,
+    "top": [
+     "failures",
+     "fail",
+     "fails",
+     "failed",
+     "failing"
+    ]
+   },
+   "beautiful": {
+    "rank": 18,
+    "top": [
+     "gorgeous",
+     "beautifully",
+     "lovely",
+     "beauty",
+     "magnificent"
+    ]
+   },
+   "ugly": {
+    "rank": 15,
+    "top": [
+     "ugl",
+     "nasty",
+     "horrible",
+     "disgusting",
+     "unpleasant"
+    ]
+   },
+   "natural": {
+    "rank": 7,
+    "top": [
+     "naturally",
+     "natur",
+     "nat",
+     "natuur",
+     "unnatural"
+    ]
+   },
+   "artificial": {
+    "rank": 8,
+    "top": [
+     "artificially",
+     "unnatural",
+     "synthetic",
+     "art",
+     "artistic"
+    ]
+   },
+   "quiet": {
+    "rank": 18,
+    "top": [
+     "quieter",
+     "quietly",
+     "silent",
+     "silence",
+     "calm"
+    ]
+   },
+   "loud": {
+    "rank": 21,
+    "top": [
+     "louder",
+     "loudly",
+     "noisy",
+     "lou",
+     "noise"
+    ]
+   }
+  },
+  "nearestOffset": {
+   "ancient": {
+    "rank": 10,
+    "top": [
+     "anc",
+     "medieval",
+     "antiqu",
+     "ancestral",
+     "antique"
+    ]
+   },
+   "modern": {
+    "rank": 6,
+    "top": [
+     "moderne",
+     "contemporary",
+     "modem",
+     "moden",
+     "nowadays"
+    ]
+   },
+   "warm": {
+    "rank": 14,
+    "top": [
+     "warmer",
+     "warmth",
+     "warmed",
+     "warming",
+     "hot"
+    ]
+   },
+   "cool": {
+    "rank": 9,
+    "top": [
+     "cooler",
+     "cooling",
+     "coolest",
+     "cooled",
+     "coolant"
+    ]
+   },
+   "winter": {
+    "rank": 1,
+    "top": [
+     "summer",
+     "winters",
+     "autumn",
+     "spring",
+     "summers"
+    ]
+   },
+   "summer": {
+    "rank": 2,
+    "top": [
+     "summers",
+     "winter",
+     "autumn",
+     "summ",
+     "spring"
+    ]
+   },
+   "sunny": {
+    "rank": 5,
+    "top": [
+     "sunshine",
+     "sunlight",
+     "sun",
+     "windy",
+     "cloudy"
+    ]
+   },
+   "cloudy": {
+    "rank": 4,
+    "top": [
+     "clouds",
+     "cloud",
+     "murky",
+     "sunny",
+     "windy"
+    ]
+   },
+   "past": {
+    "rank": 7,
+    "top": [
+     "paste",
+     "pasado",
+     "previous",
+     "pasture",
+     "beyond"
+    ]
+   },
+   "future": {
+    "rank": 12,
+    "top": [
+     "futuro",
+     "fut",
+     "futures",
+     "futuristic",
+     "someday"
+    ]
+   },
+   "morning": {
+    "rank": 3,
+    "top": [
+     "mornings",
+     "afternoon",
+     "evening",
+     "day",
+     "daytime"
+    ]
+   },
+   "evening": {
+    "rank": 3,
+    "top": [
+     "afternoon",
+     "evenings",
+     "morning",
+     "day",
+     "soir"
+    ]
+   },
+   "large": {
+    "rank": 5,
+    "top": [
+     "larger",
+     "largest",
+     "huge",
+     "larg",
+     "small"
+    ]
+   },
+   "small": {
+    "rank": 8,
+    "top": [
+     "pequ",
+     "peque",
+     "tiny",
+     "smaller",
+     "kleine"
+    ]
+   },
+   "tall": {
+    "rank": 66,
+    "top": [
+     "taller",
+     "tallest",
+     "height",
+     "tally",
+     "heights"
+    ]
+   },
+   "short": {
+    "rank": 61,
+    "top": [
+     "shorter",
+     "shorts",
+     "shortest",
+     "shortened",
+     "shorten"
+    ]
+   },
+   "thick": {
+    "rank": 3,
+    "top": [
+     "thicker",
+     "thickness",
+     "thin",
+     "thinner",
+     "bright"
+    ]
+   },
+   "thin": {
+    "rank": 2,
+    "top": [
+     "thinner",
+     "thick",
+     "thickness",
+     "thinly",
+     "slender"
+    ]
+   },
+   "wide": {
+    "rank": 8,
+    "top": [
+     "wider",
+     "widest",
+     "widened",
+     "broad",
+     "widen"
+    ]
+   },
+   "narrow": {
+    "rank": 6,
+    "top": [
+     "narrower",
+     "narrowing",
+     "narrowed",
+     "nar",
+     "narrowly"
+    ]
+   },
+   "deep": {
+    "rank": 7,
+    "top": [
+     "deeper",
+     "deeply",
+     "deepest",
+     "deepen",
+     "depth"
+    ]
+   },
+   "shallow": {
+    "rank": 1,
+    "top": [
+     "deep",
+     "superficial",
+     "deepest",
+     "shall",
+     "deeper"
+    ]
+   },
+   "high": {
+    "rank": 1,
+    "top": [
+     "low",
+     "higher",
+     "alta",
+     "highest",
+     "hoch"
+    ]
+   },
+   "low": {
+    "rank": 1,
+    "top": [
+     "high",
+     "lowest",
+     "lows",
+     "lower",
+     "baja"
+    ]
+   },
+   "push": {
+    "rank": 4,
+    "top": [
+     "pushes",
+     "pushing",
+     "pushed",
+     "pull",
+     "shoved"
+    ]
+   },
+   "pull": {
+    "rank": 4,
+    "top": [
+     "pulls",
+     "pulling",
+     "pulled",
+     "push",
+     "pul"
+    ]
+   },
+   "rise": {
+    "rank": 33,
+    "top": [
+     "rises",
+     "rising",
+     "risen",
+     "rose",
+     "raise"
+    ]
+   },
+   "fall": {
+    "rank": 16,
+    "top": [
+     "falls",
+     "falling",
+     "fell",
+     "fallen",
+     "fallback"
+    ]
+   },
+   "enter": {
+    "rank": 18,
+    "top": [
+     "enters",
+     "entering",
+     "entered",
+     "entrance",
+     "entry"
+    ]
+   },
+   "exit": {
+    "rank": 20,
+    "top": [
+     "exits",
+     "exiting",
+     "exited",
+     "quit",
+     "entrance"
+    ]
+   },
+   "start": {
+    "rank": 26,
+    "top": [
+     "starts",
+     "started",
+     "starting",
+     "begin",
+     "inicio"
+    ]
+   },
+   "stop": {
+    "rank": 12,
+    "top": [
+     "stops",
+     "stopped",
+     "stopping",
+     "stopwords",
+     "halt"
+    ]
+   },
+   "come": {
+    "rank": 439,
+    "top": [
+     "comes",
+     "came",
+     "coming",
+     "kommen",
+     "kommt"
+    ]
+   },
+   "leave": {
+    "rank": 357,
+    "top": [
+     "leaves",
+     "leaving",
+     "lasc",
+     "leaf",
+     "deix"
+    ]
+   },
+   "arrive": {
+    "rank": 45,
+    "top": [
+     "arrives",
+     "arrived",
+     "arriving",
+     "arrival",
+     "arriv"
+    ]
+   },
+   "depart": {
+    "rank": 29,
+    "top": [
+     "departure",
+     "departing",
+     "departed",
+     "departamento",
+     "department"
+    ]
+   },
+   "increase": {
+    "rank": 2,
+    "top": [
+     "increases",
+     "decrease",
+     "increased",
+     "increasing",
+     "aument"
+    ]
+   },
+   "decrease": {
+    "rank": 3,
+    "top": [
+     "decreases",
+     "decreased",
+     "increase",
+     "decreasing",
+     "decrement"
+    ]
+   },
+   "expand": {
+    "rank": 63,
+    "top": [
+     "expands",
+     "expanding",
+     "expansion",
+     "expanded",
+     "expansions"
+    ]
+   },
+   "shrink": {
+    "rank": 72,
+    "top": [
+     "shrinking",
+     "shr",
+     "resize",
+     "contraction",
+     "shrimp"
+    ]
+   },
+   "love": {
+    "rank": 9,
+    "top": [
+     "loves",
+     "loving",
+     "loved",
+     "amor",
+     "lover"
+    ]
+   },
+   "hate": {
+    "rank": 7,
+    "top": [
+     "hates",
+     "hatred",
+     "hated",
+     "dislike",
+     "hateful"
+    ]
+   },
+   "happy": {
+    "rank": 14,
+    "top": [
+     "happiness",
+     "happier",
+     "unhappy",
+     "happily",
+     "feliz"
+    ]
+   },
+   "sad": {
+    "rank": 9,
+    "top": [
+     "sadness",
+     "saddened",
+     "tragic",
+     "sorrow",
+     "sadly"
+    ]
+   },
+   "joy": {
+    "rank": 17,
+    "top": [
+     "joyful",
+     "joys",
+     "pleasure",
+     "enjoyment",
+     "delight"
+    ]
+   },
+   "sorrow": {
+    "rank": 31,
+    "top": [
+     "sadness",
+     "grief",
+     "mourn",
+     "mourning",
+     "anguish"
+    ]
+   },
+   "laugh": {
+    "rank": 103,
+    "top": [
+     "laughed",
+     "laughs",
+     "laughing",
+     "laughter",
+     "chuckled"
+    ]
+   },
+   "cry": {
+    "rank": 38,
+    "top": [
+     "cries",
+     "cried",
+     "crying",
+     "cri",
+     "scream"
+    ]
+   },
+   "hope": {
+    "rank": 15,
+    "top": [
+     "hopes",
+     "hoped",
+     "hoping",
+     "hopeful",
+     "hopefully"
+    ]
+   },
+   "despair": {
+    "rank": 34,
+    "top": [
+     "desperation",
+     "sorrow",
+     "anguish",
+     "dismay",
+     "desperate"
+    ]
+   },
+   "kind": {
+    "rank": 467,
+    "top": [
+     "kinds",
+     "kinda",
+     "sort",
+     "sorts",
+     "type"
+    ]
+   },
+   "cruel": {
+    "rank": 20843,
+    "top": [
+     "cruelty",
+     "merciless",
+     "brutal",
+     "horrific",
+     "ruthless"
+    ]
+   },
+   "heavy": {
+    "rank": 18,
+    "top": [
+     "heavier",
+     "heavily",
+     "heav",
+     "heavyweight",
+     "hefty"
+    ]
+   },
+   "light": {
+    "rank": 17,
+    "top": [
+     "lighter",
+     "lights",
+     "luz",
+     "lighting",
+     "lightweight"
+    ]
+   },
+   "hard": {
+    "rank": 7,
+    "top": [
+     "harder",
+     "hardness",
+     "hardest",
+     "hardened",
+     "tough"
+    ]
+   },
+   "soft": {
+    "rank": 6,
+    "top": [
+     "softer",
+     "soften",
+     "softened",
+     "softly",
+     "softmax"
+    ]
+   },
+   "smooth": {
+    "rank": 9,
+    "top": [
+     "smoother",
+     "smoothly",
+     "smoothed",
+     "smoothing",
+     "seamless"
+    ]
+   },
+   "rough": {
+    "rank": 7,
+    "top": [
+     "crude",
+     "coarse",
+     "roughly",
+     "rugged",
+     "dry"
+    ]
+   },
+   "sharp": {
+    "rank": 12,
+    "top": [
+     "sharper",
+     "sharply",
+     "sharpen",
+     "shar",
+     "razor"
+    ]
+   },
+   "blunt": {
+    "rank": 15,
+    "top": [
+     "dull",
+     "brutally",
+     "blurred",
+     "blatantly",
+     "bland"
+    ]
+   },
+   "solid": {
+    "rank": 4,
+    "top": [
+     "solids",
+     "solidity",
+     "solidarity",
+     "liquid",
+     "wet"
+    ]
+   },
+   "liquid": {
+    "rank": 9,
+    "top": [
+     "liquids",
+     "liqu",
+     "liquidity",
+     "lique",
+     "fluid"
+    ]
+   },
+   "clean": {
+    "rank": 12,
+    "top": [
+     "cleaner",
+     "cleaned",
+     "cleaning",
+     "cleans",
+     "cleanliness"
+    ]
+   },
+   "dirty": {
+    "rank": 3,
+    "top": [
+     "filthy",
+     "dirt",
+     "clean",
+     "muddy",
+     "dusty"
+    ]
+   },
+   "strong": {
+    "rank": 4,
+    "top": [
+     "stronger",
+     "strongest",
+     "strongly",
+     "weak",
+     "forte"
+    ]
+   },
+   "weak": {
+    "rank": 8,
+    "top": [
+     "weaker",
+     "weakness",
+     "weakened",
+     "weaken",
+     "weakest"
+    ]
+   },
+   "rich": {
+    "rank": 19,
+    "top": [
+     "richer",
+     "richness",
+     "richest",
+     "enriched",
+     "wealthy"
+    ]
+   },
+   "poor": {
+    "rank": 39,
+    "top": [
+     "poorer",
+     "poorest",
+     "poorly",
+     "impoverished",
+     "pau"
+    ]
+   },
+   "alive": {
+    "rank": 17,
+    "top": [
+     "vivo",
+     "living",
+     "live",
+     "vive",
+     "viv"
+    ]
+   },
+   "dead": {
+    "rank": 13,
+    "top": [
+     "deceased",
+     "deadlock",
+     "died",
+     "corpses",
+     "corpse"
+    ]
+   },
+   "healthy": {
+    "rank": 22,
+    "top": [
+     "healthier",
+     "unhealthy",
+     "health",
+     "wholesome",
+     "salud"
+    ]
+   },
+   "sick": {
+    "rank": 11,
+    "top": [
+     "sickness",
+     "illness",
+     "illnesses",
+     "nause",
+     "young"
+    ]
+   },
+   "free": {
+    "rank": 678,
+    "top": [
+     "frees",
+     "freed",
+     "freely",
+     "libre",
+     "freeing"
+    ]
+   },
+   "captive": {
+    "rank": 14952,
+    "top": [
+     "captivity",
+     "capt",
+     "captured",
+     "captures",
+     "prisoner"
+    ]
+   },
+   "safe": {
+    "rank": 13,
+    "top": [
+     "safer",
+     "safely",
+     "unsafe",
+     "safest",
+     "safety"
+    ]
+   },
+   "dangerous": {
+    "rank": 31,
+    "top": [
+     "hazardous",
+     "dangers",
+     "danger",
+     "dangerously",
+     "risky"
+    ]
+   },
+   "guilty": {
+    "rank": 8,
+    "top": [
+     "guilt",
+     "culp",
+     "accused",
+     "culprit",
+     "convicted"
+    ]
+   },
+   "innocent": {
+    "rank": 9,
+    "top": [
+     "innoc",
+     "innocence",
+     "harmless",
+     "unsus",
+     "benign"
+    ]
+   },
+   "public": {
+    "rank": 4,
+    "top": [
+     "pubb",
+     "publicly",
+     "pub",
+     "private",
+     "publi"
+    ]
+   },
+   "private": {
+    "rank": 5,
+    "top": [
+     "privately",
+     "privat",
+     "priv",
+     "privacy",
+     "public"
+    ]
+   },
+   "open": {
+    "rank": 6,
+    "top": [
+     "openness",
+     "opens",
+     "opened",
+     "opening",
+     "abrir"
+    ]
+   },
+   "closed": {
+    "rank": 6,
+    "top": [
+     "closes",
+     "closing",
+     "closure",
+     "closures",
+     "cerr"
+    ]
+   },
+   "empty": {
+    "rank": 305,
+    "top": [
+     "empt",
+     "emptied",
+     "vacant",
+     "blank",
+     "hollow"
+    ]
+   },
+   "full": {
+    "rank": 96,
+    "top": [
+     "fuller",
+     "voll",
+     "fully",
+     "fullest",
+     "fullname"
+    ]
+   },
+   "awake": {
+    "rank": 9,
+    "top": [
+     "awaken",
+     "wake",
+     "awakening",
+     "waking",
+     "wakes"
+    ]
+   },
+   "asleep": {
+    "rank": 6,
+    "top": [
+     "sleeping",
+     "sleeps",
+     "slept",
+     "sleep",
+     "sleepy"
+    ]
+   },
+   "active": {
+    "rank": 5,
+    "top": [
+     "actively",
+     "inactive",
+     "aktiv",
+     "activ",
+     "passive"
+    ]
+   },
+   "passive": {
+    "rank": 3,
+    "top": [
+     "pass",
+     "pas",
+     "active",
+     "passes",
+     "inactive"
+    ]
+   },
+   "visible": {
+    "rank": 3,
+    "top": [
+     "visibility",
+     "visibly",
+     "invisible",
+     "noticeable",
+     "observable"
+    ]
+   },
+   "invisible": {
+    "rank": 3,
+    "top": [
+     "invis",
+     "unseen",
+     "visible",
+     "hidden",
+     "concealed"
+    ]
+   },
+   "present": {
+    "rank": 13,
+    "top": [
+     "presente",
+     "presents",
+     "presenta",
+     "presenting",
+     "presented"
+    ]
+   },
+   "absent": {
+    "rank": 17,
+    "top": [
+     "absence",
+     "abs",
+     "missing",
+     "absentee",
+     "lacking"
+    ]
+   },
+   "broken": {
+    "rank": 132,
+    "top": [
+     "broke",
+     "breaking",
+     "breaks",
+     "break",
+     "breakdown"
+    ]
+   },
+   "intact": {
+    "rank": 55,
+    "top": [
+     "integrity",
+     "untouched",
+     "unchanged",
+     "preserved",
+     "pristine"
+    ]
+   },
+   "true": {
+    "rank": 1,
+    "top": [
+     "false",
+     "verdade",
+     "vrai",
+     "truly",
+     "genuine"
+    ]
+   },
+   "false": {
+    "rank": 1,
+    "top": [
+     "true",
+     "falsehood",
+     "untrue",
+     "falsely",
+     "fals"
+    ]
+   },
+   "truth": {
+    "rank": 2065,
+    "top": [
+     "truths",
+     "truthful",
+     "verdad",
+     "verdade",
+     "honesty"
+    ]
+   },
+   "lie": {
+    "rank": 443,
+    "top": [
+     "lies",
+     "lying",
+     "lied",
+     "liegt",
+     "lay"
+    ]
+   },
+   "right": {
+    "rank": 8,
+    "top": [
+     "rights",
+     "droit",
+     "derecho",
+     "left",
+     "praw"
+    ]
+   },
+   "wrong": {
+    "rank": 11,
+    "top": [
+     "incorrect",
+     "wrongly",
+     "incorrectly",
+     "correct",
+     "wrongful"
+    ]
+   },
+   "real": {
+    "rank": 33,
+    "top": [
+     "realtime",
+     "realism",
+     "realistic",
+     "realpath",
+     "realidad"
+    ]
+   },
+   "fake": {
+    "rank": 133,
+    "top": [
+     "pseudo",
+     "pseud",
+     "faux",
+     "counterfeit",
+     "bogus"
+    ]
+   },
+   "honest": {
+    "rank": 4,
+    "top": [
+     "honesty",
+     "honestly",
+     "truthful",
+     "dishonest",
+     "sincere"
+    ]
+   },
+   "dishonest": {
+    "rank": 3,
+    "top": [
+     "deceit",
+     "honesty",
+     "honest",
+     "fraudulent",
+     "deception"
+    ]
+   },
+   "good": {
+    "rank": 8,
+    "top": [
+     "buena",
+     "gute",
+     "buen",
+     "bonne",
+     "excellent"
+    ]
+   },
+   "bad": {
+    "rank": 1,
+    "top": [
+     "good",
+     "badly",
+     "terrible",
+     "badge",
+     "badges"
+    ]
+   },
+   "possible": {
+    "rank": 11,
+    "top": [
+     "posible",
+     "possibile",
+     "possibly",
+     "conceivable",
+     "possibility"
+    ]
+   },
+   "impossible": {
+    "rank": 11,
+    "top": [
+     "imposs",
+     "improbable",
+     "unable",
+     "difficult",
+     "incapable"
+    ]
+   },
+   "north": {
+    "rank": 1,
+    "top": [
+     "south",
+     "east",
+     "northwest",
+     "northern",
+     "west"
+    ]
+   },
+   "south": {
+    "rank": 1,
+    "top": [
+     "north",
+     "southern",
+     "southeast",
+     "southwest",
+     "west"
+    ]
+   },
+   "east": {
+    "rank": 1,
+    "top": [
+     "west",
+     "eastern",
+     "north",
+     "south",
+     "southeast"
+    ]
+   },
+   "west": {
+    "rank": 1,
+    "top": [
+     "east",
+     "western",
+     "north",
+     "south",
+     "southwest"
+    ]
+   },
+   "above": {
+    "rank": 1,
+    "top": [
+     "below",
+     "oben",
+     "foregoing",
+     "abaixo",
+     "afore"
+    ]
+   },
+   "below": {
+    "rank": 2,
+    "top": [
+     "abaixo",
+     "above",
+     "beneath",
+     "underneath",
+     "unten"
+    ]
+   },
+   "inside": {
+    "rank": 2,
+    "top": [
+     "dentro",
+     "outside",
+     "within",
+     "insider",
+     "indoors"
+    ]
+   },
+   "outside": {
+    "rank": 1,
+    "top": [
+     "inside",
+     "fuera",
+     "external",
+     "buiten",
+     "exterior"
+    ]
+   },
+   "near": {
+    "rank": 16,
+    "top": [
+     "nearby",
+     "nearing",
+     "nearly",
+     "nearer",
+     "nearest"
+    ]
+   },
+   "far": {
+    "rank": 12,
+    "top": [
+     "weit",
+     "farther",
+     "distant",
+     "loin",
+     "afar"
+    ]
+   },
+   "front": {
+    "rank": 14,
+    "top": [
+     "frontend",
+     "fronts",
+     "frontal",
+     "frontline",
+     "fron"
+    ]
+   },
+   "back": {
+    "rank": 17,
+    "top": [
+     "backs",
+     "backtrack",
+     "backing",
+     "backend",
+     "terug"
+    ]
+   },
+   "inner": {
+    "rank": 1,
+    "top": [
+     "outer",
+     "internal",
+     "inward",
+     "interior",
+     "inside"
+    ]
+   },
+   "outer": {
+    "rank": 1,
+    "top": [
+     "inner",
+     "outside",
+     "exterior",
+     "external",
+     "outward"
+    ]
+   },
+   "give": {
+    "rank": 28,
+    "top": [
+     "gives",
+     "giving",
+     "gave",
+     "geben",
+     "giver"
+    ]
+   },
+   "take": {
+    "rank": 22,
+    "top": [
+     "takes",
+     "taking",
+     "took",
+     "tak",
+     "taken"
+    ]
+   },
+   "buy": {
+    "rank": 14,
+    "top": [
+     "buying",
+     "buys",
+     "bought",
+     "buyer",
+     "comprar"
+    ]
+   },
+   "sell": {
+    "rank": 10,
+    "top": [
+     "sells",
+     "selling",
+     "sold",
+     "sale",
+     "seller"
+    ]
+   },
+   "win": {
+    "rank": 24,
+    "top": [
+     "wins",
+     "winning",
+     "victory",
+     "winner",
+     "winners"
+    ]
+   },
+   "lose": {
+    "rank": 31,
+    "top": [
+     "loses",
+     "losing",
+     "loss",
+     "lost",
+     "perder"
+    ]
+   },
+   "accept": {
+    "rank": 8,
+    "top": [
+     "accepts",
+     "accepting",
+     "acceptance",
+     "acept",
+     "accepted"
+    ]
+   },
+   "reject": {
+    "rank": 12,
+    "top": [
+     "rejects",
+     "rejecting",
+     "rejected",
+     "rejection",
+     "refuse"
+    ]
+   },
+   "build": {
+    "rank": 225,
+    "top": [
+     "builds",
+     "buildup",
+     "building",
+     "built",
+     "rebuild"
+    ]
+   },
+   "destroy": {
+    "rank": 6610,
+    "top": [
+     "destroying",
+     "destroys",
+     "destroyed",
+     "destruction",
+     "destroyer"
+    ]
+   },
+   "remember": {
+    "rank": 19,
+    "top": [
+     "remembers",
+     "remembering",
+     "remembered",
+     "recall",
+     "recalls"
+    ]
+   },
+   "forget": {
+    "rank": 6,
+    "top": [
+     "forgetting",
+     "forgot",
+     "forgotten",
+     "neglect",
+     "overlook"
+    ]
+   },
+   "send": {
+    "rank": 11,
+    "top": [
+     "sends",
+     "sending",
+     "sent",
+     "sender",
+     "enviar"
+    ]
+   },
+   "receive": {
+    "rank": 32,
+    "top": [
+     "receives",
+     "receiving",
+     "received",
+     "recibir",
+     "receber"
+    ]
+   },
+   "peace": {
+    "rank": 45,
+    "top": [
+     "peaceful",
+     "peacefully",
+     "tranqu",
+     "paz",
+     "tranquil"
+    ]
+   },
+   "war": {
+    "rank": 30,
+    "top": [
+     "wars",
+     "guerra",
+     "warp",
+     "wartime",
+     "warfare"
+    ]
+   },
+   "friend": {
+    "rank": 38,
+    "top": [
+     "friends",
+     "amigo",
+     "friendship",
+     "amigos",
+     "vriend"
+    ]
+   },
+   "enemy": {
+    "rank": 33,
+    "top": [
+     "enemies",
+     "adversary",
+     "opponent",
+     "foe",
+     "adversaries"
+    ]
+   },
+   "order": {
+    "rank": 117,
+    "top": [
+     "orders",
+     "ordering",
+     "orden",
+     "ordered",
+     "ord"
+    ]
+   },
+   "chaos": {
+    "rank": 7011,
+    "top": [
+     "chaotic",
+     "turmoil",
+     "cha",
+     "disorder",
+     "randomness"
+    ]
+   },
+   "success": {
+    "rank": 14,
+    "top": [
+     "successes",
+     "succes",
+     "succeed",
+     "sucess",
+     "sucesso"
+    ]
+   },
+   "failure": {
+    "rank": 7,
+    "top": [
+     "failures",
+     "fail",
+     "fails",
+     "failing",
+     "failed"
+    ]
+   },
+   "beautiful": {
+    "rank": 16,
+    "top": [
+     "beautifully",
+     "gorgeous",
+     "beauty",
+     "lovely",
+     "magnificent"
+    ]
+   },
+   "ugly": {
+    "rank": 8,
+    "top": [
+     "ugl",
+     "nasty",
+     "horrible",
+     "disgusting",
+     "messy"
+    ]
+   },
+   "natural": {
+    "rank": 9,
+    "top": [
+     "naturally",
+     "natur",
+     "nat",
+     "natuur",
+     "unnatural"
+    ]
+   },
+   "artificial": {
+    "rank": 7,
+    "top": [
+     "artificially",
+     "unnatural",
+     "synthetic",
+     "art",
+     "artistic"
+    ]
+   },
+   "quiet": {
+    "rank": 21,
+    "top": [
+     "quieter",
+     "quietly",
+     "silent",
+     "silence",
+     "calm"
+    ]
+   },
+   "loud": {
+    "rank": 26,
+    "top": [
+     "louder",
+     "loudly",
+     "noisy",
+     "noise",
+     "lou"
+    ]
+   }
+  }
+ }
+}

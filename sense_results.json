@@ -1,0 +1,502 @@
+[
+ {
+  "x": "light",
+  "topic": "weight",
+  "target": "heavy",
+  "base": {
+   "raw": " ",
+   "top": [
+    "medium",
+    "weight",
+    "heavy",
+    "dark",
+    "normal"
+   ]
+  },
+  "signal": {
+   "raw": " heavy",
+   "top": [
+    "heavy",
+    "dark",
+    "weight",
+    "medium",
+    "bold"
+   ]
+  }
+ },
+ {
+  "x": "light",
+  "topic": "brightness",
+  "target": "dark",
+  "base": {
+   "raw": " brightness",
+   "top": [
+    "brightness",
+    "dark",
+    "bright",
+    "medium",
+    "darkness"
+   ]
+  },
+  "signal": {
+   "raw": " dark",
+   "top": [
+    "dark",
+    "shadow",
+    "shade",
+    "darkness",
+    "dusk"
+   ]
+  }
+ },
+ {
+  "x": "hard",
+  "topic": "texture",
+  "target": "soft",
+  "base": {
+   "raw": " soft",
+   "top": [
+    "soft",
+    "texture",
+    "easy",
+    "medium",
+    "light"
+   ]
+  },
+  "signal": {
+   "raw": " soft",
+   "top": [
+    "soft",
+    "smooth",
+    "shiny",
+    "easy",
+    "glossy"
+   ]
+  }
+ },
+ {
+  "x": "hard",
+  "topic": "difficulty",
+  "target": "easy",
+  "base": {
+   "raw": " medium",
+   "top": [
+    "medium",
+    "easy",
+    "very",
+    "difficult",
+    "difficulty"
+   ]
+  },
+  "signal": {
+   "raw": " impossible",
+   "top": [
+    "impossible",
+    "easy",
+    "super",
+    "very",
+    "insane"
+   ]
+  }
+ },
+ {
+  "x": "right",
+  "topic": "direction",
+  "target": "left",
+  "base": {
+   "raw": " left",
+   "top": [
+    "left",
+    "down",
+    "direction",
+    "top",
+    "bottom"
+   ]
+  },
+  "signal": {
+   "raw": " left",
+   "top": [
+    "left",
+    "down",
+    "top",
+    "bottom",
+    "wrong"
+   ]
+  }
+ },
+ {
+  "x": "right",
+  "topic": "correctness",
+  "target": "wrong",
+  "base": {
+   "raw": " correct",
+   "top": [
+    "correct",
+    "wrong",
+    "correctness",
+    "left",
+    "the"
+   ]
+  },
+  "signal": {
+   "raw": " wrong",
+   "top": [
+    "wrong",
+    "incorrect",
+    "left",
+    "correct",
+    "error"
+   ]
+  }
+ },
+ {
+  "x": "short",
+  "topic": "height",
+  "target": "tall",
+  "base": {
+   "raw": " height",
+   "top": [
+    "height",
+    "tall",
+    "long",
+    "the",
+    "high"
+   ]
+  },
+  "signal": {
+   "raw": " tall",
+   "top": [
+    "tall",
+    "long",
+    "high",
+    "height",
+    "full"
+   ]
+  }
+ },
+ {
+  "x": "short",
+  "topic": "length",
+  "target": "long",
+  "base": {
+   "raw": " short",
+   "top": [
+    "long",
+    "medium",
+    "length",
+    "the",
+    "very"
+   ]
+  },
+  "signal": {
+   "raw": " long",
+   "top": [
+    "long",
+    "lengthy",
+    "tall",
+    "detailed",
+    "extended"
+   ]
+  }
+ },
+ {
+  "x": "hot",
+  "topic": "temperature",
+  "target": "cold",
+  "base": {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "temperature",
+    "warm",
+    "cool",
+    "high"
+   ]
+  },
+  "signal": {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "cool",
+    "icy",
+    "freezing",
+    "ice"
+   ]
+  }
+ },
+ {
+  "x": "hot",
+  "topic": "spice",
+  "target": "mild",
+  "base": {
+   "raw": " hot",
+   "top": [
+    "cold",
+    "spicy",
+    "cool",
+    "spice",
+    "warm"
+   ]
+  },
+  "signal": {
+   "raw": " cold",
+   "top": [
+    "cold",
+    "cool",
+    "ice",
+    "spicy",
+    "icy"
+   ]
+  }
+ },
+ {
+  "x": "present",
+  "topic": "attendance",
+  "target": "absent",
+  "base": {
+   "raw": " ",
+   "top": [
+    "absent",
+    "attendance",
+    "not",
+    "attend",
+    "attended"
+   ]
+  },
+  "signal": {
+   "raw": " absent",
+   "top": [
+    "absent",
+    "absence",
+    "abs",
+    "not",
+    "absentee"
+   ]
+  }
+ },
+ {
+  "x": "present",
+  "topic": "time",
+  "target": "past",
+  "base": {
+   "raw": " past",
+   "top": [
+    "past",
+    "future",
+    "time",
+    "the",
+    "after"
+   ]
+  },
+  "signal": {
+   "raw": " past",
+   "top": [
+    "past",
+    "future",
+    "historical",
+    "previous",
+    "time"
+   ]
+  }
+ },
+ {
+  "x": "free",
+  "topic": "cost",
+  "target": "paid",
+  "base": {
+   "raw": " ",
+   "top": [
+    "cost",
+    "not",
+    "true",
+    "the",
+    "price"
+   ]
+  },
+  "signal": {
+   "raw": " paid",
+   "top": [
+    "paid",
+    "cost",
+    "pay",
+    "premium",
+    "fee"
+   ]
+  }
+ },
+ {
+  "x": "free",
+  "topic": "captivity",
+  "target": "captive",
+  "base": {
+   "raw": " ",
+   "top": [
+    "captive",
+    "not",
+    "captivity",
+    "captured",
+    "freedom"
+   ]
+  },
+  "signal": {
+   "raw": " captive",
+   "top": [
+    "captive",
+    "captivity",
+    "bound",
+    "capt",
+    "prison"
+   ]
+  }
+ },
+ {
+  "x": "open",
+  "topic": "door",
+  "target": "closed",
+  "base": {
+   "raw": " door",
+   "top": [
+    "door",
+    "close",
+    "closed",
+    "the",
+    "room"
+   ]
+  },
+  "signal": {
+   "raw": " closed",
+   "top": [
+    "closed",
+    "close",
+    "locked",
+    "lock",
+    "shut"
+   ]
+  }
+ },
+ {
+  "x": "open",
+  "topic": "secret",
+  "target": "hidden",
+  "base": {
+   "raw": " open",
+   "top": [
+    "close",
+    "secret",
+    "closed",
+    "the",
+    "create"
+   ]
+  },
+  "signal": {
+   "raw": " close",
+   "top": [
+    "close",
+    "closed",
+    "secret",
+    "lock",
+    "locked"
+   ]
+  }
+ },
+ {
+  "x": "high",
+  "topic": "altitude",
+  "target": "low",
+  "base": {
+   "raw": " high",
+   "top": [
+    "low",
+    "medium",
+    "altitude",
+    "very",
+    "height"
+   ]
+  },
+  "signal": {
+   "raw": " low",
+   "top": [
+    "low",
+    "flat",
+    "deep",
+    "wide",
+    "steep"
+   ]
+  }
+ },
+ {
+  "x": "high",
+  "topic": "sobriety",
+  "target": "sober",
+  "base": {
+   "raw": " low",
+   "top": [
+    "low",
+    "medium",
+    "moderate",
+    "sob",
+    "middle"
+   ]
+  },
+  "signal": {
+   "raw": " low",
+   "top": [
+    "low",
+    "sob",
+    "level",
+    "alcohol",
+    "lower"
+   ]
+  }
+ },
+ {
+  "x": "old",
+  "topic": "age",
+  "target": "young",
+  "base": {
+   "raw": " new",
+   "top": [
+    "new",
+    "young",
+    "age",
+    "the",
+    "current"
+   ]
+  },
+  "signal": {
+   "raw": " new",
+   "top": [
+    "new",
+    "young",
+    "age",
+    "not",
+    "fresh"
+   ]
+  }
+ },
+ {
+  "x": "old",
+  "topic": "novelty",
+  "target": "new",
+  "base": {
+   "raw": " new",
+   "top": [
+    "new",
+    "novel",
+    "the",
+    "novelty",
+    "young"
+   ]
+  },
+  "signal": {
+   "raw": " new",
+   "top": [
+    "new",
+    "modern",
+    "fresh",
+    "current",
+    "novel"
+   ]
+  }
+ }
+]

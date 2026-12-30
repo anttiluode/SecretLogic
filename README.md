@@ -10,6 +10,19 @@ Open [index.html](index.html) locally with the files beside it. The sliders repl
 
 The observation came from Antti Luode's golden, ancient, coastal lighthouse in [PaintBySlidingConcepts2](https://github.com/anttiluode/PaintBySlidingConcepts2). The old blend clamps at the endpoints. Its separate word knob accepts negatives. We kept both routes visible, including a new, genuinely unclamped blend.
 
+## Experiment 03 · Can one signal retrieve an opposite?
+
+[Open the interactive lab](opposite.html) · [Interpretation and controls](OP_SUMMARY.md) · [Every test answer](OPPOSITE_RESULTS.md) · [Claude's overnight audit](OP_AUDIT_RESULTS.md)
+
+The shared intervention beat the strongest arithmetic comparison, **110 vs 74 correct out of 138**. A mismatched list also reached 110. Of those hits, 107 were shared. That tie survived only for one of seven mismatched orders. The test measures retrieval in a pretrained model. It does not show a universal operator or establish that the pairing never matters.
+
+The most informative example comes from an exploratory follow-up. For light, the same signal returned heavy when the cue was weight and dark when it was brightness. None of seven mismatched signals got both right. Across 20 cues the real signal scored 15, the best mismatch 13 and the cue alone 9 after filtering. The examples include known errors and training words. They are separate from the held-out test. The next question is whether changing the relation while holding the words and their frequencies fixed consistently changes the answers.
+
+### Reproduce 03
+
+Use the local snapshot and dependency checkout defined below. Run op_static.py, op_model.py, op_audit.py and op_sense_controls.py with the snapshot folder as the first argument. The last script runs the meaning probes and then their controls. Use the CUDA environment for model scripts. Run op_paint.py with the PaintBySlidingConcepts2 path. Finally run op_extra.py and op_report.py without arguments. The second writes op_data.js and the portable OppositeLab.html one level up. The original audit is preserved as written before the later cue tests. Only load tensor files from trusted sources.
+
+
 ## Experiment 02 · Can you borrow a turn?
 
 [Open the split-screen viewer](turn.html) · [Frozen test](TURN_PLAN.md) · [All results](TURN_RESULTS.md) · [Exploratory controls](FOLLOWUP.md)

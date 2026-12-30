@@ -1,0 +1,125 @@
+{
+  "best": "residual",
+  "rows": [
+    {
+      "x": "empty",
+      "noun": "glass",
+      "source": [
+        "empty",
+        "op_frames/empty-empty.jpg"
+      ],
+      "arithmetic": [
+        "not",
+        "op_frames/empty-not.jpg"
+      ],
+      "signal": [
+        "full",
+        "op_frames/empty-full.jpg"
+      ],
+      "reference": [
+        "full",
+        "op_frames/empty-full.jpg"
+      ]
+    },
+    {
+      "x": "dirty",
+      "noun": "car",
+      "source": [
+        "dirty",
+        "op_frames/dirty-dirty.jpg"
+      ],
+      "arithmetic": [
+        "clean",
+        "op_frames/dirty-clean.jpg"
+      ],
+      "signal": [
+        "clean",
+        "op_frames/dirty-clean.jpg"
+      ],
+      "reference": [
+        "clean",
+        "op_frames/dirty-clean.jpg"
+      ]
+    },
+    {
+      "x": "open",
+      "noun": "door",
+      "source": [
+        "open",
+        "op_frames/open-open.jpg"
+      ],
+      "arithmetic": [
+        "close",
+        "op_frames/open-close.jpg"
+      ],
+      "signal": [
+        "close",
+        "op_frames/open-close.jpg"
+      ],
+      "reference": [
+        "closed",
+        "op_frames/open-closed.jpg"
+      ]
+    },
+    {
+      "x": "happy",
+      "noun": "man",
+      "source": [
+        "happy",
+        "op_frames/happy-happy.jpg"
+      ],
+      "arithmetic": [
+        "sad",
+        "op_frames/happy-sad.jpg"
+      ],
+      "signal": [
+        "sad",
+        "op_frames/happy-sad.jpg"
+      ],
+      "reference": [
+        "sad",
+        "op_frames/happy-sad.jpg"
+      ]
+    },
+    {
+      "x": "tall",
+      "noun": "building",
+      "source": [
+        "tall",
+        "op_frames/tall-tall.jpg"
+      ],
+      "arithmetic": [
+        "short",
+        "op_frames/tall-short.jpg"
+      ],
+      "signal": [
+        "short",
+        "op_frames/tall-short.jpg"
+      ],
+      "reference": [
+        "short",
+        "op_frames/tall-short.jpg"
+      ]
+    },
+    {
+      "x": "rough",
+      "noun": "stone",
+      "source": [
+        "rough",
+        "op_frames/rough-rough.jpg"
+      ],
+      "arithmetic": [
+        "smooth",
+        "op_frames/rough-smooth.jpg"
+      ],
+      "signal": [
+        "smooth",
+        "op_frames/rough-smooth.jpg"
+      ],
+      "reference": [
+        "smooth",
+        "op_frames/rough-smooth.jpg"
+      ]
+    }
+  ]
+}
